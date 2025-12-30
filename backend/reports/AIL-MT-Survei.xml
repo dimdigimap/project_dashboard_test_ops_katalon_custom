@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Survei" time="160.233" tests="7" failures="1" errors="1">
+   <testsuite name="Survei" tests="7" failures="1" errors="1" time="160.233" skipped="0" timestamp="2025-03-21 09:24:20" hostname="ASUS - DESKTOP-7H2V5DG" id="Test Suites/Inisiasi Pembiayaan/Survei">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform" value=""/>
+         <property name="logFolder" value="D:\\madani_tumbuh_bo\\Reports\\20250321_092410\\Inisiasi Pembiayaan\\Survei\\20250321_092410"/>
+         <property name="logFiles" value="D:\\madani_tumbuh_bo\\Reports\\20250321_092410\\Inisiasi Pembiayaan\\Survei\\20250321_092410\\execution0.log"/>
+         <property name="attachments" value="keyes\keyes-Tampil tabel survei.png, keyes\keyes-Survei tampil berdasarkan field search.png, D:\\madani_tumbuh_bo\\Reports\\20250321_092410\\Inisiasi Pembiayaan\\Survei\\20250321_092410\\1742523986667.png, keyes\keyes-Survei tampil berdasarkan field search.png"/>
+         <property name="hostName" value="ASUS - DESKTOP-7H2V5DG"/>
+         <property name="os" value="Windows 10 64bit"/>
+         <property name="katalonVersion" value="8.6.9.208"/>
+         <property name="browser" value="Chrome 134.0.0.0"/>
+         <property name="hostAddress" value="10.107.1.153"/>
+         <property name="sessionId" value="66836a82186e61e2c29553c0ff00b7aa"/>
+         <property name="seleniumVersion" value="3.141.59"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 10"/>
+      </properties>
+      <testcase name="Test Cases/Auth/12. Login menggunakan superadmin" time="86.179" classname="Test Cases/Auth/12. Login menggunakan superadmin" status="PASSED">
+         <system-out><![CDATA[2025-03-21 09:24:20 - [TEST_CASE][PASSED] - Test Cases/Auth/12. Login menggunakan superadmin: Test Cases/Auth/12. Login menggunakan superadmin
+
+2025-03-21 09:24:21 - [TEST_STEP][PASSED] - datalist = "Data Files/Auth/Akun": null
+
+2025-03-21 09:24:21 - [TEST_STEP][PASSED] - nama_pengguna = findTestData(datalist).getValue(3, 12): null
+
+2025-03-21 09:24:22 - [TEST_STEP][PASSED] - kata_sandi = findTestData(datalist).getValue(4, 12): null
+
+2025-03-21 09:24:22 - [TEST_STEP][PASSED] - general.login(nama_pengguna, kata_sandi): Object: 'Object Repository/Halaman Login/Button Masuk' is clicked on
+
+2025-03-21 09:24:24 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+2025-03-21 09:24:24 - [MESSAGE][INFO] - User set preference: ['prefs', '{download.prompt_for_download=false, safebrowsing.enabled=true, safebrowsing.disable_download_protection=true}']
+
+2025-03-21 09:24:24 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+2025-03-21 09:24:35 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+2025-03-21 09:24:35 - [MESSAGE][PASSED] - Current window maximized
+
+2025-03-21 09:25:35 - [MESSAGE][PASSED] - Navigate to 'http://10.61.4.223:8504/' successfully
+
+2025-03-21 09:25:40 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-03-21 09:25:41 - [MESSAGE][PASSED] - Wait for page load successfully
+
+2025-03-21 09:25:41 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Field Nama Pengguna' is visible
+
+2025-03-21 09:25:43 - [MESSAGE][PASSED] - Text 'andrenoj' is set on object 'Object Repository/Halaman Login/Field Nama Pengguna'
+
+2025-03-21 09:25:43 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Field Kata Sandi' is visible
+
+2025-03-21 09:25:44 - [MESSAGE][PASSED] - Text 'Ul4mmword@' is set on object 'Object Repository/Halaman Login/Field Kata Sandi'
+
+2025-03-21 09:25:45 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Button Masuk' is visible
+
+2025-03-21 09:25:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Halaman Login/Button Masuk' is clicked on
+
+2025-03-21 09:25:46 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Menu/Menu Dashboard"), 10, STOP_ON_FAILURE): Object 'Object Repository/Menu/Menu Dashboard' is visible
+
+2025-03-21 09:25:46 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Dashboard' is visible]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Verify tabel survei" time="9.007" classname="Test Cases/Survei/Verify tabel survei" status="PASSED">
+         <system-out><![CDATA[2025-03-21 09:25:46 - [TEST_CASE][PASSED] - Test Cases/Survei/Verify tabel survei: Test Cases/Survei/Verify tabel survei
+
+2025-03-21 09:25:48 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Menu Inisiasi Pembiayaan"): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:25:48 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-03-21 09:25:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:25:49 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Sub Menu Survei"): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:25:49 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-03-21 09:25:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:25:51 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-03-21 09:25:53 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-03-21 09:25:53 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Survei/Tabel Survei"), 0): Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-03-21 09:25:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-03-21 09:25:53 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-03-21 09:25:53 - [TEST_STEP][PASSED] - takeScreenshotAsCheckpoint("Tampil tabel survei"): Taking screenshot successfully
+
+2025-03-21 09:25:55 - [MESSAGE][INFO] - 0 hidden object(s)
+
+2025-03-21 09:25:55 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes\keyes-Tampil tabel survei.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Cari survei" time="7.691" classname="Test Cases/Survei/Cari survei" status="PASSED">
+         <system-out><![CDATA[2025-03-21 09:25:56 - [TEST_CASE][PASSED] - Test Cases/Survei/Cari survei: Test Cases/Survei/Cari survei
+
+2025-03-21 09:25:57 - [TEST_STEP][PASSED] - nama_search = "42412160000038": null
+
+2025-03-21 09:25:57 - [TEST_STEP][PASSED] - modify_key.setText("Object Repository/Survei/Field Search Survei", nama_search): Text '42412160000038' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-03-21 09:25:58 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-03-21 09:25:59 - [MESSAGE][PASSED] - Text '42412160000038' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-03-21 09:25:59 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-03-21 09:26:01 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-03-21 09:26:01 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "//table[@id_cy="table-survey"]/tbody/tr/td[1]/div")) == nama_search: Text of object '' is: '42412160000038'
+
+2025-03-21 09:26:02 - [MESSAGE][PASSED] - Text of object '' is: '42412160000038'
+
+2025-03-21 09:26:02 - [TEST_STEP][PASSED] - takeScreenshotAsCheckpoint("Survei tampil berdasarkan field search"): Taking screenshot successfully
+
+2025-03-21 09:26:03 - [MESSAGE][INFO] - 0 hidden object(s)
+
+2025-03-21 09:26:03 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes\keyes-Survei tampil berdasarkan field search.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Filter survei" time="23.224" classname="Test Cases/Survei/Filter survei" status="FAILED">
+         <failure type="FAILED" message="Test Cases/Survei/Filter survei FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text '42503160000081' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:26)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	... 19 more
+"/>
+         <system-out><![CDATA[2025-03-21 09:26:03 - [TEST_CASE][FAILED] - Test Cases/Survei/Filter survei: Test Cases/Survei/Filter survei FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text '42503160000081' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:26)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	... 19 more
+
+
+2025-03-21 09:26:05 - [TEST_STEP][PASSED] - wilayah = "BMK 2": null
+
+2025-03-21 09:26:05 - [TEST_STEP][PASSED] - cabang = "BANDUNG": null
+
+2025-03-21 09:26:05 - [TEST_STEP][PASSED] - unit = "UNIT KOPO": null
+
+2025-03-21 09:26:05 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Menu Inisiasi Pembiayaan"): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:26:05 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-03-21 09:26:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:26:06 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Sub Menu Survei"): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:26:07 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-03-21 09:26:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:26:08 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Komunitas/Button Filter"): Object: 'Object Repository/Komunitas/Button Filter' is clicked on
+
+2025-03-21 09:26:09 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Button Filter' is visible
+
+2025-03-21 09:26:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Komunitas/Button Filter' is clicked on
+
+2025-03-21 09:26:10 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Komunitas/Filter Wilayah"): Object: 'Object Repository/Komunitas/Filter Wilayah' is clicked on
+
+2025-03-21 09:26:10 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Filter Wilayah' is visible
+
+2025-03-21 09:26:11 - [MESSAGE][PASSED] - Object: 'Object Repository/Komunitas/Filter Wilayah' is clicked on
+
+2025-03-21 09:26:11 - [TEST_STEP][PASSED] - modify_key.setText("Object Repository/Komunitas/Filter Wilayah", wilayah): Text 'BMK 2' is set on object 'Object Repository/Komunitas/Filter Wilayah'
+
+2025-03-21 09:26:12 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Filter Wilayah' is visible
+
+2025-03-21 09:26:13 - [MESSAGE][PASSED] - Text 'BMK 2' is set on object 'Object Repository/Komunitas/Filter Wilayah'
+
+2025-03-21 09:26:13 - [TEST_STEP][PASSED] - click(TestObject().addProperty("xpath", EQUALS, "//div[@id_cy="" + wilayah + ""]")): Object: '' is clicked on
+
+2025-03-21 09:26:14 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-03-21 09:26:14 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Komunitas/Filter Cabang"): Object: 'Object Repository/Komunitas/Filter Cabang' is clicked on
+
+2025-03-21 09:26:14 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Filter Cabang' is visible
+
+2025-03-21 09:26:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Komunitas/Filter Cabang' is clicked on
+
+2025-03-21 09:26:15 - [TEST_STEP][PASSED] - modify_key.setText("Object Repository/Komunitas/Filter Cabang", cabang): Text 'BANDUNG' is set on object 'Object Repository/Komunitas/Filter Cabang'
+
+2025-03-21 09:26:16 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Filter Cabang' is visible
+
+2025-03-21 09:26:17 - [MESSAGE][PASSED] - Text 'BANDUNG' is set on object 'Object Repository/Komunitas/Filter Cabang'
+
+2025-03-21 09:26:17 - [TEST_STEP][PASSED] - click(TestObject().addProperty("xpath", EQUALS, "//div[@id_cy="" + cabang + ""]")): Object: '' is clicked on
+
+2025-03-21 09:26:18 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-03-21 09:26:18 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Komunitas/Filter Unit"): Object: 'Object Repository/Komunitas/Filter Unit' is clicked on
+
+2025-03-21 09:26:19 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Filter Unit' is visible
+
+2025-03-21 09:26:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Komunitas/Filter Unit' is clicked on
+
+2025-03-21 09:26:20 - [TEST_STEP][PASSED] - modify_key.setText("Object Repository/Komunitas/Filter Unit", unit): Text 'UNIT KOPO' is set on object 'Object Repository/Komunitas/Filter Unit'
+
+2025-03-21 09:26:20 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Filter Unit' is visible
+
+2025-03-21 09:26:21 - [MESSAGE][PASSED] - Text 'UNIT KOPO' is set on object 'Object Repository/Komunitas/Filter Unit'
+
+2025-03-21 09:26:21 - [TEST_STEP][PASSED] - click(TestObject().addProperty("xpath", EQUALS, "//div[@id_cy="" + unit + ""]")): Object: '' is clicked on
+
+2025-03-21 09:26:22 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-03-21 09:26:22 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseMaster, userDatabaseMaster, passDatabaseMaster): null
+
+2025-03-21 09:26:24 - [TEST_STEP][PASSED] - query = database.getData("SELECT unit_code FROM Mst_Unit where unit_name = '" + unit + "'"): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - unit_code = "": null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - unit_code = query.getString("unit_code"): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - println(query): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - println(unit_code): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - query = database.getData("SELECT branch_code FROM Mst_Branch where branch_name = '" + cabang + "'"): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - branch_code = "": null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - branch_code = query.getString("branch_code"): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - println(query): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - println(branch_code): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-03-21 09:26:25 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 1 id_survey FROM Survey WHERE unit_code = '" + unit_code + "' AND branch_code = '" + branch_code + "'ORDER BY created_time DESC"): null
+
+2025-03-21 09:26:26 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-03-21 09:26:26 - [TEST_STEP][PASSED] - nama_search = query.getString("id_survey"): null
+
+2025-03-21 09:26:26 - [TEST_STEP][FAILED] - verifyTextPresent(nama_search, false, STOP_ON_FAILURE): Unable to verify text '42503160000081' is present  (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify text '42503160000081' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:26)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	... 19 more
+)
+
+2025-03-21 09:26:26 - [MESSAGE][FAILED] - Text '42503160000081' is not present on page  (Root cause: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+)
+
+2025-03-21 09:26:26 - [MESSAGE][FAILED] - Unable to verify text '42503160000081' is present  (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify text '42503160000081' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:26)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	... 19 more
+)
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250321_092410\\Inisiasi Pembiayaan\\Survei\\20250321_092410\\1742523986667.png]]]]></system-out>
+         <system-err><![CDATA[2025-03-21 09:26:03 - [TEST_CASE][FAILED] - Test Cases/Survei/Filter survei: Test Cases/Survei/Filter survei FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text '42503160000081' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:26)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	... 19 more]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Verify header" time="15.669" classname="Test Cases/Survei/Verify header" status="PASSED">
+         <system-out><![CDATA[2025-03-21 09:26:26 - [TEST_CASE][PASSED] - Test Cases/Survei/Verify header: Test Cases/Survei/Verify header
+
+2025-03-21 09:26:28 - [TEST_STEP][PASSED] - nama_search = "42501050000049": null
+
+2025-03-21 09:26:28 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Menu Inisiasi Pembiayaan"): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:26:28 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-03-21 09:26:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:26:29 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Sub Menu Survei"): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:26:30 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-03-21 09:26:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:26:31 - [TEST_STEP][PASSED] - modify_key.setText("Object Repository/Survei/Field Search Survei", nama_search): Text '42501050000049' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-03-21 09:26:31 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-03-21 09:26:33 - [MESSAGE][PASSED] - Text '42501050000049' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-03-21 09:26:33 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-03-21 09:26:35 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-03-21 09:26:35 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "//table[@id_cy="table-survey"]/tbody/tr/td[1]/div")) == nama_search: Text of object '' is: '42501050000049'
+
+2025-03-21 09:26:35 - [MESSAGE][PASSED] - Text of object '' is: '42501050000049'
+
+2025-03-21 09:26:35 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Pipeline/Button Detail"): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-03-21 09:26:36 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-03-21 09:26:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-03-21 09:26:37 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-03-21 09:26:37 - [TEST_STEP][PASSED] - query = database.getData("SELECT fullname, id_survey, unit_code, branch_code FROM Survey where id_survey = '" + nama_search + "'"): null
+
+2025-03-21 09:26:38 - [TEST_STEP][PASSED] - while (query.next()): Text 'BANDUNG' is present on page 
+
+2025-03-21 09:26:38 - [TEST_STEP][PASSED] - nama_lengkap_db = query.getString("fullname"): null
+
+2025-03-21 09:26:38 - [TEST_STEP][PASSED] - id_survey_db = query.getString("id_survey"): null
+
+2025-03-21 09:26:38 - [TEST_STEP][PASSED] - unit_db = query.getString("unit_code"): null
+
+2025-03-21 09:26:38 - [TEST_STEP][PASSED] - cabang_db = query.getString("branch_code"): null
+
+2025-03-21 09:26:38 - [TEST_STEP][PASSED] - verifyTextPresent(nama_lengkap_db, false): Text 'RAIHAN HIDAYAT' is present on page 
+
+2025-03-21 09:26:38 - [MESSAGE][PASSED] - Text 'RAIHAN HIDAYAT' is present on page 
+
+2025-03-21 09:26:38 - [TEST_STEP][PASSED] - verifyTextPresent(id_survey_db, false): Text '42501050000049' is present on page 
+
+2025-03-21 09:26:39 - [MESSAGE][PASSED] - Text '42501050000049' is present on page 
+
+2025-03-21 09:26:39 - [TEST_STEP][PASSED] - verifyTextPresent(general.convert_unit(unit_db), false): Text 'Unit Kopo' is present on page 
+
+2025-03-21 09:26:40 - [MESSAGE][PASSED] - Text 'Unit Kopo' is present on page 
+
+2025-03-21 09:26:40 - [TEST_STEP][PASSED] - verifyTextPresent(general.convert_branch(cabang_db), false): Text 'BANDUNG' is present on page 
+
+2025-03-21 09:26:41 - [MESSAGE][PASSED] - Text 'BANDUNG' is present on page 
+
+2025-03-21 09:26:41 - [TEST_STEP][PASSED] - takeScreenshotAsCheckpoint("Survei tampil berdasarkan field search"): Taking screenshot successfully
+
+2025-03-21 09:26:42 - [MESSAGE][INFO] - 0 hidden object(s)
+
+2025-03-21 09:26:42 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes\keyes-Survei tampil berdasarkan field search.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan" time="15.155" classname="Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan" status="ERROR">
+         <error type="ERROR" message="Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan FAILED.
+Reason:
+com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'Survey_Collateral'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:258)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1535)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:467)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:409)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7151)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:2478)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:219)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:199)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:331)
+	at java_sql_PreparedStatement$executeQuery.call(Unknown Source)
+	at action.database.getData(database.groovy:67)
+	at action.database$getData$0.call(Unknown Source)
+	at Verify agunan tanah dan bangunan.run(Verify agunan tanah dan bangunan:60)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+"/>
+         <system-out><![CDATA[2025-03-21 09:26:42 - [TEST_CASE][ERROR] - Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan: Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan FAILED.
+Reason:
+com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'Survey_Collateral'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:258)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1535)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:467)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:409)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7151)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:2478)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:219)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:199)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:331)
+	at java_sql_PreparedStatement$executeQuery.call(Unknown Source)
+	at action.database.getData(database.groovy:67)
+	at action.database$getData$0.call(Unknown Source)
+	at Verify agunan tanah dan bangunan.run(Verify agunan tanah dan bangunan:60)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+
+
+2025-03-21 09:26:45 - [TEST_STEP][PASSED] - nama_search = "42501270000056": null
+
+2025-03-21 09:26:45 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Menu Inisiasi Pembiayaan"): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:26:45 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-03-21 09:26:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-03-21 09:26:46 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Menu/Sub Menu Survei"): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:26:47 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-03-21 09:26:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-03-21 09:26:48 - [TEST_STEP][PASSED] - modify_key.setText("Object Repository/Survei/Field Search Survei", nama_search): Text '42501270000056' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-03-21 09:26:49 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-03-21 09:26:51 - [MESSAGE][PASSED] - Text '42501270000056' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-03-21 09:26:51 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-03-21 09:26:53 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-03-21 09:26:53 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "//table[@id_cy="table-survey"]/tbody/tr/td[1]/div")) == nama_search: Text of object '' is: '42501270000056'
+
+2025-03-21 09:26:54 - [MESSAGE][PASSED] - Text of object '' is: '42501270000056'
+
+2025-03-21 09:26:54 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Pipeline/Button Detail"): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-03-21 09:26:54 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-03-21 09:26:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-03-21 09:26:55 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Survei/Sub Menu/Agunan"): Object: 'Object Repository/Survei/Sub Menu/Agunan' is clicked on
+
+2025-03-21 09:26:56 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Sub Menu/Agunan' is visible
+
+2025-03-21 09:26:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Survei/Sub Menu/Agunan' is clicked on
+
+2025-03-21 09:26:57 - [TEST_STEP][PASSED] - driver = getWebDriver(): null
+
+2025-03-21 09:26:57 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-03-21 09:26:57 - [TEST_STEP][ERROR] - query = database.getData("SELECT id_survey_collateral, collateral_type, ownership_document_type, collateral_ownership, collateral_ownership_name FROM Survey_Collateral WHERE id_survey ='" + nama_search + "' and collateral_type = '1' "): Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan FAILED.
+Reason:
+com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'Survey_Collateral'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:258)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1535)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:467)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:409)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7151)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:2478)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:219)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:199)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:331)
+	at java_sql_PreparedStatement$executeQuery.call(Unknown Source)
+	at action.database.getData(database.groovy:67)
+	at action.database$getData$0.call(Unknown Source)
+	at Verify agunan tanah dan bangunan.run(Verify agunan tanah dan bangunan:60)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+
+
+2025-03-21 09:26:57 - [MESSAGE][ERROR] - Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan FAILED.
+Reason:
+com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'Survey_Collateral'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:258)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1535)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:467)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:409)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7151)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:2478)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:219)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:199)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:331)
+	at java_sql_PreparedStatement$executeQuery.call(Unknown Source)
+	at action.database.getData(database.groovy:67)
+	at action.database$getData$0.call(Unknown Source)
+	at Verify agunan tanah dan bangunan.run(Verify agunan tanah dan bangunan:60)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)]]></system-out>
+         <system-err><![CDATA[2025-03-21 09:26:42 - [TEST_CASE][ERROR] - Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan: Test Cases/Survei/Agunan/Verify agunan tanah dan bangunan FAILED.
+Reason:
+com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'Survey_Collateral'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:258)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1535)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:467)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:409)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7151)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:2478)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:219)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:199)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:331)
+	at java_sql_PreparedStatement$executeQuery.call(Unknown Source)
+	at action.database.getData(database.groovy:67)
+	at action.database$getData$0.call(Unknown Source)
+	at Verify agunan tanah dan bangunan.run(Verify agunan tanah dan bangunan:60)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/Logout" time="2.465" classname="Test Cases/Auth/Logout" status="PASSED">
+         <system-out><![CDATA[2025-03-21 09:26:57 - [TEST_CASE][PASSED] - Test Cases/Auth/Logout: Test Cases/Auth/Logout
+
+2025-03-21 09:26:59 - [TEST_STEP][PASSED] - modify_key.click("Object Repository/Halaman Login/Button Logout"): Object: 'Object Repository/Halaman Login/Button Logout' is clicked on
+
+2025-03-21 09:26:59 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Button Logout' is visible
+
+2025-03-21 09:27:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Halaman Login/Button Logout' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[2025-03-21 09:24:20 - [TEST_SUITE][FAILED] - Survei: Test Cases/Survei/Filter survei FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text '42503160000081' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:26)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	... 19 more]]></system-out>
+      <system-err><![CDATA[2025-03-21 09:24:20 - [TEST_SUITE][FAILED] - Survei: Test Cases/Survei/Filter survei FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text '42503160000081' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:26)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:74)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1707)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords$verifyTextPresent$10.call(Unknown Source)
+	at Filter survei.run(Filter survei:80)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1742523850388.run(TempTestSuite1742523850388.groovy:35)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text '42503160000081' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:20)
+	... 19 more]]></system-err>
+   </testsuite>
+</testsuites>

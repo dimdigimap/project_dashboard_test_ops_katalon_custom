@@ -1,0 +1,2896 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Student_Registration_Form" time="712.853" tests="8" failures="0" errors="0">
+   <testsuite name="Student_Registration_Form" tests="8" failures="0" errors="0" time="712.853" skipped="0" timestamp="2025-10-28T09:25:52.420Z" hostname="Irfan - Zryxt" id="Test Suites/RegistrationForm/Student_Registration_Form">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550"/>
+         <property name="logFiles" value="D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\console0.log, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\execution0.log"/>
+         <property name="attachments" value="D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-27-17.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-27-24.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-28-49.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-30-36.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-32-20.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-33-53.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-35-29.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-36-53.png, D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-37-44.png"/>
+         <property name="hostName" value="Irfan - Zryxt"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.4.0.0"/>
+         <property name="browser" value="Chrome 141.0.7390.123"/>
+         <property name="userFullName" value="Irfan"/>
+         <property name="hostAddress" value="192.168.1.6"/>
+         <property name="sessionId" value="fc0118d3b9ff80fa00378c29542a7d11"/>
+         <property name="projectName" value="Test_DemoQA"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Registration/TC001" time="97.905" classname="Test Cases/Registration/TC001" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:25:52 - [TEST_CASE][PASSED] - Test Cases/Registration/TC001: Test Cases/Registration/TC001
+
+28-10-2025T16:25:52 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:25:52 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:25:53 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:25:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:25:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:26:21 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:26:21 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:26:21 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:26:21 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:26:21 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:26:21 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:26:21 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:26:26 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:26:26 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:26:26 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:26:26 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:26 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:26:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:26:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:26:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:26:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:26:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:26:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:26:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:26:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:26:30 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:26:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:26:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:26:30 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:26:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:26:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:26:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:26:30 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:26:30 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:26:35 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:26:35 - [TEST_STEP][PASSED] - data = findTestData("TestDataStudentRegistration"): null
+
+28-10-2025T16:26:35 - [TEST_STEP][PASSED] - firstName = data.getValue("first_name", 1): null
+
+28-10-2025T16:26:35 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(firstName, "Registration/FirstName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:36 - [MESSAGE][PASSED] - Text 'Andi' is set on object 'Object Repository/Registration/FirstName'
+
+28-10-2025T16:26:36 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' has attribute 'value' with value 'Andi'
+
+28-10-2025T16:26:36 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Andi
+
+28-10-2025T16:26:36 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:36 - [TEST_STEP][PASSED] - lastName = data.getValue("last_name", 1): null
+
+28-10-2025T16:26:36 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(lastName, "Registration/LastName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:37 - [MESSAGE][PASSED] - Text 'Saputra' is set on object 'Object Repository/Registration/LastName'
+
+28-10-2025T16:26:37 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' has attribute 'value' with value 'Saputra'
+
+28-10-2025T16:26:37 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Saputra
+
+28-10-2025T16:26:37 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:37 - [TEST_STEP][PASSED] - email = data.getValue("email_user", 1): null
+
+28-10-2025T16:26:37 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(email, "Registration/UserEmail"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:38 - [MESSAGE][PASSED] - Text 'andi.saputra@example.com' is set on object 'Object Repository/Registration/UserEmail'
+
+28-10-2025T16:26:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' has attribute 'value' with value 'andi.saputra@example.com'
+
+28-10-2025T16:26:38 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: andi.saputra@example.com
+
+28-10-2025T16:26:38 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:38 - [TEST_STEP][PASSED] - gender = data.getValue("gender_user", 1): null
+
+28-10-2025T16:26:38 - [TEST_STEP][PASSED] - registrationform.student_registrationform.SelectGender(gender): registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:26:38 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/gender_Male' is clicked on
+
+28-10-2025T16:26:38 - [MESSAGE][INFO] - Radio Button Male dipilih
+
+28-10-2025T16:26:38 - [MESSAGE][PASSED] - registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:26:38 - [TEST_STEP][PASSED] - mobile = data.getValue("mobile_user", 1): null
+
+28-10-2025T16:26:38 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(mobile, "Registration/UserNumber"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:39 - [MESSAGE][PASSED] - Text '0812311111' is set on object 'Object Repository/Registration/UserNumber'
+
+28-10-2025T16:26:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' has attribute 'value' with value '0812311111'
+
+28-10-2025T16:26:39 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 0812311111
+
+28-10-2025T16:26:39 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:39 - [TEST_STEP][PASSED] - click(findTestObject("Registration/Subjects")): Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:26:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:26:39 - [TEST_STEP][PASSED] - subjects = data.getValue("subjects_user", 1): null
+
+28-10-2025T16:26:39 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectSubjects(subjects, "Registration/Subjects"): Semua subjects berhasil diinput : Maths, History
+
+28-10-2025T16:26:40 - [MESSAGE][PASSED] - Text 'Maths' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:26:40 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:26:40 - [MESSAGE][INFO] - Berhasil pilih subject : Maths
+
+28-10-2025T16:26:41 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:26:41 - [MESSAGE][INFO] - Verifikasi subject muncul: Maths
+
+28-10-2025T16:26:41 - [MESSAGE][PASSED] - Text 'History' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:26:42 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:26:42 - [MESSAGE][INFO] - Berhasil pilih subject : History
+
+28-10-2025T16:26:42 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:26:42 - [MESSAGE][INFO] - Verifikasi subject muncul: History
+
+28-10-2025T16:26:42 - [MESSAGE][PASSED] - Semua subjects berhasil diinput : Maths, History
+
+28-10-2025T16:26:42 - [TEST_STEP][PASSED] - hobbies = data.getValue("hobbies_user", 1): null
+
+28-10-2025T16:26:42 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectHobby(hobbies): Checkbox 'Sports' berhasil dipilih.
+
+28-10-2025T16:26:43 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Sport' is: 'null'
+
+28-10-2025T16:26:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Sport' is clicked on
+
+28-10-2025T16:26:44 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:26:49 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:26:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Sport' is checked
+
+28-10-2025T16:26:49 - [MESSAGE][PASSED] - Checkbox 'Sports' berhasil dipilih.
+
+28-10-2025T16:26:49 - [TEST_STEP][PASSED] - filePath = findTestData("TestDataStudentRegistration").getValue("picture_user", 1): null
+
+28-10-2025T16:26:49 - [TEST_STEP][PASSED] - registrationform.student_registrationform.uploadFile(findTestObject("Registration/UploadPicture"), filePath): Upload file sukses
+
+28-10-2025T16:26:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:26:49 - [MESSAGE][PASSED] - File 'D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\andi.jpg' sent to object: 'Object Repository/Registration/UploadPicture'
+
+28-10-2025T16:26:49 - [MESSAGE][INFO] - File berhasil diupload : D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\andi.jpg
+
+28-10-2025T16:26:49 - [MESSAGE][PASSED] - Upload file sukses
+
+28-10-2025T16:26:49 - [TEST_STEP][PASSED] - address = data.getValue("address_user", 1): null
+
+28-10-2025T16:26:49 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(address, "Registration/CurrentAddress"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:50 - [MESSAGE][PASSED] - Text 'Jl. Merdeka No.1, Jakarta' is set on object 'Object Repository/Registration/CurrentAddress'
+
+28-10-2025T16:26:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' has attribute 'value' with value 'Jl. Merdeka No.1, Jakarta'
+
+28-10-2025T16:26:50 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Jl. Merdeka No.1, Jakarta
+
+28-10-2025T16:26:50 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:26:50 - [TEST_STEP][PASSED] - state = data.getValue("state_user", 1): null
+
+28-10-2025T16:26:50 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(state, "Registration/State"): Dropdown berhasil dipilih : NCR
+
+28-10-2025T16:26:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:27:00 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:27:01 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:27:01 - [MESSAGE][PASSED] - Text 'NCR' is set on object 'Object Repository/Registration/State'
+
+28-10-2025T16:27:01 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/State'
+
+28-10-2025T16:27:01 - [MESSAGE][INFO] - Pilih Dropdown : NCR
+
+28-10-2025T16:27:01 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : NCR
+
+28-10-2025T16:27:01 - [TEST_STEP][PASSED] - city = data.getValue("city_user", 1): null
+
+28-10-2025T16:27:01 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(city, "Registration/City"): Dropdown berhasil dipilih : Delhi
+
+28-10-2025T16:27:02 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:27:12 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:27:12 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:27:12 - [MESSAGE][PASSED] - Text 'Delhi' is set on object 'Object Repository/Registration/City'
+
+28-10-2025T16:27:12 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/City'
+
+28-10-2025T16:27:12 - [MESSAGE][INFO] - Pilih Dropdown : Delhi
+
+28-10-2025T16:27:12 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Delhi
+
+28-10-2025T16:27:12 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:27:17 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:27:17 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:27:18 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-27-17.png]]
+
+28-10-2025T16:27:18 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:27:18 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:27:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:27:18 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTampil(): Text 'Thanks for submitting the form' is present on page 
+
+28-10-2025T16:27:19 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/modal_thanks_for_submit' is present
+
+28-10-2025T16:27:19 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tampil
+
+28-10-2025T16:27:19 - [MESSAGE][PASSED] - Text 'Thanks for submitting the form' is present on page 
+
+28-10-2025T16:27:19 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:27:24 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:27:24 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:27:25 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-27-24.png]]
+
+28-10-2025T16:27:25 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:27:25 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:27:30 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:27:30 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_closeModal")): Object: 'Object Repository/Registration/button_closeModal' is clicked on
+
+28-10-2025T16:27:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_closeModal' is clicked on
+
+28-10-2025T16:27:30 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:27:30 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Registration/TC002" time="84.759" classname="Test Cases/Registration/TC002" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:27:30 - [TEST_CASE][PASSED] - Test Cases/Registration/TC002: Test Cases/Registration/TC002
+
+28-10-2025T16:27:30 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:27:30 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:27:30 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:27:30 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:27:30 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:27:43 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:27:43 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:27:43 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:27:43 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:27:43 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:27:43 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:27:43 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:27:48 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:27:48 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:27:48 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:27:48 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:48 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:27:48 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:27:48 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:27:48 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:48 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:27:48 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:27:48 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:27:48 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:27:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:27:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:27:50 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:27:50 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:27:51 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:27:51 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:52 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:27:52 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:27:52 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:27:52 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:27:52 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:27:52 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:27:52 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:27:52 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:27:52 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:27:57 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:27:57 - [TEST_STEP][PASSED] - data = findTestData("TestDataStudentRegistration"): null
+
+28-10-2025T16:27:57 - [TEST_STEP][PASSED] - firstName = data.getValue("first_name", 2): null
+
+28-10-2025T16:27:57 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(firstName, "Registration/FirstName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:27:57 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Registration/FirstName'
+
+28-10-2025T16:27:58 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' has attribute 'value' with value ''
+
+28-10-2025T16:27:58 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 
+
+28-10-2025T16:27:58 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:27:58 - [TEST_STEP][PASSED] - lastName = data.getValue("last_name", 2): null
+
+28-10-2025T16:27:58 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(lastName, "Registration/LastName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:27:58 - [MESSAGE][PASSED] - Text 'Santoso' is set on object 'Object Repository/Registration/LastName'
+
+28-10-2025T16:27:58 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' has attribute 'value' with value 'Santoso'
+
+28-10-2025T16:27:58 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Santoso
+
+28-10-2025T16:27:58 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:27:58 - [TEST_STEP][PASSED] - email = data.getValue("email_user", 2): null
+
+28-10-2025T16:27:58 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(email, "Registration/UserEmail"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:27:59 - [MESSAGE][PASSED] - Text 'budi.santoso@example.com' is set on object 'Object Repository/Registration/UserEmail'
+
+28-10-2025T16:27:59 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' has attribute 'value' with value 'budi.santoso@example.com'
+
+28-10-2025T16:27:59 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: budi.santoso@example.com
+
+28-10-2025T16:27:59 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:27:59 - [TEST_STEP][PASSED] - gender = data.getValue("gender_user", 2): null
+
+28-10-2025T16:27:59 - [TEST_STEP][PASSED] - registrationform.student_registrationform.SelectGender(gender): registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:27:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/gender_Male' is clicked on
+
+28-10-2025T16:27:59 - [MESSAGE][INFO] - Radio Button Male dipilih
+
+28-10-2025T16:27:59 - [MESSAGE][PASSED] - registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:27:59 - [TEST_STEP][PASSED] - mobile = data.getValue("mobile_user", 2): null
+
+28-10-2025T16:27:59 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(mobile, "Registration/UserNumber"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:28:00 - [MESSAGE][PASSED] - Text '0812322222' is set on object 'Object Repository/Registration/UserNumber'
+
+28-10-2025T16:28:00 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' has attribute 'value' with value '0812322222'
+
+28-10-2025T16:28:00 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 0812322222
+
+28-10-2025T16:28:00 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:28:00 - [TEST_STEP][PASSED] - click(findTestObject("Registration/Subjects")): Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:28:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:28:00 - [TEST_STEP][PASSED] - subjects = data.getValue("subjects_user", 2): null
+
+28-10-2025T16:28:00 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectSubjects(subjects, "Registration/Subjects"): Semua subjects berhasil diinput : Physics, Economics
+
+28-10-2025T16:28:01 - [MESSAGE][PASSED] - Text 'Physics' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:28:02 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:28:02 - [MESSAGE][INFO] - Berhasil pilih subject : Physics
+
+28-10-2025T16:28:02 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:28:02 - [MESSAGE][INFO] - Verifikasi subject muncul: Physics
+
+28-10-2025T16:28:03 - [MESSAGE][PASSED] - Text 'Economics' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:28:03 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:28:03 - [MESSAGE][INFO] - Berhasil pilih subject : Economics
+
+28-10-2025T16:28:04 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:28:04 - [MESSAGE][INFO] - Verifikasi subject muncul: Economics
+
+28-10-2025T16:28:04 - [MESSAGE][PASSED] - Semua subjects berhasil diinput : Physics, Economics
+
+28-10-2025T16:28:04 - [TEST_STEP][PASSED] - hobbies = data.getValue("hobbies_user", 2): null
+
+28-10-2025T16:28:04 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectHobby(hobbies): Checkbox 'Reading' berhasil dipilih.
+
+28-10-2025T16:28:04 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Reading' is: 'null'
+
+28-10-2025T16:28:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Reading' is clicked on
+
+28-10-2025T16:28:05 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:28:10 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:28:10 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Reading' is checked
+
+28-10-2025T16:28:10 - [MESSAGE][PASSED] - Checkbox 'Reading' berhasil dipilih.
+
+28-10-2025T16:28:10 - [TEST_STEP][PASSED] - filePath = findTestData("TestDataStudentRegistration").getValue("picture_user", 2): null
+
+28-10-2025T16:28:10 - [TEST_STEP][PASSED] - registrationform.student_registrationform.uploadFile(findTestObject("Registration/UploadPicture"), filePath): Upload file sukses
+
+28-10-2025T16:28:10 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:28:11 - [MESSAGE][PASSED] - File 'D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\budi.jpg' sent to object: 'Object Repository/Registration/UploadPicture'
+
+28-10-2025T16:28:11 - [MESSAGE][INFO] - File berhasil diupload : D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\budi.jpg
+
+28-10-2025T16:28:11 - [MESSAGE][PASSED] - Upload file sukses
+
+28-10-2025T16:28:11 - [TEST_STEP][PASSED] - address = data.getValue("address_user", 2): null
+
+28-10-2025T16:28:11 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(address, "Registration/CurrentAddress"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:28:11 - [MESSAGE][PASSED] - Text 'Jl. Sudirman No.2, Bandung' is set on object 'Object Repository/Registration/CurrentAddress'
+
+28-10-2025T16:28:11 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' has attribute 'value' with value 'Jl. Sudirman No.2, Bandung'
+
+28-10-2025T16:28:11 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Jl. Sudirman No.2, Bandung
+
+28-10-2025T16:28:11 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:28:11 - [TEST_STEP][PASSED] - state = data.getValue("state_user", 2): null
+
+28-10-2025T16:28:11 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(state, "Registration/State"): Dropdown berhasil dipilih : Uttar Pradesh
+
+28-10-2025T16:28:12 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:28:22 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:28:22 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:28:22 - [MESSAGE][PASSED] - Text 'Uttar Pradesh' is set on object 'Object Repository/Registration/State'
+
+28-10-2025T16:28:22 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/State'
+
+28-10-2025T16:28:22 - [MESSAGE][INFO] - Pilih Dropdown : Uttar Pradesh
+
+28-10-2025T16:28:22 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Uttar Pradesh
+
+28-10-2025T16:28:22 - [TEST_STEP][PASSED] - city = data.getValue("city_user", 2): null
+
+28-10-2025T16:28:22 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(city, "Registration/City"): Dropdown berhasil dipilih : Agra
+
+28-10-2025T16:28:23 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:28:33 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:28:33 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:28:33 - [MESSAGE][PASSED] - Text 'Agra' is set on object 'Object Repository/Registration/City'
+
+28-10-2025T16:28:34 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/City'
+
+28-10-2025T16:28:34 - [MESSAGE][INFO] - Pilih Dropdown : Agra
+
+28-10-2025T16:28:34 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Agra
+
+28-10-2025T16:28:34 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:28:39 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:28:39 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:28:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:28:39 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:28:44 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:28:44 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTidakTampil(): Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:28:44 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Registration/modal_thanks_for_submit' located by 'By.xpath: //div[@id='example-modal-sizes-title-lg' and text()='Thanks for submitting the form']' is not present after '3' second(s)
+
+28-10-2025T16:28:44 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:28:44 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:28:49 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:28:49 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:28:50 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-28-49.png]]
+
+28-10-2025T16:28:50 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:28:50 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:28:55 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:28:55 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:28:55 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Registration/TC003" time="106.775" classname="Test Cases/Registration/TC003" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:28:55 - [TEST_CASE][PASSED] - Test Cases/Registration/TC003: Test Cases/Registration/TC003
+
+28-10-2025T16:28:55 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:28:55 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:28:55 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:28:55 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:28:55 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:29:30 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:29:30 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:29:30 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:29:30 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:29:30 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:29:30 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:29:30 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:29:35 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:29:35 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:29:35 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:29:35 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:35 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:29:35 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:29:35 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:29:35 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:35 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:29:35 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:29:35 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:29:35 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:29:36 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:29:36 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:29:37 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:29:37 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:29:38 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:29:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:29:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:29:39 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:29:39 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:29:39 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:29:39 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:29:44 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:29:44 - [TEST_STEP][PASSED] - data = findTestData("TestDataStudentRegistration"): null
+
+28-10-2025T16:29:44 - [TEST_STEP][PASSED] - firstName = data.getValue("first_name", 3): null
+
+28-10-2025T16:29:44 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(firstName, "Registration/FirstName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:44 - [MESSAGE][PASSED] - Text 'Citra' is set on object 'Object Repository/Registration/FirstName'
+
+28-10-2025T16:29:44 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' has attribute 'value' with value 'Citra'
+
+28-10-2025T16:29:44 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Citra
+
+28-10-2025T16:29:44 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:44 - [TEST_STEP][PASSED] - lastName = data.getValue("last_name", 3): null
+
+28-10-2025T16:29:44 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(lastName, "Registration/LastName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:45 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Registration/LastName'
+
+28-10-2025T16:29:45 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' has attribute 'value' with value ''
+
+28-10-2025T16:29:45 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 
+
+28-10-2025T16:29:45 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:45 - [TEST_STEP][PASSED] - email = data.getValue("email_user", 3): null
+
+28-10-2025T16:29:45 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(email, "Registration/UserEmail"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:46 - [MESSAGE][PASSED] - Text 'citra.lestari@example.com' is set on object 'Object Repository/Registration/UserEmail'
+
+28-10-2025T16:29:46 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' has attribute 'value' with value 'citra.lestari@example.com'
+
+28-10-2025T16:29:46 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: citra.lestari@example.com
+
+28-10-2025T16:29:46 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:46 - [TEST_STEP][PASSED] - gender = data.getValue("gender_user", 3): null
+
+28-10-2025T16:29:46 - [TEST_STEP][PASSED] - registrationform.student_registrationform.SelectGender(gender): registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:29:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/gender_Female' is clicked on
+
+28-10-2025T16:29:46 - [MESSAGE][INFO] - Radio Button Female dipilih
+
+28-10-2025T16:29:46 - [MESSAGE][PASSED] - registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:29:46 - [TEST_STEP][PASSED] - mobile = data.getValue("mobile_user", 3): null
+
+28-10-2025T16:29:46 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(mobile, "Registration/UserNumber"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:47 - [MESSAGE][PASSED] - Text '0812333333' is set on object 'Object Repository/Registration/UserNumber'
+
+28-10-2025T16:29:47 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' has attribute 'value' with value '0812333333'
+
+28-10-2025T16:29:47 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 0812333333
+
+28-10-2025T16:29:47 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:47 - [TEST_STEP][PASSED] - click(findTestObject("Registration/Subjects")): Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:29:47 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:29:47 - [TEST_STEP][PASSED] - subjects = data.getValue("subjects_user", 3): null
+
+28-10-2025T16:29:47 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectSubjects(subjects, "Registration/Subjects"): Semua subjects berhasil diinput : Chemistry, Arts
+
+28-10-2025T16:29:48 - [MESSAGE][PASSED] - Text 'Chemistry' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:29:48 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:29:48 - [MESSAGE][INFO] - Berhasil pilih subject : Chemistry
+
+28-10-2025T16:29:49 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:29:49 - [MESSAGE][INFO] - Verifikasi subject muncul: Chemistry
+
+28-10-2025T16:29:49 - [MESSAGE][PASSED] - Text 'Arts' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:29:50 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:29:50 - [MESSAGE][INFO] - Berhasil pilih subject : Arts
+
+28-10-2025T16:29:50 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:29:50 - [MESSAGE][INFO] - Verifikasi subject muncul: Arts
+
+28-10-2025T16:29:50 - [MESSAGE][PASSED] - Semua subjects berhasil diinput : Chemistry, Arts
+
+28-10-2025T16:29:50 - [TEST_STEP][PASSED] - hobbies = data.getValue("hobbies_user", 3): null
+
+28-10-2025T16:29:50 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectHobby(hobbies): Checkbox 'Music' berhasil dipilih.
+
+28-10-2025T16:29:51 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Music' is: 'null'
+
+28-10-2025T16:29:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Music' is clicked on
+
+28-10-2025T16:29:52 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:29:57 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:29:57 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Music' is checked
+
+28-10-2025T16:29:57 - [MESSAGE][PASSED] - Checkbox 'Music' berhasil dipilih.
+
+28-10-2025T16:29:57 - [TEST_STEP][PASSED] - filePath = findTestData("TestDataStudentRegistration").getValue("picture_user", 3): null
+
+28-10-2025T16:29:57 - [TEST_STEP][PASSED] - registrationform.student_registrationform.uploadFile(findTestObject("Registration/UploadPicture"), filePath): Upload file sukses
+
+28-10-2025T16:29:57 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:29:57 - [MESSAGE][PASSED] - File 'D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\citra.jpg' sent to object: 'Object Repository/Registration/UploadPicture'
+
+28-10-2025T16:29:57 - [MESSAGE][INFO] - File berhasil diupload : D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\citra.jpg
+
+28-10-2025T16:29:57 - [MESSAGE][PASSED] - Upload file sukses
+
+28-10-2025T16:29:57 - [TEST_STEP][PASSED] - address = data.getValue("address_user", 3): null
+
+28-10-2025T16:29:57 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(address, "Registration/CurrentAddress"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:58 - [MESSAGE][PASSED] - Text 'Jl. Malioboro No.3, Yogyakarta' is set on object 'Object Repository/Registration/CurrentAddress'
+
+28-10-2025T16:29:58 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' has attribute 'value' with value 'Jl. Malioboro No.3, Yogyakarta'
+
+28-10-2025T16:29:58 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Jl. Malioboro No.3, Yogyakarta
+
+28-10-2025T16:29:58 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:29:58 - [TEST_STEP][PASSED] - state = data.getValue("state_user", 3): null
+
+28-10-2025T16:29:58 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(state, "Registration/State"): Dropdown berhasil dipilih : Haryana
+
+28-10-2025T16:29:58 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:30:08 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:30:09 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:30:09 - [MESSAGE][PASSED] - Text 'Haryana' is set on object 'Object Repository/Registration/State'
+
+28-10-2025T16:30:09 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/State'
+
+28-10-2025T16:30:09 - [MESSAGE][INFO] - Pilih Dropdown : Haryana
+
+28-10-2025T16:30:09 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Haryana
+
+28-10-2025T16:30:09 - [TEST_STEP][PASSED] - city = data.getValue("city_user", 3): null
+
+28-10-2025T16:30:09 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(city, "Registration/City"): Dropdown berhasil dipilih : Karnal
+
+28-10-2025T16:30:10 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:30:20 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:30:20 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:30:20 - [MESSAGE][PASSED] - Text 'Karnal' is set on object 'Object Repository/Registration/City'
+
+28-10-2025T16:30:20 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/City'
+
+28-10-2025T16:30:20 - [MESSAGE][INFO] - Pilih Dropdown : Karnal
+
+28-10-2025T16:30:20 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Karnal
+
+28-10-2025T16:30:20 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:30:25 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:30:25 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:30:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:30:26 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:30:31 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:30:31 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTidakTampil(): Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:30:31 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Registration/modal_thanks_for_submit' located by 'By.xpath: //div[@id='example-modal-sizes-title-lg' and text()='Thanks for submitting the form']' is not present after '3' second(s)
+
+28-10-2025T16:30:31 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:30:31 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:30:36 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:30:36 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:30:36 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-30-36.png]]
+
+28-10-2025T16:30:36 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:30:36 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:30:41 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:30:41 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:30:42 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Registration/TC004" time="104.394" classname="Test Cases/Registration/TC004" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:30:42 - [TEST_CASE][PASSED] - Test Cases/Registration/TC004: Test Cases/Registration/TC004
+
+28-10-2025T16:30:42 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:30:42 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:30:42 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:30:42 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:30:42 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:31:06 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:31:06 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:31:06 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:31:06 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:31:06 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:31:06 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:31:06 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:31:11 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:31:11 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:31:11 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:31:11 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:11 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:31:11 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:31:11 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:31:11 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:31:12 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:31:12 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:31:13 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:31:13 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:31:14 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:31:14 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:15 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:31:15 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:31:15 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:31:15 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:31:15 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:31:15 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:31:15 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:31:15 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:31:15 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:31:20 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:31:20 - [TEST_STEP][PASSED] - data = findTestData("TestDataStudentRegistration"): null
+
+28-10-2025T16:31:20 - [TEST_STEP][PASSED] - firstName = data.getValue("first_name", 4): null
+
+28-10-2025T16:31:20 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(firstName, "Registration/FirstName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:20 - [MESSAGE][PASSED] - Text 'Dewi' is set on object 'Object Repository/Registration/FirstName'
+
+28-10-2025T16:31:21 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' has attribute 'value' with value 'Dewi'
+
+28-10-2025T16:31:21 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Dewi
+
+28-10-2025T16:31:21 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:21 - [TEST_STEP][PASSED] - lastName = data.getValue("last_name", 4): null
+
+28-10-2025T16:31:21 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(lastName, "Registration/LastName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:21 - [MESSAGE][PASSED] - Text 'Anggraini' is set on object 'Object Repository/Registration/LastName'
+
+28-10-2025T16:31:21 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' has attribute 'value' with value 'Anggraini'
+
+28-10-2025T16:31:21 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Anggraini
+
+28-10-2025T16:31:21 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:21 - [TEST_STEP][PASSED] - email = data.getValue("email_user", 4): null
+
+28-10-2025T16:31:21 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(email, "Registration/UserEmail"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:22 - [MESSAGE][PASSED] - Text 'dewi.anggraini@example' is set on object 'Object Repository/Registration/UserEmail'
+
+28-10-2025T16:31:22 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' has attribute 'value' with value 'dewi.anggraini@example'
+
+28-10-2025T16:31:22 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: dewi.anggraini@example
+
+28-10-2025T16:31:22 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:22 - [TEST_STEP][PASSED] - gender = data.getValue("gender_user", 4): null
+
+28-10-2025T16:31:22 - [TEST_STEP][PASSED] - registrationform.student_registrationform.SelectGender(gender): registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:31:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/gender_Female' is clicked on
+
+28-10-2025T16:31:22 - [MESSAGE][INFO] - Radio Button Female dipilih
+
+28-10-2025T16:31:22 - [MESSAGE][PASSED] - registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:31:22 - [TEST_STEP][PASSED] - mobile = data.getValue("mobile_user", 4): null
+
+28-10-2025T16:31:22 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(mobile, "Registration/UserNumber"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:23 - [MESSAGE][PASSED] - Text '0812344444' is set on object 'Object Repository/Registration/UserNumber'
+
+28-10-2025T16:31:23 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' has attribute 'value' with value '0812344444'
+
+28-10-2025T16:31:23 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 0812344444
+
+28-10-2025T16:31:23 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:23 - [TEST_STEP][PASSED] - click(findTestObject("Registration/Subjects")): Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:31:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:31:24 - [TEST_STEP][PASSED] - subjects = data.getValue("subjects_user", 4): null
+
+28-10-2025T16:31:24 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectSubjects(subjects, "Registration/Subjects"): Semua subjects berhasil diinput : Biology, Accounting, Social Studies
+
+28-10-2025T16:31:24 - [MESSAGE][PASSED] - Text 'Biology' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:31:25 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:31:25 - [MESSAGE][INFO] - Berhasil pilih subject : Biology
+
+28-10-2025T16:31:25 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:31:25 - [MESSAGE][INFO] - Verifikasi subject muncul: Biology
+
+28-10-2025T16:31:26 - [MESSAGE][PASSED] - Text 'Accounting' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:31:26 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:31:26 - [MESSAGE][INFO] - Berhasil pilih subject : Accounting
+
+28-10-2025T16:31:27 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:31:27 - [MESSAGE][INFO] - Verifikasi subject muncul: Accounting
+
+28-10-2025T16:31:27 - [MESSAGE][PASSED] - Text 'Social Studies' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:31:28 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:31:28 - [MESSAGE][INFO] - Berhasil pilih subject : Social Studies
+
+28-10-2025T16:31:28 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:31:28 - [MESSAGE][INFO] - Verifikasi subject muncul: Social Studies
+
+28-10-2025T16:31:28 - [MESSAGE][PASSED] - Semua subjects berhasil diinput : Biology, Accounting, Social Studies
+
+28-10-2025T16:31:28 - [TEST_STEP][PASSED] - hobbies = data.getValue("hobbies_user", 4): null
+
+28-10-2025T16:31:28 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectHobby(hobbies): Checkbox 'Music' berhasil dipilih.
+
+28-10-2025T16:31:28 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Reading' is: 'null'
+
+28-10-2025T16:31:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Reading' is clicked on
+
+28-10-2025T16:31:30 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:31:35 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:31:35 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Reading' is checked
+
+28-10-2025T16:31:35 - [MESSAGE][PASSED] - Checkbox 'Reading' berhasil dipilih.
+
+28-10-2025T16:31:35 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Music' is: 'null'
+
+28-10-2025T16:31:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Music' is clicked on
+
+28-10-2025T16:31:36 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:31:41 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:31:41 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Music' is checked
+
+28-10-2025T16:31:41 - [MESSAGE][PASSED] - Checkbox 'Music' berhasil dipilih.
+
+28-10-2025T16:31:41 - [TEST_STEP][PASSED] - filePath = findTestData("TestDataStudentRegistration").getValue("picture_user", 4): null
+
+28-10-2025T16:31:41 - [TEST_STEP][PASSED] - registrationform.student_registrationform.uploadFile(findTestObject("Registration/UploadPicture"), filePath): Upload file sukses
+
+28-10-2025T16:31:41 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:31:42 - [MESSAGE][PASSED] - File 'D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\dewi.jpg' sent to object: 'Object Repository/Registration/UploadPicture'
+
+28-10-2025T16:31:42 - [MESSAGE][INFO] - File berhasil diupload : D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\dewi.jpg
+
+28-10-2025T16:31:42 - [MESSAGE][PASSED] - Upload file sukses
+
+28-10-2025T16:31:42 - [TEST_STEP][PASSED] - address = data.getValue("address_user", 4): null
+
+28-10-2025T16:31:42 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(address, "Registration/CurrentAddress"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:42 - [MESSAGE][PASSED] - Text 'Jl. Diponegoro No.4, Surabaya' is set on object 'Object Repository/Registration/CurrentAddress'
+
+28-10-2025T16:31:42 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' has attribute 'value' with value 'Jl. Diponegoro No.4, Surabaya'
+
+28-10-2025T16:31:42 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Jl. Diponegoro No.4, Surabaya
+
+28-10-2025T16:31:42 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:31:42 - [TEST_STEP][PASSED] - state = data.getValue("state_user", 4): null
+
+28-10-2025T16:31:42 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(state, "Registration/State"): Dropdown berhasil dipilih : Rajasthan
+
+28-10-2025T16:31:43 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:31:53 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:31:53 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:31:53 - [MESSAGE][PASSED] - Text 'Rajasthan' is set on object 'Object Repository/Registration/State'
+
+28-10-2025T16:31:54 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/State'
+
+28-10-2025T16:31:54 - [MESSAGE][INFO] - Pilih Dropdown : Rajasthan
+
+28-10-2025T16:31:54 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Rajasthan
+
+28-10-2025T16:31:54 - [TEST_STEP][PASSED] - city = data.getValue("city_user", 4): null
+
+28-10-2025T16:31:54 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(city, "Registration/City"): Dropdown berhasil dipilih : Jaipur
+
+28-10-2025T16:31:54 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:32:04 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:32:04 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:32:04 - [MESSAGE][PASSED] - Text 'Jaipur' is set on object 'Object Repository/Registration/City'
+
+28-10-2025T16:32:05 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/City'
+
+28-10-2025T16:32:05 - [MESSAGE][INFO] - Pilih Dropdown : Jaipur
+
+28-10-2025T16:32:05 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Jaipur
+
+28-10-2025T16:32:05 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:32:10 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:32:10 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:32:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:32:10 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:32:15 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:32:15 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTidakTampil(): Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:32:15 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Registration/modal_thanks_for_submit' located by 'By.xpath: //div[@id='example-modal-sizes-title-lg' and text()='Thanks for submitting the form']' is not present after '3' second(s)
+
+28-10-2025T16:32:15 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:32:15 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:32:20 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:32:20 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:32:21 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-32-20.png]]
+
+28-10-2025T16:32:21 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:32:21 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:32:26 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:32:26 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:32:26 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Registration/TC005" time="92.585" classname="Test Cases/Registration/TC005" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:32:26 - [TEST_CASE][PASSED] - Test Cases/Registration/TC005: Test Cases/Registration/TC005
+
+28-10-2025T16:32:26 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:32:26 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:32:26 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:32:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:32:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:32:33 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:32:33 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:32:33 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:32:33 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:32:33 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:32:33 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:32:33 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:32:38 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:32:38 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:32:38 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:32:38 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:32:38 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:32:39 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:32:39 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:32:40 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:32:40 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:32:41 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:32:41 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:32:46 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:32:46 - [TEST_STEP][PASSED] - data = findTestData("TestDataStudentRegistration"): null
+
+28-10-2025T16:32:47 - [TEST_STEP][PASSED] - firstName = data.getValue("first_name", 5): null
+
+28-10-2025T16:32:47 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(firstName, "Registration/FirstName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:47 - [MESSAGE][PASSED] - Text 'Eka' is set on object 'Object Repository/Registration/FirstName'
+
+28-10-2025T16:32:47 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' has attribute 'value' with value 'Eka'
+
+28-10-2025T16:32:47 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Eka
+
+28-10-2025T16:32:47 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:47 - [TEST_STEP][PASSED] - lastName = data.getValue("last_name", 5): null
+
+28-10-2025T16:32:47 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(lastName, "Registration/LastName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:48 - [MESSAGE][PASSED] - Text 'Pratama' is set on object 'Object Repository/Registration/LastName'
+
+28-10-2025T16:32:48 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' has attribute 'value' with value 'Pratama'
+
+28-10-2025T16:32:48 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Pratama
+
+28-10-2025T16:32:48 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:48 - [TEST_STEP][PASSED] - email = data.getValue("email_user", 5): null
+
+28-10-2025T16:32:48 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(email, "Registration/UserEmail"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:49 - [MESSAGE][PASSED] - Text 'eka.pratama@example.com' is set on object 'Object Repository/Registration/UserEmail'
+
+28-10-2025T16:32:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' has attribute 'value' with value 'eka.pratama@example.com'
+
+28-10-2025T16:32:49 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: eka.pratama@example.com
+
+28-10-2025T16:32:49 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:49 - [TEST_STEP][PASSED] - gender = data.getValue("gender_user", 5): null
+
+28-10-2025T16:32:49 - [TEST_STEP][PASSED] - registrationform.student_registrationform.SelectGender(gender): registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:32:49 - [MESSAGE][INFO] - Gender value tidak valid : 
+
+28-10-2025T16:32:49 - [MESSAGE][PASSED] - registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:32:49 - [TEST_STEP][PASSED] - mobile = data.getValue("mobile_user", 5): null
+
+28-10-2025T16:32:49 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(mobile, "Registration/UserNumber"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:49 - [MESSAGE][PASSED] - Text '0812355555' is set on object 'Object Repository/Registration/UserNumber'
+
+28-10-2025T16:32:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' has attribute 'value' with value '0812355555'
+
+28-10-2025T16:32:50 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 0812355555
+
+28-10-2025T16:32:50 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:32:50 - [TEST_STEP][PASSED] - click(findTestObject("Registration/Subjects")): Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:32:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:32:50 - [TEST_STEP][PASSED] - subjects = data.getValue("subjects_user", 5): null
+
+28-10-2025T16:32:50 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectSubjects(subjects, "Registration/Subjects"): Semua subjects berhasil diinput : English, Computer Science, Civics
+
+28-10-2025T16:32:51 - [MESSAGE][PASSED] - Text 'English' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:32:51 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:32:51 - [MESSAGE][INFO] - Berhasil pilih subject : English
+
+28-10-2025T16:32:52 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:32:52 - [MESSAGE][INFO] - Verifikasi subject muncul: English
+
+28-10-2025T16:32:52 - [MESSAGE][PASSED] - Text 'Computer Science' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:32:53 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:32:53 - [MESSAGE][INFO] - Berhasil pilih subject : Computer Science
+
+28-10-2025T16:32:53 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:32:53 - [MESSAGE][INFO] - Verifikasi subject muncul: Computer Science
+
+28-10-2025T16:32:53 - [MESSAGE][PASSED] - Text 'Civics' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:32:54 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:32:54 - [MESSAGE][INFO] - Berhasil pilih subject : Civics
+
+28-10-2025T16:32:54 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:32:54 - [MESSAGE][INFO] - Verifikasi subject muncul: Civics
+
+28-10-2025T16:32:54 - [MESSAGE][PASSED] - Semua subjects berhasil diinput : English, Computer Science, Civics
+
+28-10-2025T16:32:54 - [TEST_STEP][PASSED] - hobbies = data.getValue("hobbies_user", 5): null
+
+28-10-2025T16:32:54 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectHobby(hobbies): Checkbox 'Music' berhasil dipilih.
+
+28-10-2025T16:32:55 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Sport' is: 'null'
+
+28-10-2025T16:32:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Sport' is clicked on
+
+28-10-2025T16:32:56 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:33:01 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:33:01 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Sport' is checked
+
+28-10-2025T16:33:01 - [MESSAGE][PASSED] - Checkbox 'Sports' berhasil dipilih.
+
+28-10-2025T16:33:01 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Reading' is: 'null'
+
+28-10-2025T16:33:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Reading' is clicked on
+
+28-10-2025T16:33:02 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:33:07 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:33:07 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Reading' is checked
+
+28-10-2025T16:33:07 - [MESSAGE][PASSED] - Checkbox 'Reading' berhasil dipilih.
+
+28-10-2025T16:33:08 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Music' is: 'null'
+
+28-10-2025T16:33:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Music' is clicked on
+
+28-10-2025T16:33:09 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:33:14 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:33:14 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Music' is checked
+
+28-10-2025T16:33:14 - [MESSAGE][PASSED] - Checkbox 'Music' berhasil dipilih.
+
+28-10-2025T16:33:14 - [TEST_STEP][PASSED] - filePath = findTestData("TestDataStudentRegistration").getValue("picture_user", 1): null
+
+28-10-2025T16:33:14 - [TEST_STEP][PASSED] - registrationform.student_registrationform.uploadFile(findTestObject("Registration/UploadPicture"), filePath): Upload file sukses
+
+28-10-2025T16:33:14 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:33:14 - [MESSAGE][PASSED] - File 'D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\andi.jpg' sent to object: 'Object Repository/Registration/UploadPicture'
+
+28-10-2025T16:33:14 - [MESSAGE][INFO] - File berhasil diupload : D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\andi.jpg
+
+28-10-2025T16:33:14 - [MESSAGE][PASSED] - Upload file sukses
+
+28-10-2025T16:33:14 - [TEST_STEP][PASSED] - address = data.getValue("address_user", 5): null
+
+28-10-2025T16:33:14 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(address, "Registration/CurrentAddress"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:33:15 - [MESSAGE][PASSED] - Text 'Jl. Gatot Subroto No.5, Medan' is set on object 'Object Repository/Registration/CurrentAddress'
+
+28-10-2025T16:33:15 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' has attribute 'value' with value 'Jl. Gatot Subroto No.5, Medan'
+
+28-10-2025T16:33:15 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Jl. Gatot Subroto No.5, Medan
+
+28-10-2025T16:33:15 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:33:15 - [TEST_STEP][PASSED] - state = data.getValue("state_user", 5): null
+
+28-10-2025T16:33:15 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(state, "Registration/State"): Dropdown berhasil dipilih : NCR
+
+28-10-2025T16:33:15 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:33:25 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:33:26 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:33:26 - [MESSAGE][PASSED] - Text 'NCR' is set on object 'Object Repository/Registration/State'
+
+28-10-2025T16:33:26 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/State'
+
+28-10-2025T16:33:26 - [MESSAGE][INFO] - Pilih Dropdown : NCR
+
+28-10-2025T16:33:26 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : NCR
+
+28-10-2025T16:33:26 - [TEST_STEP][PASSED] - city = data.getValue("city_user", 5): null
+
+28-10-2025T16:33:26 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(city, "Registration/City"): Dropdown berhasil dipilih : Noida
+
+28-10-2025T16:33:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:33:37 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:33:37 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:33:37 - [MESSAGE][PASSED] - Text 'Noida' is set on object 'Object Repository/Registration/City'
+
+28-10-2025T16:33:37 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/City'
+
+28-10-2025T16:33:37 - [MESSAGE][INFO] - Pilih Dropdown : Noida
+
+28-10-2025T16:33:37 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Noida
+
+28-10-2025T16:33:37 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:33:42 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:33:42 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:33:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:33:43 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:33:48 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:33:48 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTidakTampil(): Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:33:48 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Registration/modal_thanks_for_submit' located by 'By.xpath: //div[@id='example-modal-sizes-title-lg' and text()='Thanks for submitting the form']' is not present after '3' second(s)
+
+28-10-2025T16:33:48 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:33:48 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:33:53 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:33:53 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:33:53 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-33-53.png]]
+
+28-10-2025T16:33:53 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:33:53 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:33:58 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:33:58 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:33:59 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Registration/TC006" time="96.281" classname="Test Cases/Registration/TC006" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:33:59 - [TEST_CASE][PASSED] - Test Cases/Registration/TC006: Test Cases/Registration/TC006
+
+28-10-2025T16:33:59 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:33:59 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:33:59 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:33:59 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:33:59 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:34:23 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:34:23 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:34:23 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:34:23 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:34:23 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:34:23 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:34:23 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:34:28 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:34:28 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:34:28 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:34:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:34:29 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:34:29 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:34:30 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:34:30 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:34:31 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:34:31 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:32 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:34:32 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:34:32 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:34:32 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:32 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:34:32 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:34:32 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:34:32 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:34:32 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:34:32 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:34:32 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:34:32 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:34:32 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:34:37 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:34:37 - [TEST_STEP][PASSED] - data = findTestData("TestDataStudentRegistration"): null
+
+28-10-2025T16:34:37 - [TEST_STEP][PASSED] - firstName = data.getValue("first_name", 6): null
+
+28-10-2025T16:34:37 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(firstName, "Registration/FirstName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:38 - [MESSAGE][PASSED] - Text 'Firly' is set on object 'Object Repository/Registration/FirstName'
+
+28-10-2025T16:34:38 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' has attribute 'value' with value 'Firly'
+
+28-10-2025T16:34:38 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Firly
+
+28-10-2025T16:34:38 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:38 - [TEST_STEP][PASSED] - lastName = data.getValue("last_name", 6): null
+
+28-10-2025T16:34:38 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(lastName, "Registration/LastName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:38 - [MESSAGE][PASSED] - Text 'Setiawan' is set on object 'Object Repository/Registration/LastName'
+
+28-10-2025T16:34:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' has attribute 'value' with value 'Setiawan'
+
+28-10-2025T16:34:39 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Setiawan
+
+28-10-2025T16:34:39 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:39 - [TEST_STEP][PASSED] - email = data.getValue("email_user", 6): null
+
+28-10-2025T16:34:39 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(email, "Registration/UserEmail"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:39 - [MESSAGE][PASSED] - Text 'firly.setiawan@example.com' is set on object 'Object Repository/Registration/UserEmail'
+
+28-10-2025T16:34:39 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' has attribute 'value' with value 'firly.setiawan@example.com'
+
+28-10-2025T16:34:39 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: firly.setiawan@example.com
+
+28-10-2025T16:34:39 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:39 - [TEST_STEP][PASSED] - gender = data.getValue("gender_user", 6): null
+
+28-10-2025T16:34:39 - [TEST_STEP][PASSED] - registrationform.student_registrationform.SelectGender(gender): registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:34:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/gender_Male' is clicked on
+
+28-10-2025T16:34:40 - [MESSAGE][INFO] - Radio Button Male dipilih
+
+28-10-2025T16:34:40 - [MESSAGE][PASSED] - registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:34:40 - [TEST_STEP][PASSED] - mobile = data.getValue("mobile_user", 6): null
+
+28-10-2025T16:34:40 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(mobile, "Registration/UserNumber"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:40 - [MESSAGE][PASSED] - Text '081236' is set on object 'Object Repository/Registration/UserNumber'
+
+28-10-2025T16:34:40 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' has attribute 'value' with value '081236'
+
+28-10-2025T16:34:40 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 081236
+
+28-10-2025T16:34:40 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:40 - [TEST_STEP][PASSED] - click(findTestObject("Registration/Subjects")): Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:34:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:34:41 - [TEST_STEP][PASSED] - subjects = data.getValue("subjects_user", 6): null
+
+28-10-2025T16:34:41 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectSubjects(subjects, "Registration/Subjects"): Semua subjects berhasil diinput : Arts, Biology
+
+28-10-2025T16:34:41 - [MESSAGE][PASSED] - Text 'Arts' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:34:42 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:34:42 - [MESSAGE][INFO] - Berhasil pilih subject : Arts
+
+28-10-2025T16:34:42 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:34:42 - [MESSAGE][INFO] - Verifikasi subject muncul: Arts
+
+28-10-2025T16:34:43 - [MESSAGE][PASSED] - Text 'Biology' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:34:43 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:34:43 - [MESSAGE][INFO] - Berhasil pilih subject : Biology
+
+28-10-2025T16:34:44 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:34:44 - [MESSAGE][INFO] - Verifikasi subject muncul: Biology
+
+28-10-2025T16:34:44 - [MESSAGE][PASSED] - Semua subjects berhasil diinput : Arts, Biology
+
+28-10-2025T16:34:44 - [TEST_STEP][PASSED] - hobbies = data.getValue("hobbies_user", 6): null
+
+28-10-2025T16:34:44 - [TEST_STEP][WARNING] - registrationform.student_registrationform.selectHobby(hobbies): Hobby tidak dikenal : Sport
+
+28-10-2025T16:34:44 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Music' is: 'null'
+
+28-10-2025T16:34:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Music' is clicked on
+
+28-10-2025T16:34:45 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:34:50 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:34:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Music' is checked
+
+28-10-2025T16:34:50 - [MESSAGE][PASSED] - Checkbox 'Music' berhasil dipilih.
+
+28-10-2025T16:34:50 - [MESSAGE][WARNING] - Hobby tidak dikenal : Sport
+
+28-10-2025T16:34:50 - [TEST_STEP][PASSED] - filePath = findTestData("TestDataStudentRegistration").getValue("picture_user", 6): null
+
+28-10-2025T16:34:50 - [TEST_STEP][PASSED] - registrationform.student_registrationform.uploadFile(findTestObject("Registration/UploadPicture"), filePath): Upload file sukses
+
+28-10-2025T16:34:51 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:34:51 - [MESSAGE][PASSED] - File 'D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\firly.jpg' sent to object: 'Object Repository/Registration/UploadPicture'
+
+28-10-2025T16:34:51 - [MESSAGE][INFO] - File berhasil diupload : D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\firly.jpg
+
+28-10-2025T16:34:51 - [MESSAGE][PASSED] - Upload file sukses
+
+28-10-2025T16:34:51 - [TEST_STEP][PASSED] - address = data.getValue("address_user", 6): null
+
+28-10-2025T16:34:51 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(address, "Registration/CurrentAddress"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:51 - [MESSAGE][PASSED] - Text 'Jl. Merdeka No.6, Jakarta' is set on object 'Object Repository/Registration/CurrentAddress'
+
+28-10-2025T16:34:52 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' has attribute 'value' with value 'Jl. Merdeka No.6, Jakarta'
+
+28-10-2025T16:34:52 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Jl. Merdeka No.6, Jakarta
+
+28-10-2025T16:34:52 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:34:52 - [TEST_STEP][PASSED] - state = data.getValue("state_user", 6): null
+
+28-10-2025T16:34:52 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(state, "Registration/State"): Dropdown berhasil dipilih : Haryana
+
+28-10-2025T16:34:52 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:35:02 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:35:02 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:35:02 - [MESSAGE][PASSED] - Text 'Haryana' is set on object 'Object Repository/Registration/State'
+
+28-10-2025T16:35:03 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/State'
+
+28-10-2025T16:35:03 - [MESSAGE][INFO] - Pilih Dropdown : Haryana
+
+28-10-2025T16:35:03 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Haryana
+
+28-10-2025T16:35:03 - [TEST_STEP][PASSED] - city = data.getValue("city_user", 6): null
+
+28-10-2025T16:35:03 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(city, "Registration/City"): Dropdown berhasil dipilih : Karnal
+
+28-10-2025T16:35:03 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:35:13 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:35:13 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:35:13 - [MESSAGE][PASSED] - Text 'Karnal' is set on object 'Object Repository/Registration/City'
+
+28-10-2025T16:35:14 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/City'
+
+28-10-2025T16:35:14 - [MESSAGE][INFO] - Pilih Dropdown : Karnal
+
+28-10-2025T16:35:14 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Karnal
+
+28-10-2025T16:35:14 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:35:19 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:35:19 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:35:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:35:19 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:35:24 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:35:24 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTidakTampil(): Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:35:24 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Registration/modal_thanks_for_submit' located by 'By.xpath: //div[@id='example-modal-sizes-title-lg' and text()='Thanks for submitting the form']' is not present after '3' second(s)
+
+28-10-2025T16:35:24 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:35:24 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:35:29 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:35:29 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:35:30 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-35-29.png]]
+
+28-10-2025T16:35:30 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:35:30 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:35:35 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:35:35 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:35:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Registration/TC007" time="84.086" classname="Test Cases/Registration/TC007" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:35:35 - [TEST_CASE][PASSED] - Test Cases/Registration/TC007: Test Cases/Registration/TC007
+
+28-10-2025T16:35:35 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:35:35 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:35:35 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:35:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:35:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:35:41 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:35:41 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:35:41 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:35:41 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:35:41 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:35:41 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:35:41 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:35:46 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:35:46 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:35:46 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:35:46 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:46 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:35:46 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:35:46 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:35:46 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:46 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:35:46 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:35:46 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:35:46 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:35:47 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:35:47 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:35:48 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:35:48 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:35:49 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:35:49 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:35:50 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:35:50 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:35:50 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:35:50 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:35:50 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:35:55 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:35:55 - [TEST_STEP][PASSED] - data = findTestData("TestDataStudentRegistration"): null
+
+28-10-2025T16:35:55 - [TEST_STEP][PASSED] - firstName = data.getValue("first_name", 7): null
+
+28-10-2025T16:35:55 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(firstName, "Registration/FirstName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:55 - [MESSAGE][PASSED] - Text 'Gusti' is set on object 'Object Repository/Registration/FirstName'
+
+28-10-2025T16:35:55 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' has attribute 'value' with value 'Gusti'
+
+28-10-2025T16:35:55 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Gusti
+
+28-10-2025T16:35:55 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:55 - [TEST_STEP][PASSED] - lastName = data.getValue("last_name", 7): null
+
+28-10-2025T16:35:55 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(lastName, "Registration/LastName"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:56 - [MESSAGE][PASSED] - Text 'Adijaya' is set on object 'Object Repository/Registration/LastName'
+
+28-10-2025T16:35:56 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' has attribute 'value' with value 'Adijaya'
+
+28-10-2025T16:35:56 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Adijaya
+
+28-10-2025T16:35:56 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:56 - [TEST_STEP][PASSED] - email = data.getValue("email_user", 7): null
+
+28-10-2025T16:35:56 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(email, "Registration/UserEmail"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:57 - [MESSAGE][PASSED] - Text 'gusti.adijaya@example.com' is set on object 'Object Repository/Registration/UserEmail'
+
+28-10-2025T16:35:57 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' has attribute 'value' with value 'gusti.adijaya@example.com'
+
+28-10-2025T16:35:57 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: gusti.adijaya@example.com
+
+28-10-2025T16:35:57 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:57 - [TEST_STEP][PASSED] - gender = data.getValue("gender_user", 7): null
+
+28-10-2025T16:35:57 - [TEST_STEP][PASSED] - registrationform.student_registrationform.SelectGender(gender): registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:35:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/gender_Male' is clicked on
+
+28-10-2025T16:35:57 - [MESSAGE][INFO] - Radio Button Male dipilih
+
+28-10-2025T16:35:57 - [MESSAGE][PASSED] - registrationform.student_registrationform.SelectGender is PASSED
+
+28-10-2025T16:35:57 - [TEST_STEP][PASSED] - mobile = data.getValue("mobile_user", 7): null
+
+28-10-2025T16:35:57 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(mobile, "Registration/UserNumber"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:58 - [MESSAGE][PASSED] - Text '081237#AB?' is set on object 'Object Repository/Registration/UserNumber'
+
+28-10-2025T16:35:58 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' has attribute 'value' with value '081237#AB?'
+
+28-10-2025T16:35:58 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: 081237#AB?
+
+28-10-2025T16:35:58 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:35:58 - [TEST_STEP][PASSED] - click(findTestObject("Registration/Subjects")): Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:35:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/Subjects' is clicked on
+
+28-10-2025T16:35:58 - [TEST_STEP][PASSED] - subjects = data.getValue("subjects_user", 7): null
+
+28-10-2025T16:35:58 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectSubjects(subjects, "Registration/Subjects"): Semua subjects berhasil diinput : Computer Science, Civics
+
+28-10-2025T16:35:59 - [MESSAGE][PASSED] - Text 'Computer Science' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:35:59 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:35:59 - [MESSAGE][INFO] - Berhasil pilih subject : Computer Science
+
+28-10-2025T16:36:00 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:36:00 - [MESSAGE][INFO] - Verifikasi subject muncul: Computer Science
+
+28-10-2025T16:36:00 - [MESSAGE][PASSED] - Text 'Civics' is set on object 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:36:01 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/Subjects'
+
+28-10-2025T16:36:01 - [MESSAGE][INFO] - Berhasil pilih subject : Civics
+
+28-10-2025T16:36:01 - [MESSAGE][PASSED] - Object '' is present
+
+28-10-2025T16:36:01 - [MESSAGE][INFO] - Verifikasi subject muncul: Civics
+
+28-10-2025T16:36:01 - [MESSAGE][PASSED] - Semua subjects berhasil diinput : Computer Science, Civics
+
+28-10-2025T16:36:01 - [TEST_STEP][PASSED] - hobbies = data.getValue("hobbies_user", 7): null
+
+28-10-2025T16:36:01 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectHobby(hobbies): Checkbox 'Sports' berhasil dipilih.
+
+28-10-2025T16:36:01 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Reading' is: 'null'
+
+28-10-2025T16:36:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Reading' is clicked on
+
+28-10-2025T16:36:03 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:36:08 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:36:08 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Reading' is checked
+
+28-10-2025T16:36:08 - [MESSAGE][PASSED] - Checkbox 'Reading' berhasil dipilih.
+
+28-10-2025T16:36:08 - [MESSAGE][PASSED] - Attribute 'checked' of object 'Object Repository/Registration/klik_hobbies_Sport' is: 'null'
+
+28-10-2025T16:36:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/hobbies_Sport' is clicked on
+
+28-10-2025T16:36:09 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+28-10-2025T16:36:14 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:36:14 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/klik_hobbies_Sport' is checked
+
+28-10-2025T16:36:14 - [MESSAGE][PASSED] - Checkbox 'Sports' berhasil dipilih.
+
+28-10-2025T16:36:14 - [TEST_STEP][PASSED] - filePath = findTestData("TestDataStudentRegistration").getValue("picture_user", 1): null
+
+28-10-2025T16:36:14 - [TEST_STEP][PASSED] - registrationform.student_registrationform.uploadFile(findTestObject("Registration/UploadPicture"), filePath): Upload file sukses
+
+28-10-2025T16:36:15 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:36:15 - [MESSAGE][PASSED] - File 'D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\andi.jpg' sent to object: 'Object Repository/Registration/UploadPicture'
+
+28-10-2025T16:36:15 - [MESSAGE][INFO] - File berhasil diupload : D:\Projects\KatalonStudio\Clone\Test_DemoQA\Test Data\andi.jpg
+
+28-10-2025T16:36:15 - [MESSAGE][PASSED] - Upload file sukses
+
+28-10-2025T16:36:15 - [TEST_STEP][PASSED] - address = data.getValue("address_user", 7): null
+
+28-10-2025T16:36:15 - [TEST_STEP][PASSED] - registrationform.student_registrationform.InputField(address, "Registration/CurrentAddress"): Berhasil Input & Verifikasi Field
+
+28-10-2025T16:36:15 - [MESSAGE][PASSED] - Text 'Jl. Sudirman No.7, Bandung' is set on object 'Object Repository/Registration/CurrentAddress'
+
+28-10-2025T16:36:16 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' has attribute 'value' with value 'Jl. Sudirman No.7, Bandung'
+
+28-10-2025T16:36:16 - [MESSAGE][INFO] - Field berhasil diisi dan diverifikasi: Jl. Sudirman No.7, Bandung
+
+28-10-2025T16:36:16 - [MESSAGE][PASSED] - Berhasil Input & Verifikasi Field
+
+28-10-2025T16:36:16 - [TEST_STEP][PASSED] - state = data.getValue("state_user", 7): null
+
+28-10-2025T16:36:16 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(state, "Registration/State"): Dropdown berhasil dipilih : Rajasthan
+
+28-10-2025T16:36:16 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:36:26 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:36:26 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:36:26 - [MESSAGE][PASSED] - Text 'Rajasthan' is set on object 'Object Repository/Registration/State'
+
+28-10-2025T16:36:27 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/State'
+
+28-10-2025T16:36:27 - [MESSAGE][INFO] - Pilih Dropdown : Rajasthan
+
+28-10-2025T16:36:27 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Rajasthan
+
+28-10-2025T16:36:27 - [TEST_STEP][PASSED] - city = data.getValue("city_user", 7): null
+
+28-10-2025T16:36:27 - [TEST_STEP][PASSED] - registrationform.student_registrationform.selectDropdown(city, "Registration/City"): Dropdown berhasil dipilih : Jaipur
+
+28-10-2025T16:36:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:36:37 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:36:37 - [MESSAGE][WARNING] - Waiting for element timed out
+
+28-10-2025T16:36:37 - [MESSAGE][PASSED] - Text 'Jaipur' is set on object 'Object Repository/Registration/City'
+
+28-10-2025T16:36:38 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Registration/City'
+
+28-10-2025T16:36:38 - [MESSAGE][INFO] - Pilih Dropdown : Jaipur
+
+28-10-2025T16:36:38 - [MESSAGE][PASSED] - Dropdown berhasil dipilih : Jaipur
+
+28-10-2025T16:36:38 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:36:43 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:36:43 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:36:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:36:43 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:36:48 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:36:48 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTidakTampil(): Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:36:48 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Registration/modal_thanks_for_submit' located by 'By.xpath: //div[@id='example-modal-sizes-title-lg' and text()='Thanks for submitting the form']' is not present after '3' second(s)
+
+28-10-2025T16:36:48 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:36:48 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:36:53 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:36:53 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:36:54 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-36-53.png]]
+
+28-10-2025T16:36:54 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:36:54 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:36:59 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:36:59 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:36:59 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Registration/TC008" time="45.792" classname="Test Cases/Registration/TC008" status="PASSED">
+         <system-out><![CDATA[28-10-2025T16:36:59 - [TEST_CASE][PASSED] - Test Cases/Registration/TC008: Test Cases/Registration/TC008
+
+28-10-2025T16:36:59 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Registration/RegistrationForm/RegistrationScreen"), [:], OPTIONAL): Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:36:59 - [TEST_CASE][PASSED] - Test Cases/Registration/RegistrationForm/RegistrationScreen: Test Cases/Registration/RegistrationForm/RegistrationScreen
+
+28-10-2025T16:36:59 - [TEST_STEP][PASSED] - openBrowser(urlRegist): Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:36:59 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+28-10-2025T16:36:59 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+28-10-2025T16:37:20 - [MESSAGE][PASSED] - Browser is opened with url: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:37:20 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+28-10-2025T16:37:20 - [MESSAGE][PASSED] - Current window maximized
+
+28-10-2025T16:37:20 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifyURL("https://demoqa.com/automation-practice-form"): URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:37:20 - [MESSAGE][PASSED] - Current window's url is: 'https://demoqa.com/automation-practice-form'
+
+28-10-2025T16:37:20 - [MESSAGE][PASSED] - URL sesuai: https://demoqa.com/automation-practice-form
+
+28-10-2025T16:37:20 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:37:25 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - elements = [findTestObject("Registration/FirstName"), findTestObject("Registration/LastName"), findTestObject("Registration/UserEmail"), findTestObject("Registration/gender_Male"), findTestObject("Registration/gender_Female"), findTestObject("Registration/UserNumber"), findTestObject("Registration/DateofBirth"), findTestObject("Registration/Subjects"), findTestObject("Registration/hobbies_Sport"), findTestObject("Registration/hobbies_Reading"), findTestObject("Registration/hobbies_Music"), findTestObject("Registration/UploadPicture"), findTestObject("Registration/CurrentAddress"), findTestObject("Registration/State"), findTestObject("Registration/City"), findTestObject("Registration/button_Submit")]: null
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - for (com.kms.katalon.core.testobject.TestObject element : elements): null
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:25 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/FirstName' is visible
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:37:25 - [MESSAGE][PASSED] - Element Object Repository/Registration/FirstName terlihat
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:25 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/LastName' is visible
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:37:25 - [MESSAGE][PASSED] - Element Object Repository/Registration/LastName terlihat
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:25 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserEmail' is visible
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:37:25 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserEmail terlihat
+
+28-10-2025T16:37:25 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Male' is visible
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Male terlihat
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/gender_Female' is visible
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Element Object Repository/Registration/gender_Female terlihat
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UserNumber' is visible
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Element Object Repository/Registration/UserNumber terlihat
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/DateofBirth' is visible
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:37:26 - [MESSAGE][PASSED] - Element Object Repository/Registration/DateofBirth terlihat
+
+28-10-2025T16:37:26 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/Subjects' is visible
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/Subjects terlihat
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Sport' is visible
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Sport terlihat
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Reading' is visible
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Reading terlihat
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/hobbies_Music' is visible
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:37:27 - [MESSAGE][PASSED] - Element Object Repository/Registration/hobbies_Music terlihat
+
+28-10-2025T16:37:27 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/UploadPicture' is visible
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/UploadPicture terlihat
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/CurrentAddress' is visible
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/CurrentAddress terlihat
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/State' is visible
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/State terlihat
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/City' is visible
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/City terlihat
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - if (verifyElementVisible(element, OPTIONAL)): null
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Object 'Object Repository/Registration/button_Submit' is visible
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - markPassed(Element $element.getObjectId() terlihat): Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Element Object Repository/Registration/button_Submit terlihat
+
+28-10-2025T16:37:28 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Registration/RegistrationForm/RegistrationScreen' successfully
+
+28-10-2025T16:37:28 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:37:33 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:37:33 - [TEST_STEP][PASSED] - click(findTestObject("Registration/button_Submit")): Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:37:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Registration/button_Submit' is clicked on
+
+28-10-2025T16:37:34 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:37:39 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:37:39 - [TEST_STEP][PASSED] - registrationform.student_registrationform.verifikasiModalTidakTampil(): Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:37:39 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Registration/modal_thanks_for_submit' located by 'By.xpath: //div[@id='example-modal-sizes-title-lg' and text()='Thanks for submitting the form']' is not present after '3' second(s)
+
+28-10-2025T16:37:39 - [MESSAGE][PASSED] - Modal Thanks for submitting the form tidak tampil
+
+28-10-2025T16:37:39 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+28-10-2025T16:37:44 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+28-10-2025T16:37:44 - [TEST_STEP][PASSED] - registrationform.student_registrationform.takeScreenshot(): registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:37:45 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\Projects\\KatalonStudio\\Clone\\Test_DemoQA\\Reports\\20251028_162549\\RegistrationForm\\Student_Registration_Form\\20251028_162550\\D:/Projects/KatalonStudio/Clone/Test_DemoQA/Screenshots/Registration/registration_page_28-10-2025_16-37-44.png]]
+
+28-10-2025T16:37:45 - [MESSAGE][PASSED] - registrationform.student_registrationform.takeScreenshot is PASSED
+
+28-10-2025T16:37:45 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+28-10-2025T16:37:45 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[28-10-2025T16:25:52 - [TEST_SUITE][PASSED] - Student_Registration_Form: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

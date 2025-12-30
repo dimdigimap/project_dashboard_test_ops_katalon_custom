@@ -1,0 +1,1281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="LPG" time="314.487" tests="18" failures="0" errors="0">
+   <testsuite name="LPG" tests="18" failures="0" errors="0" time="314.487" skipped="0" timestamp="2025-08-10 19:22:42" hostname="bayuanugrah - localhost" id="Test Suites/LPG/LPG">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform" value=""/>
+         <property name="logFolder" value="/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240"/>
+         <property name="logFiles" value="/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/execution0.log"/>
+         <property name="attachments" value="/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828624117.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828637869.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828651521.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828665898.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828676278.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828688963.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828719141.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828740696.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828756233.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828776718.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828797888.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828821753.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828836458.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828850414.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828860747.png, /Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828876422.png"/>
+         <property name="hostName" value="bayuanugrah - localhost"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="8.6.9.208"/>
+         <property name="browser" value="Chrome 138.0.0.0"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="sessionId" value="6065825a2de59e738a26cd5b804b4718"/>
+         <property name="seleniumVersion" value="3.141.59"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/Auth/12. Login menggunakan superadmin - Prod" time="30.219" classname="Test Cases/Auth/12. Login menggunakan superadmin - Prod" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:22:43 - [TEST_CASE][PASSED] - Test Cases/Auth/12. Login menggunakan superadmin - Prod: Test Cases/Auth/12. Login menggunakan superadmin - Prod
+
+2025-08-10 19:22:43 - [TEST_STEP][PASSED] - datalist = "Data Files/Auth/Akun": null
+
+2025-08-10 19:22:43 - [TEST_STEP][PASSED] - nama_pengguna = findTestData(datalist).getValue(3, 19): null
+
+2025-08-10 19:22:43 - [TEST_STEP][PASSED] - kata_sandi = findTestData(datalist).getValue(4, 19): null
+
+2025-08-10 19:22:43 - [TEST_STEP][PASSED] - general.login(nama_pengguna, kata_sandi): Object: 'Object Repository/Halaman Login/Button Masuk' is clicked on
+
+2025-08-10 19:22:44 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+2025-08-10 19:22:44 - [MESSAGE][INFO] - User set preference: ['prefs', '{download.prompt_for_download=false, safebrowsing.enabled=true, safebrowsing.disable_download_protection=true}']
+
+2025-08-10 19:22:44 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+2025-08-10 19:22:51 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+2025-08-10 19:22:52 - [MESSAGE][PASSED] - Current window maximized
+
+2025-08-10 19:22:54 - [MESSAGE][PASSED] - Navigate to 'https://mantra.pnm.co.id/' successfully
+
+2025-08-10 19:22:59 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-08-10 19:22:59 - [MESSAGE][PASSED] - Wait for page load successfully
+
+2025-08-10 19:23:00 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Field Nama Pengguna' is visible
+
+2025-08-10 19:23:01 - [MESSAGE][PASSED] - Text 'Ahsnugraha0809 ' is set on object 'Object Repository/Halaman Login/Field Nama Pengguna'
+
+2025-08-10 19:23:02 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Field Kata Sandi' is visible
+
+2025-08-10 19:23:02 - [MESSAGE][PASSED] - Text 'N@sional001' is set on object 'Object Repository/Halaman Login/Field Kata Sandi'
+
+2025-08-10 19:23:03 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Button Masuk' is visible
+
+2025-08-10 19:23:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Halaman Login/Button Masuk' is clicked on
+
+2025-08-10 19:23:03 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Menu/Menu Dashboard"), 10, STOP_ON_FAILURE): Object 'Object Repository/Menu/Menu Dashboard' is visible
+
+2025-08-10 19:23:13 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Dashboard' is visible]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Pipeline/LPG/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile" time="32.523" classname="Test Cases/Pipeline/LPG/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:23:13 - [TEST_CASE][PASSED] - Test Cases/Pipeline/LPG/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile: Test Cases/Pipeline/LPG/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile
+
+2025-08-10 19:23:13 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:23:13 - [TEST_STEP][PASSED] - database.connectDB(urlDatabasePipeline, userDatabasePipeline, passDatabasePipeline): null
+
+2025-08-10 19:23:14 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_pipeline, sector_classification_description FROM Pipeline where sector_classification_description = 'NETRAL' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:23:15 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:23:15 - [TEST_STEP][PASSED] - id_pipeline = query.getString("id_pipeline"): null
+
+2025-08-10 19:23:15 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:23:15 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Pra Pembiayaan")): Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:23:20 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Pra Pembiayaan' is visible
+
+2025-08-10 19:23:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:23:21 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Pipeline")): Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:23:22 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Pipeline' is visible
+
+2025-08-10 19:23:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:23:23 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Pipeline/Tabel Pipeline"), 0): Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:23:23 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-08-10 19:23:32 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:23:32 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Pipeline/Field Search Pipeline"), id_pipeline): Text '12508100003' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:23:32 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Field Search Pipeline' is visible
+
+2025-08-10 19:23:34 - [MESSAGE][PASSED] - Text '12508100003' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:23:34 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:23:37 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:23:37 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:23:38 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:23:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:23:40 - [TEST_STEP][PASSED] - verifyTextPresent(id_pipeline, false, STOP_ON_FAILURE): Text '12508100003' is present on page 
+
+2025-08-10 19:23:42 - [MESSAGE][PASSED] - Text '12508100003' is present on page 
+
+2025-08-10 19:23:42 - [TEST_STEP][PASSED] - verifyTextPresent(klasifikasi_sektor_db, false, STOP_ON_FAILURE): Text 'NETRAL' is present on page 
+
+2025-08-10 19:23:44 - [MESSAGE][PASSED] - Text 'NETRAL' is present on page 
+
+2025-08-10 19:23:44 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:23:44 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828624117.png]]
+
+2025-08-10 19:23:44 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button X")): Object: 'Object Repository/Pipeline/Button X' is clicked on
+
+2025-08-10 19:23:44 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button X' is visible
+
+2025-08-10 19:23:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button X' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda" time="12.521" classname="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:23:45 - [TEST_CASE][PASSED] - Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda: Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda
+
+2025-08-10 19:23:46 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:23:46 - [TEST_STEP][PASSED] - database.connectDB(urlDatabasePipeline, userDatabasePipeline, passDatabasePipeline): null
+
+2025-08-10 19:23:46 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_pipeline, sector_classification_description FROM Pipeline where sector_classification_description = 'NETRAL' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:23:46 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:23:46 - [TEST_STEP][PASSED] - id_pipeline = query.getString("id_pipeline"): null
+
+2025-08-10 19:23:46 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:23:46 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Pra Pembiayaan")): Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:23:47 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Pra Pembiayaan' is visible
+
+2025-08-10 19:23:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:23:48 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Pipeline")): Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:23:48 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Pipeline' is visible
+
+2025-08-10 19:23:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:23:49 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Pipeline/Tabel Pipeline"), 0): Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:23:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-08-10 19:23:49 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:23:49 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Pipeline/Field Search Pipeline"), id_pipeline): Text '12508100003' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:23:49 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Field Search Pipeline' is visible
+
+2025-08-10 19:23:50 - [MESSAGE][PASSED] - Text '12508100003' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:23:50 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:23:53 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:23:53 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:23:53 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:23:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:23:53 - [TEST_STEP][PASSED] - verifyTextPresent(id_pipeline, false, STOP_ON_FAILURE): Text '12508100003' is present on page 
+
+2025-08-10 19:23:54 - [MESSAGE][PASSED] - Text '12508100003' is present on page 
+
+2025-08-10 19:23:54 - [TEST_STEP][PASSED] - assert modify_key.getText(TestObject().addProperty("xpath", EQUALS, "//span[text()='NETRAL' and contains(@style, 'rgb(146, 208, 80)')]")) == klasifikasi_sektor_db: Text of object '' is: 'NETRAL'
+
+2025-08-10 19:23:57 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:23:57 - [MESSAGE][PASSED] - Object '' is present
+
+2025-08-10 19:23:57 - [MESSAGE][PASSED] - Text of object '' is: 'NETRAL'
+
+2025-08-10 19:23:57 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:23:58 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828637869.png]]
+
+2025-08-10 19:23:58 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button X")): Object: 'Object Repository/Pipeline/Button X' is clicked on
+
+2025-08-10 19:23:58 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button X' is visible
+
+2025-08-10 19:23:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button X' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau" time="15.55" classname="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:23:58 - [TEST_CASE][PASSED] - Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau: Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau
+
+2025-08-10 19:23:58 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:23:58 - [TEST_STEP][PASSED] - database.connectDB(urlDatabasePipeline, userDatabasePipeline, passDatabasePipeline): null
+
+2025-08-10 19:23:59 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_pipeline, sector_classification_description FROM Pipeline where sector_classification_description = 'PROSPEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:23:59 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:23:59 - [TEST_STEP][PASSED] - id_pipeline = query.getString("id_pipeline"): null
+
+2025-08-10 19:23:59 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:23:59 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Pra Pembiayaan")): Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:23:59 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Pra Pembiayaan' is visible
+
+2025-08-10 19:24:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:24:00 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Pipeline")): Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:24:01 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Pipeline' is visible
+
+2025-08-10 19:24:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:24:01 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Pipeline/Tabel Pipeline"), 0): Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:24:01 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-08-10 19:24:01 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:24:01 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Pipeline/Field Search Pipeline"), id_pipeline): Text '12508090010' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:24:02 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Field Search Pipeline' is visible
+
+2025-08-10 19:24:03 - [MESSAGE][PASSED] - Text '12508090010' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:24:03 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:24:06 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:24:06 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:24:06 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:24:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:24:07 - [TEST_STEP][PASSED] - verifyTextPresent(id_pipeline, false, STOP_ON_FAILURE): Text '12508090010' is present on page 
+
+2025-08-10 19:24:07 - [MESSAGE][PASSED] - Text '12508090010' is present on page 
+
+2025-08-10 19:24:07 - [TEST_STEP][PASSED] - assert modify_key.getText(TestObject().addProperty("xpath", EQUALS, "//span[text()='PROSPEKTIF' and contains(@style, 'rgb(0, 176, 80)')]")) == klasifikasi_sektor_db: Text of object '' is: 'PROSPEKTIF'
+
+2025-08-10 19:24:10 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:24:10 - [MESSAGE][PASSED] - Object '' is present
+
+2025-08-10 19:24:11 - [MESSAGE][PASSED] - Text of object '' is: 'PROSPEKTIF'
+
+2025-08-10 19:24:11 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:24:11 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828651521.png]]
+
+2025-08-10 19:24:11 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button X")): Object: 'Object Repository/Pipeline/Button X' is clicked on
+
+2025-08-10 19:24:12 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button X' is visible
+
+2025-08-10 19:24:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button X' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah" time="12.46" classname="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:24:13 - [TEST_CASE][PASSED] - Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah: Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah
+
+2025-08-10 19:24:14 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:24:14 - [TEST_STEP][PASSED] - database.connectDB(urlDatabasePipeline, userDatabasePipeline, passDatabasePipeline): null
+
+2025-08-10 19:24:15 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_pipeline, sector_classification_description FROM Pipeline where sector_classification_description = 'SANGAT SELEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:24:15 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:24:15 - [TEST_STEP][PASSED] - id_pipeline = query.getString("id_pipeline"): null
+
+2025-08-10 19:24:15 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:24:15 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Pra Pembiayaan")): Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:24:16 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Pra Pembiayaan' is visible
+
+2025-08-10 19:24:16 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:24:16 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Pipeline")): Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:24:16 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Pipeline' is visible
+
+2025-08-10 19:24:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:24:17 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Pipeline/Tabel Pipeline"), 0): Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:24:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-08-10 19:24:17 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:24:17 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Pipeline/Field Search Pipeline"), id_pipeline): Text '12508090007' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:24:17 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Field Search Pipeline' is visible
+
+2025-08-10 19:24:18 - [MESSAGE][PASSED] - Text '12508090007' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:24:18 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:24:21 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:24:21 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:24:21 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:24:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:24:22 - [TEST_STEP][PASSED] - verifyTextPresent(id_pipeline, false, STOP_ON_FAILURE): Text '12508090007' is present on page 
+
+2025-08-10 19:24:22 - [MESSAGE][PASSED] - Text '12508090007' is present on page 
+
+2025-08-10 19:24:22 - [TEST_STEP][PASSED] - assert modify_key.getText(TestObject().addProperty("xpath", EQUALS, "//span[text()='SANGAT SELEKTIF' and contains(@style, 'rgb(255, 0, 0)')]")) == klasifikasi_sektor_db: Text of object '' is: 'SANGAT SELEKTIF'
+
+2025-08-10 19:24:25 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:24:25 - [MESSAGE][PASSED] - Object '' is present
+
+2025-08-10 19:24:25 - [MESSAGE][PASSED] - Text of object '' is: 'SANGAT SELEKTIF'
+
+2025-08-10 19:24:25 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:24:26 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828665898.png]]
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button X")): Object: 'Object Repository/Pipeline/Button X' is clicked on
+
+2025-08-10 19:24:26 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button X' is visible
+
+2025-08-10 19:24:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button X' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange" time="10.771" classname="Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:24:26 - [TEST_CASE][PASSED] - Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange: Test Cases/Pipeline/LPG/Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - database.connectDB(urlDatabasePipeline, userDatabasePipeline, passDatabasePipeline): null
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_pipeline, sector_classification_description FROM Pipeline where sector_classification_description = 'SELEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - id_pipeline = query.getString("id_pipeline"): null
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:24:26 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Pra Pembiayaan")): Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:24:27 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Pra Pembiayaan' is visible
+
+2025-08-10 19:24:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:24:28 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Pipeline")): Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:24:28 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Pipeline' is visible
+
+2025-08-10 19:24:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Pipeline' is clicked on
+
+2025-08-10 19:24:28 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Pipeline/Tabel Pipeline"), 0): Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:24:28 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-08-10 19:24:28 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Tabel Pipeline' is present
+
+2025-08-10 19:24:28 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Pipeline/Field Search Pipeline"), id_pipeline): Text '12508090008' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:24:28 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Field Search Pipeline' is visible
+
+2025-08-10 19:24:29 - [MESSAGE][PASSED] - Text '12508090008' is set on object 'Object Repository/Pipeline/Field Search Pipeline'
+
+2025-08-10 19:24:29 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:24:32 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:24:32 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:24:32 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:24:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:24:32 - [TEST_STEP][PASSED] - verifyTextPresent(id_pipeline, false, STOP_ON_FAILURE): Text '12508090008' is present on page 
+
+2025-08-10 19:24:32 - [MESSAGE][PASSED] - Text '12508090008' is present on page 
+
+2025-08-10 19:24:32 - [TEST_STEP][PASSED] - assert modify_key.getText(TestObject().addProperty("xpath", EQUALS, "//span[text()='SELEKTIF' and contains(@style, 'rgb(255, 192, 0)')]")) == klasifikasi_sektor_db: Text of object '' is: 'SELEKTIF'
+
+2025-08-10 19:24:35 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:24:36 - [MESSAGE][PASSED] - Object '' is present
+
+2025-08-10 19:24:36 - [MESSAGE][PASSED] - Text of object '' is: 'SELEKTIF'
+
+2025-08-10 19:24:36 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:24:36 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828676278.png]]
+
+2025-08-10 19:24:36 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button X")): Object: 'Object Repository/Pipeline/Button X' is clicked on
+
+2025-08-10 19:24:36 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button X' is visible
+
+2025-08-10 19:24:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button X' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Komunitas/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile" time="13.504" classname="Test Cases/Komunitas/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:24:37 - [TEST_CASE][PASSED] - Test Cases/Komunitas/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile: Test Cases/Komunitas/Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan pipeline MANTRA mobile
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - nama = "KOMUNITAS TAD SEKTORAL": null
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - id_pipeline = "12508100003": null
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - database.connectDB(urlDatabasePipeline, userDatabasePipeline, passDatabasePipeline): null
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - query = database.getData("SELECT sector_classification_description FROM Pipeline where id_pipeline = '" + id_pipeline + "' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Pra Pembiayaan")): Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:24:37 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Pra Pembiayaan' is visible
+
+2025-08-10 19:24:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Pra Pembiayaan' is clicked on
+
+2025-08-10 19:24:37 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Komunitas")): Object: 'Object Repository/Menu/Sub Menu Komunitas' is clicked on
+
+2025-08-10 19:24:37 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Komunitas' is visible
+
+2025-08-10 19:24:38 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Komunitas' is clicked on
+
+2025-08-10 19:24:38 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Komunitas/Tabel Komunitas"), 120): Object 'Object Repository/Komunitas/Tabel Komunitas' is present
+
+2025-08-10 19:24:39 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Tabel Komunitas' is present
+
+2025-08-10 19:24:39 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Komunitas/Field Search Komunitas"), nama): Text 'KOMUNITAS TAD SEKTORAL' is set on object 'Object Repository/Komunitas/Field Search Komunitas'
+
+2025-08-10 19:24:40 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Field Search Komunitas' is visible
+
+2025-08-10 19:24:41 - [MESSAGE][PASSED] - Text 'KOMUNITAS TAD SEKTORAL' is set on object 'Object Repository/Komunitas/Field Search Komunitas'
+
+2025-08-10 19:24:41 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-08-10 19:24:43 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-08-10 19:24:43 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Komunitas/Button Detail")): Object: 'Object Repository/Komunitas/Button Detail' is clicked on
+
+2025-08-10 19:24:43 - [MESSAGE][PASSED] - Object 'Object Repository/Komunitas/Button Detail' is visible
+
+2025-08-10 19:24:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Komunitas/Button Detail' is clicked on
+
+2025-08-10 19:24:43 - [TEST_STEP][PASSED] - member = "#12508100003-ISMAIL B": null
+
+2025-08-10 19:24:43 - [TEST_STEP][PASSED] - button_member = TestObject().addProperty("xpath", EQUALS, "//button[@id_cy='" + member + "']"): null
+
+2025-08-10 19:24:43 - [TEST_STEP][PASSED] - modify_key.click(button_member): Object: '' is clicked on
+
+2025-08-10 19:24:46 - [MESSAGE][PASSED] - Object '' is visible
+
+2025-08-10 19:24:47 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-08-10 19:24:47 - [TEST_STEP][PASSED] - verifyTextPresent(klasifikasi_sektor_db, false, STOP_ON_FAILURE): Text 'NETRAL' is present on page 
+
+2025-08-10 19:24:48 - [MESSAGE][PASSED] - Text 'NETRAL' is present on page 
+
+2025-08-10 19:24:48 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:24:49 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828688963.png]]
+
+2025-08-10 19:24:49 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button X")): Object: 'Object Repository/Pipeline/Button X' is clicked on
+
+2025-08-10 19:24:49 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button X' is visible
+
+2025-08-10 19:24:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button X' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile" time="28.699" classname="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:24:50 - [TEST_CASE][PASSED] - Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile: Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile
+
+2025-08-10 19:24:50 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:24:50 - [TEST_STEP][PASSED] - id_subsector_db = "": null
+
+2025-08-10 19:24:50 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseProspek, userDatabaseProspek, passDatabaseProspek): null
+
+2025-08-10 19:24:51 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_prospect, sector_classification_description, id_economic_subsector FROM Prospect_Application where sector_classification_description = 'NETRAL' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:24:51 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:24:51 - [TEST_STEP][PASSED] - id_prospek = query.getString("id_prospect"): null
+
+2025-08-10 19:24:51 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:24:51 - [TEST_STEP][PASSED] - id_subsector_db = query.getString("id_economic_subsector"): null
+
+2025-08-10 19:24:51 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:24:51 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:24:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:24:51 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Prospek")): Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:24:52 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Prospek' is visible
+
+2025-08-10 19:24:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:24:53 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Prospek/Tabel Prospek"), 120): Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:25:03 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:25:03 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Prospek/Field Search Prospek"), id_prospek): Text '32508100001' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:25:03 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Field Search Prospek' is visible
+
+2025-08-10 19:25:04 - [MESSAGE][PASSED] - Text '32508100001' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:25:04 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-08-10 19:25:06 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-08-10 19:25:06 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:25:07 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:25:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:25:07 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Prospek/Sub menu aplikasi")): Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:25:10 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Sub menu aplikasi' is visible
+
+2025-08-10 19:25:12 - [MESSAGE][PASSED] - Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:25:12 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:25:15 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:25:15 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:25:15 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:25:15 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:25:15 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:25:15 - [TEST_STEP][PASSED] - assert modify_key.getAttribute(findTestObject("Object Repository/Prospek/Aplikasi/Sub sektor ekonomi"), "value") == general.convert_subsector(id_subsector_db): Attribute 'value' of object 'Object Repository/Prospek/Aplikasi/Sub sektor ekonomi' is: 'ADMINISTRASI PEMERINTAHAN DAN KEBIJAKAN EKONOMI DAN SOSIAL'
+
+2025-08-10 19:25:18 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:25:18 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Sub sektor ekonomi' is present
+
+2025-08-10 19:25:19 - [MESSAGE][PASSED] - Attribute 'value' of object 'Object Repository/Prospek/Aplikasi/Sub sektor ekonomi' is: 'ADMINISTRASI PEMERINTAHAN DAN KEBIJAKAN EKONOMI DAN SOSIAL'
+
+2025-08-10 19:25:19 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(146, 208, 80, 1)": null
+
+2025-08-10 19:25:19 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:25:19 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828719141.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda" time="21.518" classname="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:25:19 - [TEST_CASE][PASSED] - Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda: Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda
+
+2025-08-10 19:25:19 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:25:19 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseProspek, userDatabaseProspek, passDatabaseProspek): null
+
+2025-08-10 19:25:20 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_prospect, sector_classification_description, id_economic_subsector FROM Prospect_Application where sector_classification_description = 'NETRAL' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:25:20 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:25:20 - [TEST_STEP][PASSED] - id_prospek = query.getString("id_prospect"): null
+
+2025-08-10 19:25:20 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:25:20 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:25:20 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:25:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:25:21 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Prospek")): Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:25:21 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Prospek' is visible
+
+2025-08-10 19:25:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:25:22 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Prospek/Tabel Prospek"), 120): Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:25:29 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:25:29 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Prospek/Field Search Prospek"), id_prospek): Text '32508100001' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:25:29 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Field Search Prospek' is visible
+
+2025-08-10 19:25:30 - [MESSAGE][PASSED] - Text '32508100001' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:25:30 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-08-10 19:25:32 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-08-10 19:25:32 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:25:32 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:25:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:25:34 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Prospek/Sub menu aplikasi")): Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:25:36 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Sub menu aplikasi' is visible
+
+2025-08-10 19:25:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:25:37 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:25:40 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:25:40 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:25:40 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:25:40 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:25:40 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:25:40 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(146, 208, 80, 1)": null
+
+2025-08-10 19:25:40 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:25:40 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828740696.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau" time="15.602" classname="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:25:40 - [TEST_CASE][PASSED] - Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau: Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseProspek, userDatabaseProspek, passDatabaseProspek): null
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_prospect, sector_classification_description, id_economic_subsector FROM Prospect_Application where sector_classification_description = 'PROSPEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - id_prospek = query.getString("id_prospect"): null
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:25:41 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:25:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:25:41 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Prospek")): Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:25:41 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Prospek' is visible
+
+2025-08-10 19:25:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:25:42 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Prospek/Tabel Prospek"), 120): Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:25:48 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:25:48 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Prospek/Field Search Prospek"), id_prospek): Text '32508090005' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:25:48 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Field Search Prospek' is visible
+
+2025-08-10 19:25:49 - [MESSAGE][PASSED] - Text '32508090005' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:25:49 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-08-10 19:25:51 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-08-10 19:25:51 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:25:51 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:25:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:25:51 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Prospek/Sub menu aplikasi")): Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:25:52 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Sub menu aplikasi' is visible
+
+2025-08-10 19:25:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:25:53 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'PROSPEKTIF'
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'PROSPEKTIF'
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(0, 176, 80, 1)'.
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(0, 176, 80, 1)'.
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(0, 176, 80, 1)": null
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828756233.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah" time="20.423" classname="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:25:56 - [TEST_CASE][PASSED] - Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah: Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseProspek, userDatabaseProspek, passDatabaseProspek): null
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_prospect, sector_classification_description, id_economic_subsector FROM Prospect_Application where sector_classification_description = 'SANGAT SELEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - id_prospek = query.getString("id_prospect"): null
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:25:56 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Prospek")): Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:25:56 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Prospek' is visible
+
+2025-08-10 19:25:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:25:57 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Prospek/Tabel Prospek"), 120): Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:26:05 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:26:05 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Prospek/Field Search Prospek"), id_prospek): Text '32508090011' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:26:05 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Field Search Prospek' is visible
+
+2025-08-10 19:26:06 - [MESSAGE][PASSED] - Text '32508090011' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:26:06 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-08-10 19:26:08 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-08-10 19:26:08 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:26:08 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:26:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:26:10 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Prospek/Sub menu aplikasi")): Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:26:12 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Sub menu aplikasi' is visible
+
+2025-08-10 19:26:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:26:13 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SANGAT SELEKTIF'
+
+2025-08-10 19:26:16 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:26:16 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:26:16 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SANGAT SELEKTIF'
+
+2025-08-10 19:26:16 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 0, 0, 1)'.
+
+2025-08-10 19:26:16 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 0, 0, 1)'.
+
+2025-08-10 19:26:16 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(255, 0, 0, 1)": null
+
+2025-08-10 19:26:16 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:26:16 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828776718.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange" time="21.193" classname="Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:26:16 - [TEST_CASE][PASSED] - Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange: Test Cases/Prospek/LPG/Aplikasi - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseProspek, userDatabaseProspek, passDatabaseProspek): null
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_prospect, sector_classification_description, id_economic_subsector FROM Prospect_Application where sector_classification_description = 'SELEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - id_prospek = query.getString("id_prospect"): null
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:26:17 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:26:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:26:17 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Prospek")): Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:26:17 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Prospek' is visible
+
+2025-08-10 19:26:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Prospek' is clicked on
+
+2025-08-10 19:26:18 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Prospek/Tabel Prospek"), 120): Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:26:24 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Tabel Prospek' is visible
+
+2025-08-10 19:26:24 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Prospek/Field Search Prospek"), id_prospek): Text '32508090010' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:26:24 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Field Search Prospek' is visible
+
+2025-08-10 19:26:25 - [MESSAGE][PASSED] - Text '32508090010' is set on object 'Object Repository/Prospek/Field Search Prospek'
+
+2025-08-10 19:26:25 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-08-10 19:26:27 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-08-10 19:26:27 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:26:27 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:26:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:26:29 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Prospek/Sub menu aplikasi")): Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:26:33 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Sub menu aplikasi' is visible
+
+2025-08-10 19:26:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Prospek/Sub menu aplikasi' is clicked on
+
+2025-08-10 19:26:34 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SELEKTIF'
+
+2025-08-10 19:26:37 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:26:37 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:26:37 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SELEKTIF'
+
+2025-08-10 19:26:37 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 192, 0, 1)'.
+
+2025-08-10 19:26:37 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 192, 0, 1)'.
+
+2025-08-10 19:26:37 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(255, 192, 0, 1)": null
+
+2025-08-10 19:26:37 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:26:38 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828797888.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile" time="23.839" classname="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:26:38 - [TEST_CASE][PASSED] - Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile: Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi sub sektor ekonomi sesuai dengan inputan prospek MANTRA mobile
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - id_subsector_db = "": null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_survey FROM Survey_Financial where sector_classification_description = 'NETRAL' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - id_survei = query.getString("id_survey"): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_prospect FROM Survey where id_survey = '" + id_survei + "' AND is_active = '1'"): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - id_prospek = query.getString("id_prospect"): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseProspek, userDatabaseProspek, passDatabaseProspek): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 sector_classification_description, id_economic_subsector FROM Prospect_Application where id_prospect = '" + id_prospek + "' AND is_active = '1'"): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - id_subsector_db = query.getString("id_economic_subsector"): null
+
+2025-08-10 19:26:38 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:26:38 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:26:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:26:39 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Survei")): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:26:39 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-08-10 19:26:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:26:41 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Survei/Tabel Survei"), 120): Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:26:44 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:26:44 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Survei/Field Search Survei"), id_survei): Text '42508100009' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:26:44 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-08-10 19:26:45 - [MESSAGE][PASSED] - Text '42508100009' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:26:45 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:26:48 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:26:48 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:26:48 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:26:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:26:49 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Survei/Sub Menu/Keuangan")): Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:26:51 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Sub Menu/Keuangan' is visible
+
+2025-08-10 19:26:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:26:54 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:26:57 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:26:57 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:26:58 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:26:58 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:26:58 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:26:58 - [TEST_STEP][PASSED] - assert modify_key.getAttribute(findTestObject("Object Repository/Survei/Keuangan/Sub Sektor Ekonomi"), "value") == general.convert_subsector(id_subsector_db): Attribute 'value' of object 'Object Repository/Survei/Keuangan/Sub Sektor Ekonomi' is: 'JAMINAN SOSIAL WAJIB'
+
+2025-08-10 19:27:01 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:01 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Keuangan/Sub Sektor Ekonomi' is present
+
+2025-08-10 19:27:01 - [MESSAGE][PASSED] - Attribute 'value' of object 'Object Repository/Survei/Keuangan/Sub Sektor Ekonomi' is: 'JAMINAN SOSIAL WAJIB'
+
+2025-08-10 19:27:01 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(146, 208, 80, 1)": null
+
+2025-08-10 19:27:01 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:27:01 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828821753.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda" time="14.694" classname="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:27:01 - [TEST_CASE][PASSED] - Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda: Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Netral warna Hijau Muda
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_survey, sector_classification_description FROM Survey_Financial where sector_classification_description = 'NETRAL' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - id_survei = query.getString("id_survey"): null
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:02 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:27:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:02 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Survei")): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:02 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-08-10 19:27:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:06 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Survei/Tabel Survei"), 120): Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:08 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:08 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Survei/Field Search Survei"), id_survei): Text '42508100009' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:08 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-08-10 19:27:08 - [MESSAGE][PASSED] - Text '42508100009' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:08 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:27:11 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:11 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:12 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:27:12 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:12 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Survei/Sub Menu/Keuangan")): Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:12 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Sub Menu/Keuangan' is visible
+
+2025-08-10 19:27:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:13 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:27:16 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:16 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:27:16 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'NETRAL'
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:27:16 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(146, 208, 80, 1)'.
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(146, 208, 80, 1)": null
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:27:16 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828836458.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau" time="14.044" classname="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:27:16 - [TEST_CASE][PASSED] - Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau: Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Prospektif warna Hijau
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_survey, sector_classification_description FROM Survey_Financial where sector_classification_description = 'PROSPEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - id_survei = query.getString("id_survey"): null
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:27:16 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:17 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:27:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:17 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Survei")): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:17 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-08-10 19:27:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:17 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Survei/Tabel Survei"), 120): Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:17 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:17 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Survei/Field Search Survei"), id_survei): Text '42508100001' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:17 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-08-10 19:27:18 - [MESSAGE][PASSED] - Text '42508100001' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:18 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:27:21 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:21 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:22 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:27:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:25 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Survei/Sub Menu/Keuangan")): Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:26 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Sub Menu/Keuangan' is visible
+
+2025-08-10 19:27:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:27 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'PROSPEKTIF'
+
+2025-08-10 19:27:30 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:30 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:27:30 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'PROSPEKTIF'
+
+2025-08-10 19:27:30 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(0, 176, 80, 1)'.
+
+2025-08-10 19:27:30 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(0, 176, 80, 1)'.
+
+2025-08-10 19:27:30 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(0, 176, 80, 1)": null
+
+2025-08-10 19:27:30 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:27:30 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828850414.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah" time="10.212" classname="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:27:30 - [TEST_CASE][PASSED] - Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah: Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Sangat Selektif warna Merah
+
+2025-08-10 19:27:30 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:27:30 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-08-10 19:27:31 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_survey, sector_classification_description FROM Survey_Financial where sector_classification_description = 'SANGAT SELEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:27:31 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:27:31 - [TEST_STEP][PASSED] - id_survei = query.getString("id_survey"): null
+
+2025-08-10 19:27:31 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:27:31 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:31 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:27:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:31 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Survei")): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:31 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-08-10 19:27:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:32 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Survei/Tabel Survei"), 120): Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:33 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:33 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Survei/Field Search Survei"), id_survei): Text '42508100004' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:33 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-08-10 19:27:34 - [MESSAGE][PASSED] - Text '42508100004' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:34 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:27:37 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:37 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:37 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:27:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:37 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Survei/Sub Menu/Keuangan")): Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:37 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Sub Menu/Keuangan' is visible
+
+2025-08-10 19:27:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:37 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SANGAT SELEKTIF'
+
+2025-08-10 19:27:40 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:40 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:27:40 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SANGAT SELEKTIF'
+
+2025-08-10 19:27:40 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 0, 0, 1)'.
+
+2025-08-10 19:27:40 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 0, 0, 1)'.
+
+2025-08-10 19:27:40 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(255, 0, 0, 1)": null
+
+2025-08-10 19:27:40 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:27:40 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828860747.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange" time="15.676" classname="Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:27:40 - [TEST_CASE][PASSED] - Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange: Test Cases/Survei/Keuangan/LPG/Keuangan - Verifikasi klasifikasi subsektor ekonomi valuenya Selektif warna Orange
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = "": null
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - query = database.getData("SELECT top 1 id_survey, sector_classification_description FROM Survey_Financial where sector_classification_description = 'SELEKTIF' AND is_active = '1' order by created_time desc"): null
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - id_survei = query.getString("id_survey"): null
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - klasifikasi_sektor_db = query.getString("sector_classification_description"): null
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu Inisiasi Pembiayaan")): Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:41 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is visible
+
+2025-08-10 19:27:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu Inisiasi Pembiayaan' is clicked on
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Survei")): Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:41 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Survei' is visible
+
+2025-08-10 19:27:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Survei' is clicked on
+
+2025-08-10 19:27:41 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Survei/Tabel Survei"), 120): Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:44 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Tabel Survei' is present
+
+2025-08-10 19:27:44 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Survei/Field Search Survei"), id_survei): Text '42508100005' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:44 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Field Search Survei' is visible
+
+2025-08-10 19:27:45 - [MESSAGE][PASSED] - Text '42508100005' is set on object 'Object Repository/Survei/Field Search Survei'
+
+2025-08-10 19:27:45 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-08-10 19:27:48 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:48 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Detail")): Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:48 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Detail' is visible
+
+2025-08-10 19:27:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Detail' is clicked on
+
+2025-08-10 19:27:51 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Survei/Sub Menu/Keuangan")): Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:52 - [MESSAGE][PASSED] - Object 'Object Repository/Survei/Sub Menu/Keuangan' is visible
+
+2025-08-10 19:27:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Survei/Sub Menu/Keuangan' is clicked on
+
+2025-08-10 19:27:53 - [TEST_STEP][PASSED] - klasifikasi = modify_key.getText(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi")): Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SELEKTIF'
+
+2025-08-10 19:27:56 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-08-10 19:27:56 - [MESSAGE][PASSED] - Object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is present
+
+2025-08-10 19:27:56 - [MESSAGE][PASSED] - Text of object 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' is: 'SELEKTIF'
+
+2025-08-10 19:27:56 - [TEST_STEP][PASSED] - warna_klasifikasi = getCSSValue(findTestObject("Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi"), "background-color"): Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 192, 0, 1)'.
+
+2025-08-10 19:27:56 - [MESSAGE][PASSED] - Get CSS 'background-color' value on 'Object Repository/Prospek/Aplikasi/Klasifikasi sub ekonomi' successfully: 'rgba(255, 192, 0, 1)'.
+
+2025-08-10 19:27:56 - [TEST_STEP][PASSED] - assert klasifikasi == klasifikasi_sektor_db && warna_klasifikasi == "rgba(255, 192, 0, 1)": null
+
+2025-08-10 19:27:56 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-08-10 19:27:56 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/bayuanugrah/madani/madani_tumbuh_bo/Reports/20250810_192240/LPG/LPG/20250810_192240/1754828876422.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/Logout" time="0.614" classname="Test Cases/Auth/Logout" status="PASSED">
+         <system-out><![CDATA[2025-08-10 19:27:56 - [TEST_CASE][PASSED] - Test Cases/Auth/Logout: Test Cases/Auth/Logout
+
+2025-08-10 19:27:56 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Halaman Login/Button Logout")): Object: 'Object Repository/Halaman Login/Button Logout' is clicked on
+
+2025-08-10 19:27:56 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Button Logout' is visible
+
+2025-08-10 19:27:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Halaman Login/Button Logout' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[2025-08-10 19:22:42 - [TEST_SUITE][PASSED] - LPG: Test Cases/Auth/Logout]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

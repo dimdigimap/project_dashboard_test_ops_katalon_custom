@@ -1,0 +1,803 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Surat Keterangan" time="66.387" tests="12" failures="1" errors="0">
+   <testsuite name="Surat Keterangan" tests="12" failures="1" errors="0" time="66.387" skipped="0" timestamp="2025-04-17 02:45:30" hostname="ASUS - DESKTOP-7H2V5DG" id="Test Suites/BWMP/Surat Keterangan">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform" value=""/>
+         <property name="logFolder" value="D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528"/>
+         <property name="logFiles" value="D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\execution0.log"/>
+         <property name="attachments" value="D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832773524.png, D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832777644.png, D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832780629.png, D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832783667.png, D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832786802.png, D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832790418.png, D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832793668.png, D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832796644.png"/>
+         <property name="hostName" value="ASUS - DESKTOP-7H2V5DG"/>
+         <property name="os" value="Windows 10 64bit"/>
+         <property name="katalonVersion" value="8.6.9.208"/>
+         <property name="browser" value="Chrome 135.0.0.0"/>
+         <property name="hostAddress" value="10.107.1.46"/>
+         <property name="sessionId" value="04fe1d2d2bfd64b8bf3d22ab34b3fd49"/>
+         <property name="seleniumVersion" value="3.141.59"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 10"/>
+      </properties>
+      <testcase name="Test Cases/Auth/12. Login menggunakan superadmin" time="9.229" classname="Test Cases/Auth/12. Login menggunakan superadmin" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:45:31 - [TEST_CASE][PASSED] - Test Cases/Auth/12. Login menggunakan superadmin: Test Cases/Auth/12. Login menggunakan superadmin
+
+2025-04-17 02:45:31 - [TEST_STEP][PASSED] - datalist = "Data Files/Auth/Akun": null
+
+2025-04-17 02:45:31 - [TEST_STEP][PASSED] - nama_pengguna = findTestData(datalist).getValue(3, 12): null
+
+2025-04-17 02:45:31 - [TEST_STEP][PASSED] - kata_sandi = findTestData(datalist).getValue(4, 12): null
+
+2025-04-17 02:45:31 - [TEST_STEP][PASSED] - general.login(nama_pengguna, kata_sandi): Object: 'Object Repository/Halaman Login/Button Masuk' is clicked on
+
+2025-04-17 02:45:33 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+2025-04-17 02:45:33 - [MESSAGE][PASSED] - Current window maximized
+
+2025-04-17 02:45:33 - [MESSAGE][PASSED] - Navigate to 'http://10.61.4.223:8504/' successfully
+
+2025-04-17 02:45:38 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-17 02:45:39 - [MESSAGE][PASSED] - Wait for page load successfully
+
+2025-04-17 02:45:39 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Field Nama Pengguna' is visible
+
+2025-04-17 02:45:39 - [MESSAGE][PASSED] - Text 'andrenoj' is set on object 'Object Repository/Halaman Login/Field Nama Pengguna'
+
+2025-04-17 02:45:39 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Field Kata Sandi' is visible
+
+2025-04-17 02:45:39 - [MESSAGE][PASSED] - Text 'Ul4mmword@' is set on object 'Object Repository/Halaman Login/Field Kata Sandi'
+
+2025-04-17 02:45:39 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Button Masuk' is visible
+
+2025-04-17 02:45:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Halaman Login/Button Masuk' is clicked on
+
+2025-04-17 02:45:39 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Menu/Menu Dashboard"), 10, STOP_ON_FAILURE): Object 'Object Repository/Menu/Menu Dashboard' is visible
+
+2025-04-17 02:45:40 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu Dashboard' is visible]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Edit SK" time="33.214" classname="Test Cases/BWMP/Surat Keterangan/Edit SK" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:45:40 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Edit SK: Test Cases/BWMP/Surat Keterangan/Edit SK
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - id = 1: null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - datalist = "Data Files/BWMP/Surat Keterangan/Edit SK": null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - id_sk = findTestData(datalist).getValue(3, id): null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - no_sk = findTestData(datalist).getValue(4, id): null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - nama_sk = findTestData(datalist).getValue(5, id): null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - sk_mulai = findTestData(datalist).getValue(6, id): null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - sk_akhir = findTestData(datalist).getValue(7, id): null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - file = findTestData(datalist).getValue(8, id): null
+
+2025-04-17 02:45:40 - [TEST_STEP][PASSED] - bwmp.edit_sk(id): Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:45:40 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Edit' is visible
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Edit' is clicked on
+
+2025-04-17 02:45:41 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/No SK' is visible
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Text 'sk/edit_testing/april2025-01' is set on object 'Object Repository/BWMP/Surat Keterangan/No SK'
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Nama SK' is visible
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Text 'SURAT EDIT KETERANGAN 01' is set on object 'Object Repository/BWMP/Surat Keterangan/Nama SK'
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is visible
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is clicked on
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is visible
+
+2025-04-17 02:45:42 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is clicked on
+
+2025-04-17 02:45:43 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:45:43 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:45:43 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is visible
+
+2025-04-17 02:45:43 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is clicked on
+
+2025-04-17 02:45:43 - [MESSAGE][PASSED] - File 'D:/madani_tumbuh_bo/upload/Format - 2.png' sent to object: 'Object Repository/BWMP/Surat Keterangan/Button Upload File'
+
+2025-04-17 02:45:43 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Submit' is visible
+
+2025-04-17 02:45:43 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:45:43 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Pipeline/Button Oke Submit")): Object: 'Object Repository/Pipeline/Button Oke Submit' is clicked on
+
+2025-04-17 02:45:50 - [MESSAGE][PASSED] - Object 'Object Repository/Pipeline/Button Oke Submit' is visible
+
+2025-04-17 02:45:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Pipeline/Button Oke Submit' is clicked on
+
+2025-04-17 02:45:50 - [TEST_STEP][PASSED] - bwmp.cari_sk(): Delayed 2 second(s)
+
+2025-04-17 02:45:50 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:45:50 - [MESSAGE][PASSED] - Text 'SURAT EDIT KETERANGAN 01' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:45:52 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-17 02:45:52 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-04-17 02:45:54 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-17 02:45:54 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/BWMP/Surat Keterangan/Button Detail")): Object: 'Object Repository/BWMP/Surat Keterangan/Button Detail' is clicked on
+
+2025-04-17 02:45:54 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Detail' is visible
+
+2025-04-17 02:45:55 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Detail' is clicked on
+
+2025-04-17 02:45:55 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-17 02:46:00 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseMaster, userDatabaseMaster, passDatabaseMaster): null
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - query = database.getData("SELECT sk_number, sk_name, sk_start, sk_end, created_by FROM Mst_BWMP_StatementLetter where id_statement_letter = " + id_sk + "order by created_time DESC"): null
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - while (query.next()): Text 'Format - 2.png' is present on page 
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - no_sk = query.getString("sk_number"): null
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - nama_sk = query.getString("sk_name"): null
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - mulai_sk = query.getString("sk_start"): null
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - akhir_sk = query.getString("sk_end"): null
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - dibuat = query.getString("created_by"): null
+
+2025-04-17 02:46:00 - [TEST_STEP][PASSED] - assert modify_key.getAttribute(findTestObject("Object Repository/BWMP/Surat Keterangan/No SK"), "value") == no_sk: Attribute 'value' of object 'Object Repository/BWMP/Surat Keterangan/No SK' is: 'sk/edit_testing/april2025-01'
+
+2025-04-17 02:46:03 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-17 02:46:03 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/No SK' is present
+
+2025-04-17 02:46:03 - [MESSAGE][PASSED] - Attribute 'value' of object 'Object Repository/BWMP/Surat Keterangan/No SK' is: 'sk/edit_testing/april2025-01'
+
+2025-04-17 02:46:03 - [TEST_STEP][PASSED] - assert modify_key.getAttribute(findTestObject("Object Repository/BWMP/Surat Keterangan/Nama SK"), "value") == nama_sk: Attribute 'value' of object 'Object Repository/BWMP/Surat Keterangan/Nama SK' is: 'SURAT EDIT KETERANGAN 01'
+
+2025-04-17 02:46:06 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-17 02:46:06 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Nama SK' is present
+
+2025-04-17 02:46:07 - [MESSAGE][PASSED] - Attribute 'value' of object 'Object Repository/BWMP/Surat Keterangan/Nama SK' is: 'SURAT EDIT KETERANGAN 01'
+
+2025-04-17 02:46:07 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/BWMP/Surat Keterangan/SK Berlaku")) == general.convert_tanggal2(mulai_sk): Text of object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is: '02/04/2025'
+
+2025-04-17 02:46:10 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-17 02:46:10 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is present
+
+2025-04-17 02:46:10 - [MESSAGE][PASSED] - Text of object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is: '02/04/2025'
+
+2025-04-17 02:46:10 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/BWMP/Surat Keterangan/SK Berakhir")) == general.convert_tanggal2(akhir_sk): Text of object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is: '11/04/2025'
+
+2025-04-17 02:46:13 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-17 02:46:13 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is present
+
+2025-04-17 02:46:13 - [MESSAGE][PASSED] - Text of object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is: '11/04/2025'
+
+2025-04-17 02:46:13 - [TEST_STEP][PASSED] - verifyTextPresent(file, false, STOP_ON_FAILURE): Text 'Format - 2.png' is present on page 
+
+2025-04-17 02:46:13 - [MESSAGE][PASSED] - Text 'Format - 2.png' is present on page 
+
+2025-04-17 02:46:13 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:13 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832773524.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null" time="1.104" classname="Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null" status="FAILED">
+         <failure type="FAILED" message="Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null FAILED.
+Reason:
+Assertion failed: 
+
+assert WebUI.getText(new TestObject().addProperty('xpath', ConditionType.EQUALS, '//table[@id_cy=&quot;table-mail-description&quot;]/tbody/tr/td[2]')) == nama_sk
+             |       |                |                                  |                                                                   |  |
+             |       TestObject - ''  TestObject - ''                    equals                                                              |  SURAT KETERANGAN 06
+             SURAT EDIT KETERANGAN 01                                                                                                        false
+
+	at Edit SK semua mandatory field null.run(Edit SK semua mandatory field null:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1744832728034.run(TempTestSuite1744832728034.groovy:35)
+"/>
+         <system-out><![CDATA[2025-04-17 02:46:13 - [TEST_CASE][FAILED] - Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null: Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null FAILED.
+Reason:
+Assertion failed: 
+
+assert WebUI.getText(new TestObject().addProperty('xpath', ConditionType.EQUALS, '//table[@id_cy="table-mail-description"]/tbody/tr/td[2]')) == nama_sk
+             |       |                |                                  |                                                                   |  |
+             |       TestObject - ''  TestObject - ''                    equals                                                              |  SURAT KETERANGAN 06
+             SURAT EDIT KETERANGAN 01                                                                                                        false
+
+	at Edit SK semua mandatory field null.run(Edit SK semua mandatory field null:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1744832728034.run(TempTestSuite1744832728034.groovy:35)
+
+
+2025-04-17 02:46:13 - [TEST_STEP][PASSED] - nama_sk = "SURAT KETERANGAN 06": null
+
+2025-04-17 02:46:13 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu BWMP")): Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:13 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:14 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:14 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Surat Keterangan")): Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:14 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:14 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:14 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan"), nama_sk): Text 'SURAT KETERANGAN 06' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:14 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:46:14 - [MESSAGE][PASSED] - Text 'SURAT KETERANGAN 06' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:14 - [TEST_STEP][FAILED] - assert getText(TestObject().addProperty("xpath", EQUALS, "//table[@id_cy="table-mail-description"]/tbody/tr/td[2]")) == nama_sk: Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null FAILED.
+Reason:
+Assertion failed: 
+
+assert WebUI.getText(new TestObject().addProperty('xpath', ConditionType.EQUALS, '//table[@id_cy="table-mail-description"]/tbody/tr/td[2]')) == nama_sk
+             |       |                |                                  |                                                                   |  |
+             |       TestObject - ''  TestObject - ''                    equals                                                              |  SURAT KETERANGAN 06
+             SURAT EDIT KETERANGAN 01                                                                                                        false
+
+	at Edit SK semua mandatory field null.run(Edit SK semua mandatory field null:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1744832728034.run(TempTestSuite1744832728034.groovy:35)
+
+
+2025-04-17 02:46:14 - [MESSAGE][PASSED] - Text of object '' is: 'SURAT EDIT KETERANGAN 01'
+
+2025-04-17 02:46:14 - [MESSAGE][FAILED] - Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null FAILED.
+Reason:
+Assertion failed: 
+
+assert WebUI.getText(new TestObject().addProperty('xpath', ConditionType.EQUALS, '//table[@id_cy="table-mail-description"]/tbody/tr/td[2]')) == nama_sk
+             |       |                |                                  |                                                                   |  |
+             |       TestObject - ''  TestObject - ''                    equals                                                              |  SURAT KETERANGAN 06
+             SURAT EDIT KETERANGAN 01                                                                                                        false
+
+	at Edit SK semua mandatory field null.run(Edit SK semua mandatory field null:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1744832728034.run(TempTestSuite1744832728034.groovy:35)]]></system-out>
+         <system-err><![CDATA[2025-04-17 02:46:13 - [TEST_CASE][FAILED] - Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null: Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null FAILED.
+Reason:
+Assertion failed: 
+
+assert WebUI.getText(new TestObject().addProperty('xpath', ConditionType.EQUALS, '//table[@id_cy="table-mail-description"]/tbody/tr/td[2]')) == nama_sk
+             |       |                |                                  |                                                                   |  |
+             |       TestObject - ''  TestObject - ''                    equals                                                              |  SURAT KETERANGAN 06
+             SURAT EDIT KETERANGAN 01                                                                                                        false
+
+	at Edit SK semua mandatory field null.run(Edit SK semua mandatory field null:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1744832728034.run(TempTestSuite1744832728034.groovy:35)]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Edit SK field no sk null" time="3.013" classname="Test Cases/BWMP/Surat Keterangan/Edit SK field no sk null" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:14 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Edit SK field no sk null: Test Cases/BWMP/Surat Keterangan/Edit SK field no sk null
+
+2025-04-17 02:46:15 - [TEST_STEP][PASSED] - id = 4: null
+
+2025-04-17 02:46:15 - [TEST_STEP][PASSED] - bwmp.edit_sk(id): Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Edit' is visible
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Edit' is clicked on
+
+2025-04-17 02:46:15 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: 'Object Repository/BWMP/Surat Keterangan/No SK'
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + BACK_SPACE + ' sent to object: 'Object Repository/BWMP/Surat Keterangan/No SK'
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Nama SK' is visible
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Text 'SURAT EDIT KETERANGAN 01' is set on object 'Object Repository/BWMP/Surat Keterangan/Nama SK'
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is visible
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is clicked on
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is visible
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is clicked on
+
+2025-04-17 02:46:16 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is visible
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is clicked on
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - File 'D:/madani_tumbuh_bo/upload/Format - 2.png' sent to object: 'Object Repository/BWMP/Surat Keterangan/Button Upload File'
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Submit' is visible
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:17 - [TEST_STEP][PASSED] - verifyTextPresent("No SK tidak boleh kosong", false, STOP_ON_FAILURE): Text 'No SK tidak boleh kosong' is present on page 
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - Text 'No SK tidak boleh kosong' is present on page 
+
+2025-04-17 02:46:17 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:17 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832777644.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Edit SK field nama sk null" time="2.962" classname="Test Cases/BWMP/Surat Keterangan/Edit SK field nama sk null" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:17 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Edit SK field nama sk null: Test Cases/BWMP/Surat Keterangan/Edit SK field nama sk null
+
+2025-04-17 02:46:18 - [TEST_STEP][PASSED] - id = 5: null
+
+2025-04-17 02:46:18 - [TEST_STEP][PASSED] - bwmp.edit_sk(id): Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Edit' is visible
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Edit' is clicked on
+
+2025-04-17 02:46:18 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/No SK' is visible
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Text 'sk/edit_testing/april2025-05' is set on object 'Object Repository/BWMP/Surat Keterangan/No SK'
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: 'Object Repository/BWMP/Surat Keterangan/Nama SK'
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + BACK_SPACE + ' sent to object: 'Object Repository/BWMP/Surat Keterangan/Nama SK'
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is visible
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is clicked on
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is visible
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is clicked on
+
+2025-04-17 02:46:19 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is visible
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is clicked on
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - File 'D:/madani_tumbuh_bo/upload/Format - 2.png' sent to object: 'Object Repository/BWMP/Surat Keterangan/Button Upload File'
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Submit' is visible
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:20 - [TEST_STEP][PASSED] - verifyTextPresent("Nama SK berlaku tidak boleh kosong", false, STOP_ON_FAILURE): Text 'Nama SK berlaku tidak boleh kosong' is present on page 
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - Text 'Nama SK berlaku tidak boleh kosong' is present on page 
+
+2025-04-17 02:46:20 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:20 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832780629.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Edit SK upload file lebih dari 200" time="3.038" classname="Test Cases/BWMP/Surat Keterangan/Edit SK upload file lebih dari 200" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:20 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Edit SK upload file lebih dari 200: Test Cases/BWMP/Surat Keterangan/Edit SK upload file lebih dari 200
+
+2025-04-17 02:46:20 - [TEST_STEP][PASSED] - id = 8: null
+
+2025-04-17 02:46:20 - [TEST_STEP][PASSED] - bwmp.edit_sk(id): Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Edit' is visible
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Edit' is clicked on
+
+2025-04-17 02:46:21 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/No SK' is visible
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Text 'sk/edit_testing/april2025-08' is set on object 'Object Repository/BWMP/Surat Keterangan/No SK'
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Nama SK' is visible
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Text 'SURAT EDIT KETERANGAN 01' is set on object 'Object Repository/BWMP/Surat Keterangan/Nama SK'
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is visible
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is clicked on
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is visible
+
+2025-04-17 02:46:22 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is clicked on
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is visible
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is clicked on
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - File 'D:/madani_tumbuh_bo/upload/Diatas 200KB.png' sent to object: 'Object Repository/BWMP/Surat Keterangan/Button Upload File'
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Submit' is visible
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:23 - [TEST_STEP][PASSED] - verifyTextPresent("Ukuran file terlalu besar. Harus kurang dari 200KB", false, STOP_ON_FAILURE): Text 'Ukuran file terlalu besar. Harus kurang dari 200KB' is present on page 
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Text 'Ukuran file terlalu besar. Harus kurang dari 200KB' is present on page 
+
+2025-04-17 02:46:23 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:23 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832783667.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Edit SK upload file tidak sesuai format" time="3.137" classname="Test Cases/BWMP/Surat Keterangan/Edit SK upload file tidak sesuai format" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:23 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Edit SK upload file tidak sesuai format: Test Cases/BWMP/Surat Keterangan/Edit SK upload file tidak sesuai format
+
+2025-04-17 02:46:24 - [TEST_STEP][PASSED] - id = 9: null
+
+2025-04-17 02:46:24 - [TEST_STEP][PASSED] - bwmp.edit_sk(id): Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Edit' is visible
+
+2025-04-17 02:46:24 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Edit' is clicked on
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/No SK' is visible
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Text 'sk/edit_testing/april2025-09' is set on object 'Object Repository/BWMP/Surat Keterangan/No SK'
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Nama SK' is visible
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Text 'SURAT EDIT KETERANGAN 01' is set on object 'Object Repository/BWMP/Surat Keterangan/Nama SK'
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is visible
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berlaku' is clicked on
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:25 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is visible
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/SK Berakhir' is clicked on
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Text of object 'Object Repository/Produk/Bulan Sekarang' is: 'April 2025'
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is visible
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Hapus File' is clicked on
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - File 'D:/madani_tumbuh_bo/upload/File kosong.xlsx' sent to object: 'Object Repository/BWMP/Surat Keterangan/Button Upload File'
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Submit' is visible
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Submit' is clicked on
+
+2025-04-17 02:46:26 - [TEST_STEP][PASSED] - verifyTextPresent("Tipe file tidak sesuai. Hanya file dengan tipe .pdf,.png,.jpg yang diterima.", false, STOP_ON_FAILURE): Text 'Tipe file tidak sesuai. Hanya file dengan tipe .pdf,.png,.jpg yang diterima.' is present on page 
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Text 'Tipe file tidak sesuai. Hanya file dengan tipe .pdf,.png,.jpg yang diterima.' is present on page 
+
+2025-04-17 02:46:26 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:26 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832786802.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Edit SK field nama terdapat spesial karakter" time="0.289" classname="Test Cases/BWMP/Surat Keterangan/Edit SK field nama terdapat spesial karakter" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:26 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Edit SK field nama terdapat spesial karakter: Test Cases/BWMP/Surat Keterangan/Edit SK field nama terdapat spesial karakter
+
+2025-04-17 02:46:27 - [TEST_STEP][PASSED] - return null: null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Verify SK aktif" time="3.332" classname="Test Cases/BWMP/Surat Keterangan/Verify SK aktif" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:27 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Verify SK aktif: Test Cases/BWMP/Surat Keterangan/Verify SK aktif
+
+2025-04-17 02:46:27 - [TEST_STEP][PASSED] - nama_sk = "SURAT KETERANGAN 01": null
+
+2025-04-17 02:46:27 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu BWMP")): Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:27 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:27 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Surat Keterangan")): Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:27 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:27 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan"), nama_sk): Text 'SURAT KETERANGAN 01' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:28 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:46:28 - [MESSAGE][PASSED] - Text 'SURAT KETERANGAN 01' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:28 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-04-17 02:46:30 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-17 02:46:30 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "//table[@id_cy="table-mail-description"]/tbody/tr/td[2]")) == nama_sk: Text of object '' is: 'SURAT KETERANGAN 01'
+
+2025-04-17 02:46:30 - [MESSAGE][PASSED] - Text of object '' is: 'SURAT KETERANGAN 01'
+
+2025-04-17 02:46:30 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/BWMP/Surat Keterangan/Button Switch Hijau")): Object 'Object Repository/BWMP/Surat Keterangan/Button Switch Hijau' is visible
+
+2025-04-17 02:46:30 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Switch Hijau' is visible
+
+2025-04-17 02:46:30 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:30 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832790418.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Verify SK nonaktif" time="3.25" classname="Test Cases/BWMP/Surat Keterangan/Verify SK nonaktif" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:30 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Verify SK nonaktif: Test Cases/BWMP/Surat Keterangan/Verify SK nonaktif
+
+2025-04-17 02:46:30 - [TEST_STEP][PASSED] - nama_sk = "SURAT KETERANGAN 06": null
+
+2025-04-17 02:46:30 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu BWMP")): Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:30 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:31 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Surat Keterangan")): Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:31 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:31 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan"), nama_sk): Text 'SURAT KETERANGAN 06' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:31 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan' is visible
+
+2025-04-17 02:46:31 - [MESSAGE][PASSED] - Text 'SURAT KETERANGAN 06' is set on object 'Object Repository/BWMP/Surat Keterangan/Field Search Surat Keterangan'
+
+2025-04-17 02:46:31 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-04-17 02:46:33 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-17 02:46:33 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "//table[@id_cy="table-mail-description"]/tbody/tr/td[2]")) == nama_sk: Text of object '' is: 'SURAT KETERANGAN 06'
+
+2025-04-17 02:46:33 - [MESSAGE][PASSED] - Text of object '' is: 'SURAT KETERANGAN 06'
+
+2025-04-17 02:46:33 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/BWMP/Surat Keterangan/Button Switch")): Object 'Object Repository/BWMP/Surat Keterangan/Button Switch' is visible
+
+2025-04-17 02:46:33 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Switch' is visible
+
+2025-04-17 02:46:33 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:33 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832793668.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/BWMP/Surat Keterangan/Verify SK tanggal berjalan lebih dari tanggal sk berakhir" time="3.002" classname="Test Cases/BWMP/Surat Keterangan/Verify SK tanggal berjalan lebih dari tanggal sk berakhir" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:33 - [TEST_CASE][PASSED] - Test Cases/BWMP/Surat Keterangan/Verify SK tanggal berjalan lebih dari tanggal sk berakhir: Test Cases/BWMP/Surat Keterangan/Verify SK tanggal berjalan lebih dari tanggal sk berakhir
+
+2025-04-17 02:46:34 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Menu BWMP")): Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:34 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Menu BWMP' is visible
+
+2025-04-17 02:46:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Menu BWMP' is clicked on
+
+2025-04-17 02:46:34 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Menu/Sub Menu Surat Keterangan")): Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:34 - [MESSAGE][PASSED] - Object 'Object Repository/Menu/Sub Menu Surat Keterangan' is visible
+
+2025-04-17 02:46:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Menu/Sub Menu Surat Keterangan' is clicked on
+
+2025-04-17 02:46:34 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-04-17 02:46:36 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-17 02:46:36 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/BWMP/Surat Keterangan/Button Filter")): Object: 'Object Repository/BWMP/Surat Keterangan/Button Filter' is clicked on
+
+2025-04-17 02:46:36 - [MESSAGE][PASSED] - Object 'Object Repository/BWMP/Surat Keterangan/Button Filter' is visible
+
+2025-04-17 02:46:36 - [MESSAGE][PASSED] - Object: 'Object Repository/BWMP/Surat Keterangan/Button Filter' is clicked on
+
+2025-04-17 02:46:36 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+2025-04-17 02:46:36 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|D:\\madani_tumbuh_bo\\Reports\\20250417_024528\\BWMP\\Surat Keterangan\\20250417_024528\\1744832796644.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/Logout" time="0.429" classname="Test Cases/Auth/Logout" status="PASSED">
+         <system-out><![CDATA[2025-04-17 02:46:36 - [TEST_CASE][PASSED] - Test Cases/Auth/Logout: Test Cases/Auth/Logout
+
+2025-04-17 02:46:36 - [TEST_STEP][PASSED] - modify_key.click(findTestObject("Object Repository/Halaman Login/Button Logout")): Object: 'Object Repository/Halaman Login/Button Logout' is clicked on
+
+2025-04-17 02:46:37 - [MESSAGE][PASSED] - Object 'Object Repository/Halaman Login/Button Logout' is visible
+
+2025-04-17 02:46:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Halaman Login/Button Logout' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[2025-04-17 02:45:30 - [TEST_SUITE][FAILED] - Surat Keterangan: Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null FAILED.
+Reason:
+Assertion failed: 
+
+assert WebUI.getText(new TestObject().addProperty('xpath', ConditionType.EQUALS, '//table[@id_cy="table-mail-description"]/tbody/tr/td[2]')) == nama_sk
+             |       |                |                                  |                                                                   |  |
+             |       TestObject - ''  TestObject - ''                    equals                                                              |  SURAT KETERANGAN 06
+             SURAT EDIT KETERANGAN 01                                                                                                        false
+
+	at Edit SK semua mandatory field null.run(Edit SK semua mandatory field null:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1744832728034.run(TempTestSuite1744832728034.groovy:35)]]></system-out>
+      <system-err><![CDATA[2025-04-17 02:45:30 - [TEST_SUITE][FAILED] - Surat Keterangan: Test Cases/BWMP/Surat Keterangan/Edit SK semua mandatory field null FAILED.
+Reason:
+Assertion failed: 
+
+assert WebUI.getText(new TestObject().addProperty('xpath', ConditionType.EQUALS, '//table[@id_cy="table-mail-description"]/tbody/tr/td[2]')) == nama_sk
+             |       |                |                                  |                                                                   |  |
+             |       TestObject - ''  TestObject - ''                    equals                                                              |  SURAT KETERANGAN 06
+             SURAT EDIT KETERANGAN 01                                                                                                        false
+
+	at Edit SK semua mandatory field null.run(Edit SK semua mandatory field null:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:439)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:418)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:410)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:285)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:65)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:148)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:106)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:187)
+	at com.kms.katalon.core.main.TestCaseMain$startTestSuite$0.call(Unknown Source)
+	at TempTestSuite1744832728034.run(TempTestSuite1744832728034.groovy:35)]]></system-err>
+   </testsuite>
+</testsuites>

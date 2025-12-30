@@ -1,0 +1,2218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Daftar Persetujuan" time="703.068" tests="22" failures="0" errors="0">
+   <testsuite name="Daftar Persetujuan" tests="22" failures="0" errors="0" time="703.068" skipped="0" timestamp="2025-04-21 14:15:43" hostname="bayuanugrah - localhost" id="Test Suites/Persetujuan/Daftar Persetujuan">
+      <properties>
+         <property name="deviceName" value="samsung SM-A165F (Android 14)"/>
+         <property name="devicePlatform" value=""/>
+         <property name="logFolder" value="/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541"/>
+         <property name="logFiles" value="/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/execution0.log, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/appium.log"/>
+         <property name="attachments" value="/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219783582.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219800373.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219815730.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219833914.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219874325.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219899542.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219939765.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219973330.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219984124.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220184816.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220221435.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220235755.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220249521.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220265617.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220302787.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220323965.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220370055.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220385519.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220391785.png, /Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220442108.png"/>
+         <property name="hostName" value="bayuanugrah - localhost"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="appiumServerStatus" value="{&quot;value&quot;:{&quot;build&quot;:{&quot;version&quot;:&quot;1.22.3&quot;}},&quot;sessionId&quot;:null,&quot;status&quot;:0}"/>
+         <property name="katalonVersion" value="8.6.9.208"/>
+         <property name="deviceOS" value="Android"/>
+         <property name="appiumVersion" value="1.22.3"/>
+         <property name="deviceModel" value="SM-A165F"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="deviceManufacturer" value="samsung"/>
+         <property name="deviceId" value="RR8XC00X3QD"/>
+         <property name="deviceName" value="samsung SM-A165F (Android 14)"/>
+         <property name="deviceOSVersion" value="14"/>
+      </properties>
+      <testcase name="Test Cases/Auth/1. Login sebagai AOM" time="24.085" classname="Test Cases/Auth/1. Login sebagai AOM" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:15:43 - [TEST_CASE][PASSED] - Test Cases/Auth/1. Login sebagai AOM: Test Cases/Auth/1. Login sebagai AOM
+
+2025-04-21 14:15:44 - [TEST_STEP][PASSED] - adbCommand = "/Users/bayuanugrah/Library/Android/sdk/platform-tools/adb devices" + str_app_eksisting: null
+
+2025-04-21 14:15:44 - [TEST_STEP][PASSED] - process = getRuntime().exec(adbCommand): null
+
+2025-04-21 14:15:44 - [TEST_STEP][PASSED] - process.waitFor(): null
+
+2025-04-21 14:15:44 - [TEST_STEP][PASSED] - startExistingApplication(str_app_eksisting, OPTIONAL): Starting app with application ID: 'com.madani_tumbuh'
+
+2025-04-21 14:15:45 - [MESSAGE][INFO] - User set preference: ['appWaitActivity', '*']
+
+2025-04-21 14:15:45 - [MESSAGE][INFO] - User set preference: ['deviceId', '']
+
+2025-04-21 14:15:45 - [MESSAGE][INFO] - User set preference: ['adbExecTimeout', '60,000']
+
+2025-04-21 14:15:45 - [MESSAGE][INFO] - Detected NodeJS location: "/opt/homebrew/Cellar/node/23.11.0/bin/node"
+
+2025-04-21 14:15:46 - [MESSAGE][INFO] - Appium server started on port 61,025
+
+2025-04-21 14:15:58 - [MESSAGE][PASSED] - Starting app with application ID: 'com.madani_tumbuh'
+
+2025-04-21 14:15:58 - [TEST_STEP][PASSED] - datalist = "Data Files/Auth/Akun": null
+
+2025-04-21 14:15:58 - [TEST_STEP][PASSED] - nama_pengguna = findTestData(datalist).getValue(3, 1): null
+
+2025-04-21 14:15:58 - [TEST_STEP][PASSED] - kata_sandi = findTestData(datalist).getValue(4, 1): null
+
+2025-04-21 14:15:58 - [TEST_STEP][PASSED] - general.login(nama_pengguna, kata_sandi): Tapped on element 'Object Repository/Halaman Login/Button Masuk'
+
+2025-04-21 14:15:59 - [MESSAGE][PASSED] - Element 'Object Repository/Halaman Login/EditText Nama Pengguna' is visible
+
+2025-04-21 14:16:01 - [MESSAGE][PASSED] - Text 'ibudimansyah1012' has been set to element 'Object Repository/Halaman Login/EditText Nama Pengguna'
+
+2025-04-21 14:16:02 - [MESSAGE][PASSED] - Element 'Object Repository/Halaman Login/EditText Kata Sandi' is visible
+
+2025-04-21 14:16:03 - [MESSAGE][PASSED] - Text 'Ul4mmword@' has been set to element 'Object Repository/Halaman Login/EditText Kata Sandi'
+
+2025-04-21 14:16:04 - [MESSAGE][PASSED] - Element 'Object Repository/Halaman Login/Button Masuk' is visible
+
+2025-04-21 14:16:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Halaman Login/Button Masuk'
+
+2025-04-21 14:16:04 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Bottom Menu/Menu Home"), 10, STOP_ON_FAILURE): Element 'Object Repository/Bottom Menu/Menu Home' is present
+
+2025-04-21 14:16:07 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Menu Home' is present]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify data pada daftar persetujuan sesuai dengan wilayah AOM" time="16.401" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify data pada daftar persetujuan sesuai dengan wilayah AOM" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:16:07 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify data pada daftar persetujuan sesuai dengan wilayah AOM: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify data pada daftar persetujuan sesuai dengan wilayah AOM
+
+2025-04-21 14:16:08 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:16:08 - [TEST_STEP][PASSED] - kecamatan_aom = "320438": null
+
+2025-04-21 14:16:08 - [TEST_STEP][PASSED] - kecamatan_aom2 = "320437": null
+
+2025-04-21 14:16:08 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Menu Madani")): Tapped on element 'Object Repository/Bottom Menu/Menu Madani'
+
+2025-04-21 14:16:09 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Menu Madani' is visible
+
+2025-04-21 14:16:10 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Menu Madani'
+
+2025-04-21 14:16:10 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan")): Tapped on element 'Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan'
+
+2025-04-21 14:16:11 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan' is visible
+
+2025-04-21 14:16:12 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan'
+
+2025-04-21 14:16:12 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:16:17 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:16:17 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:16:18 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal, ccr FROM Proposal where unit_code = '" + unit_code + "' AND id_district = '" + kecamatan_aom + "' AND is_active = '1'  OR unit_code = '" + unit_code + "' AND id_district ='" + kecamatan_aom2 + "' AND is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:16:18 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:16:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:16:19 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:16:19 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:16:19 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:16:20 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:16:20 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:16:20 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:16:20 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:16:20 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:16:20 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:16:20 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:16:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:16:21 - [MESSAGE][PASSED] - Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:16:21 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000170'
+
+2025-04-21 14:16:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:16:22 - [MESSAGE][PASSED] - Text of element '' is: '52503200000170'
+
+2025-04-21 14:16:22 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:16:22 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:16:22 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:16:22 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:16:22 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:16:22 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:16:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:16:22 - [MESSAGE][PASSED] - Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:16:22 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000169'
+
+2025-04-21 14:16:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:16:23 - [MESSAGE][PASSED] - Text of element '' is: '52503200000169'
+
+2025-04-21 14:16:23 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:16:23 - [TEST_STEP][PASSED] - logInfo("tampil sesuai dengan wilayah AOM"): tampil sesuai dengan wilayah AOM
+
+2025-04-21 14:16:23 - [MESSAGE][INFO] - tampil sesuai dengan wilayah AOM
+
+2025-04-21 14:16:23 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:16:24 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219783582.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan" time="32.046" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:16:24 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - kecamatan_aom = "320438": null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 1 fullname, id_proposal, ccr FROM Proposal where unit_code = '" + unit_code + "' and id_district = '" + kecamatan_aom + "' and is_active = '1' order by created_time asc"): null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:16:24 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), id_proposal): Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:16:25 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:16:27 - [MESSAGE][PASSED] - Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:16:27 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:16:32 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:16:32 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:16:32 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:16:32 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:16:32 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Nama")) == nama: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:16:35 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:16:36 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is present
+
+2025-04-21 14:16:36 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:16:36 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan")) == id_proposal: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:16:39 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:16:39 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is present
+
+2025-04-21 14:16:40 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:16:40 - [TEST_STEP][PASSED] - logInfo("Tampil data member pada ui table berdasarkan ID Persetujuan yang diinputkan pada search bar"): Tampil data member pada ui table berdasarkan ID Persetujuan yang diinputkan pada search bar
+
+2025-04-21 14:16:40 - [MESSAGE][INFO] - Tampil data member pada ui table berdasarkan ID Persetujuan yang diinputkan pada search bar
+
+2025-04-21 14:16:40 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:16:41 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219800373.png]]
+
+2025-04-21 14:16:41 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), nama): Text 'RAIHAN HIDAYAT' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:16:41 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:16:42 - [MESSAGE][PASSED] - Text 'RAIHAN HIDAYAT' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:16:42 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:16:47 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:16:47 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:16:48 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:16:48 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:16:48 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Nama")) == nama: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:16:51 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:16:51 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is present
+
+2025-04-21 14:16:51 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:16:51 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan")) == id_proposal: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:16:54 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:16:55 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is present
+
+2025-04-21 14:16:55 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:16:55 - [TEST_STEP][PASSED] - logInfo("Tampil data member pada ui table berdasarkan nama lengkap sesuai yang diinputkan pada search bar"): Tampil data member pada ui table berdasarkan nama lengkap sesuai yang diinputkan pada search bar
+
+2025-04-21 14:16:55 - [MESSAGE][INFO] - Tampil data member pada ui table berdasarkan nama lengkap sesuai yang diinputkan pada search bar
+
+2025-04-21 14:16:55 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:16:56 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219815730.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan pencarian tidak ditemukan" time="18.178" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan pencarian tidak ditemukan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:16:56 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan pencarian tidak ditemukan: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Search persetujuan pencarian tidak ditemukan
+
+2025-04-21 14:16:56 - [TEST_STEP][PASSED] - pencarian = "PROPOSAL KATALON TIDAK ADA": null
+
+2025-04-21 14:16:56 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), pencarian): Text 'PROPOSAL KATALON TIDAK ADA' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:16:57 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:16:58 - [MESSAGE][PASSED] - Text 'PROPOSAL KATALON TIDAK ADA' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:16:58 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:17:03 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:17:03 - [TEST_STEP][PASSED] - isProposalNotExist = verifyElementNotExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' not found
+
+2025-04-21 14:17:13 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' not found
+
+2025-04-21 14:17:13 - [TEST_STEP][PASSED] - assert isProposalNotExist : "Proposal tidak ditemukan.": null
+
+2025-04-21 14:17:13 - [TEST_STEP][PASSED] - logInfo("Tampil Daftar Persetujuan Tidak Tersedia pada ui table"): Tampil Daftar Persetujuan Tidak Tersedia pada ui table
+
+2025-04-21 14:17:13 - [MESSAGE][INFO] - Tampil Daftar Persetujuan Tidak Tersedia pada ui table
+
+2025-04-21 14:17:13 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:17:14 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219833914.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify detail expandable pada card persetujuan" time="42.453" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify detail expandable pada card persetujuan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:17:14 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify detail expandable pada card persetujuan: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Verify detail expandable pada card persetujuan
+
+2025-04-21 14:17:14 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:17:14 - [TEST_STEP][PASSED] - kecamatan_aom = "320438": null
+
+2025-04-21 14:17:14 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 1 fullname, id_proposal, id_survey, loan_amount, loan_term, interest_rate, ccr FROM Proposal where unit_code = '" + unit_code + "' and id_district = '" + kecamatan_aom + "' and is_active = '1' order by created_time asc"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - id_survey = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - plafon = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - tenor = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - bunga = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - id_survey = query.getString("id_survey"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - plafon = query.getString("loan_amount"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - tenor = query.getString("loan_term"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - bunga = query.getString("interest_rate"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - query = database.getData("SELECT Scoring FROM Survey_Credit_Recommendations where is_active = '1' and id_survey = '" + id_survey + "' order by created_time desc"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - scoring = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - scoring = query.getString("scoring"): null
+
+2025-04-21 14:17:15 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), id_proposal): Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:17:15 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:17:16 - [MESSAGE][PASSED] - Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:17:16 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:17:21 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:17:21 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Card Persetujuan")): Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:17:22 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is visible
+
+2025-04-21 14:17:22 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:17:22 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Nama")) == nama: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:17:25 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:26 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is present
+
+2025-04-21 14:17:26 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:17:26 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan")) == id_proposal: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:17:29 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:30 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is present
+
+2025-04-21 14:17:30 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:17:30 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Survey")) == id_survey: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Survey' is: '42502260000067'
+
+2025-04-21 14:17:33 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:34 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Survey' is present
+
+2025-04-21 14:17:34 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Survey' is: '42502260000067'
+
+2025-04-21 14:17:34 - [TEST_STEP][PASSED] - assert getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Plafon")).replace(" ", " ") == convert_rupiah_real(plafon).replace(" ", " "): Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Plafon' is: 'Rp 25.000.000'
+
+2025-04-21 14:17:37 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:38 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Plafon' is present
+
+2025-04-21 14:17:38 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Plafon' is: 'Rp 25.000.000'
+
+2025-04-21 14:17:38 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Tenor")) == tenor + " Bulan": Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Tenor' is: '3 Bulan'
+
+2025-04-21 14:17:41 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:42 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Tenor' is present
+
+2025-04-21 14:17:42 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Tenor' is: '3 Bulan'
+
+2025-04-21 14:17:42 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga")) == general.convert_decimal(bunga) + "%": Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga' is: '3%'
+
+2025-04-21 14:17:45 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:46 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga' is present
+
+2025-04-21 14:17:46 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga' is: '3%'
+
+2025-04-21 14:17:46 - [TEST_STEP][PASSED] - assert getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - CCR")).replace(" ", " ") == general.convert_decimal(ccr) + "%": Text of element 'Object Repository/Persetujuan/Detail Persetujuan - CCR' is: '108%'
+
+2025-04-21 14:17:49 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:50 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - CCR' is present
+
+2025-04-21 14:17:50 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - CCR' is: '108%'
+
+2025-04-21 14:17:50 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Status Survey")) == scoring: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Status Survey' is: 'LAYAK'
+
+2025-04-21 14:17:53 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:17:53 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Status Survey' is present
+
+2025-04-21 14:17:54 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Status Survey' is: 'LAYAK'
+
+2025-04-21 14:17:54 - [TEST_STEP][PASSED] - logInfo("Tampil data detail persetujuan"): Tampil data detail persetujuan
+
+2025-04-21 14:17:54 - [MESSAGE][INFO] - Tampil data detail persetujuan
+
+2025-04-21 14:17:54 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:17:54 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219874325.png]]
+
+2025-04-21 14:17:54 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Card Persetujuan")): Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:17:55 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is visible
+
+2025-04-21 14:17:55 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:17:55 - [TEST_STEP][PASSED] - clearText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), 0): Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' text is cleared
+
+2025-04-21 14:17:55 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:17:57 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' text is cleared]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan" time="23.211" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:17:57 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan
+
+2025-04-21 14:17:57 - [TEST_STEP][PASSED] - id_district = "320438": null
+
+2025-04-21 14:17:57 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:17:58 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:17:58 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:17:58 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kecamatan")): Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:18:01 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kecamatan' is visible
+
+2025-04-21 14:18:02 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:18:02 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan"), general.convert_district(id_district)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:18:03 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan' is visible
+
+2025-04-21 14:18:05 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:18:05 - [TEST_STEP][PASSED] - modify_key.tap(TestObject().addProperty("content-desc", EQUALS, general.convert_district(id_district))): Tapped on element ''
+
+2025-04-21 14:18:06 - [MESSAGE][PASSED] - Element '' is visible
+
+2025-04-21 14:18:07 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:18:07 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:18:09 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is visible
+
+2025-04-21 14:18:09 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:18:09 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:18:14 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:18:14 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:18:15 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal FROM Proposal where id_district = '" + id_district + "' and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:18:15 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:18:15 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:16 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:18:16 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:18:16 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:17 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:18:17 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:18:17 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:18:17 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:18:17 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:18:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:17 - [MESSAGE][PASSED] - Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:18:17 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000155'
+
+2025-04-21 14:18:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:18 - [MESSAGE][PASSED] - Text of element '' is: '52503170000155'
+
+2025-04-21 14:18:18 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:18:18 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:18:18 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:18:18 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:18:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:18 - [MESSAGE][PASSED] - Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:18:18 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000154'
+
+2025-04-21 14:18:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:19 - [MESSAGE][PASSED] - Text of element '' is: '52503170000154'
+
+2025-04-21 14:18:19 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:18:19 - [TEST_STEP][PASSED] - logInfo("Menampilkan hasil filter persetujuan berdasarkan Kecamatan"): Menampilkan hasil filter persetujuan berdasarkan Kecamatan
+
+2025-04-21 14:18:19 - [MESSAGE][INFO] - Menampilkan hasil filter persetujuan berdasarkan Kecamatan
+
+2025-04-21 14:18:19 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:18:20 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219899542.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan dan Kelurahan" time="40.182" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan dan Kelurahan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:18:20 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan dan Kelurahan: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:18:20 - [TEST_STEP][PASSED] - id_district = "320438": null
+
+2025-04-21 14:18:20 - [TEST_STEP][PASSED] - id_subdistrict = "3204382001": null
+
+2025-04-21 14:18:20 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:18:21 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:18:22 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:18:22 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kecamatan")): Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:18:24 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kecamatan' is visible
+
+2025-04-21 14:18:24 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:18:24 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan"), general.convert_district(id_district)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:18:26 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan' is visible
+
+2025-04-21 14:18:27 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:18:27 - [TEST_STEP][PASSED] - modify_key.tap(TestObject().addProperty("content-desc", EQUALS, general.convert_district(id_district))): Tapped on element ''
+
+2025-04-21 14:18:28 - [MESSAGE][PASSED] - Element '' is visible
+
+2025-04-21 14:18:29 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:18:29 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:18:31 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kelurahan' is visible
+
+2025-04-21 14:18:31 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:18:31 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Cari Kelurahan"), general.convert_subdistrict(id_subdistrict)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:18:33 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan' is visible
+
+2025-04-21 14:18:35 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:18:35 - [TEST_STEP][PASSED] - tap(TestObject().addProperty("xpath", EQUALS, "//*[@class = 'android.view.ViewGroup']/*[@class = 'android.view.ViewGroup']/following-sibling::*[@class = 'android.widget.TextView' and (@text = '" + general.convert_subdistrict(id_subdistrict) + "' or . = '" + general.convert_subdistrict(id_subdistrict) + "')]"), 0): Tapped on element ''
+
+2025-04-21 14:18:35 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:36 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:18:36 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button X Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:18:38 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button X Filter Kelurahan' is visible
+
+2025-04-21 14:18:38 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:18:38 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:18:39 - [MESSAGE][WARNING] - Element 'Object Repository/Persetujuan/Button Terapkan' not found
+
+2025-04-21 14:18:50 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is present
+
+2025-04-21 14:18:51 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:18:51 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:18:56 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:18:56 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal FROM Proposal where id_district = '" + id_district + "' and id_subdistrict= '" + id_subdistrict + "' and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:18:56 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:18:56 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:57 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:18:57 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:18:57 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:57 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:18:57 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:18:57 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:18:57 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:18:57 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:18:57 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:58 - [MESSAGE][PASSED] - Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:18:58 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000155'
+
+2025-04-21 14:18:58 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:58 - [MESSAGE][PASSED] - Text of element '' is: '52503170000155'
+
+2025-04-21 14:18:58 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:18:58 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:18:58 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:18:58 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:18:58 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:59 - [MESSAGE][PASSED] - Text of element '' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:18:59 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52502260000118'
+
+2025-04-21 14:18:59 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:18:59 - [MESSAGE][PASSED] - Text of element '' is: '52502260000118'
+
+2025-04-21 14:18:59 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:18:59 - [TEST_STEP][PASSED] - logInfo("Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan"): Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:18:59 - [MESSAGE][INFO] - Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:18:59 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:19:00 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219939765.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Reset filter" time="33.577" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Reset filter" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:19:00 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Reset filter: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Reset filter
+
+2025-04-21 14:19:00 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:19:00 - [TEST_STEP][PASSED] - kecamatan_aom = "320438": null
+
+2025-04-21 14:19:00 - [TEST_STEP][PASSED] - kecamatan_aom2 = " 320437": null
+
+2025-04-21 14:19:00 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:19:01 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:19:01 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:19:01 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Reset")): Tapped on element 'Object Repository/Persetujuan/Button Reset'
+
+2025-04-21 14:19:03 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Reset' is visible
+
+2025-04-21 14:19:03 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Reset'
+
+2025-04-21 14:19:03 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-04-21 14:19:05 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-21 14:19:05 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:19:06 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is visible
+
+2025-04-21 14:19:07 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:19:07 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:19:12 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal, ccr FROM Proposal where unit_code = '" + unit_code + "' AND id_district = '" + kecamatan_aom + "' AND is_active = '1'  OR unit_code = '" + unit_code + "' AND id_district ='" + kecamatan_aom2 + "' AND is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:19:12 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:19:17 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:19:17 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:19:18 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:19:18 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:19:18 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:19:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:19:18 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:19:18 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:19:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:19:19 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:19:19 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:19:19 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:19:19 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:19:19 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:19:19 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:19:19 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:19:24 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:19:24 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:19:25 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:19:25 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:19:25 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:19:25 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:19:25 - [MESSAGE][PASSED] - Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:19:25 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000170'
+
+2025-04-21 14:19:25 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:19:26 - [MESSAGE][PASSED] - Text of element '' is: '52503200000170'
+
+2025-04-21 14:19:26 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:19:26 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:19:26 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:19:26 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:19:26 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:19:26 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:19:31 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:19:31 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:19:32 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:19:32 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:19:32 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:19:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:19:32 - [MESSAGE][PASSED] - Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:19:32 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000169'
+
+2025-04-21 14:19:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:19:33 - [MESSAGE][PASSED] - Text of element '' is: '52503200000169'
+
+2025-04-21 14:19:33 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:19:33 - [TEST_STEP][PASSED] - logInfo("Daftar persetujuan menampilkan semua data yang ada"): Daftar persetujuan menampilkan semua data yang ada
+
+2025-04-21 14:19:33 - [MESSAGE][INFO] - Daftar persetujuan menampilkan semua data yang ada
+
+2025-04-21 14:19:33 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:19:34 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219973330.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kelurahan" time="73.85" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kelurahan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:19:34 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kelurahan: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan berdasarkan Kelurahan
+
+2025-04-21 14:19:34 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:19:35 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:19:35 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:19:35 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:19:37 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kelurahan' is visible
+
+2025-04-21 14:19:38 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:19:38 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:19:43 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:19:43 - [TEST_STEP][PASSED] - isDataNotFoundExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/TextView - No data found"), 10): Element 'Object Repository/Persetujuan/TextView - No data found' is exist
+
+2025-04-21 14:19:44 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/TextView - No data found' is exist
+
+2025-04-21 14:19:44 - [TEST_STEP][PASSED] - assert isDataNotFoundExist : "Tidak tampil kelurahan.": null
+
+2025-04-21 14:19:44 - [TEST_STEP][PASSED] - logInfo("Tampil No Data Found"): Tampil No Data Found
+
+2025-04-21 14:19:44 - [MESSAGE][INFO] - Tampil No Data Found
+
+2025-04-21 14:19:44 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:19:44 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745219984124.png]]
+
+2025-04-21 14:19:44 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:19:45 - [MESSAGE][WARNING] - Element 'Object Repository/Persetujuan/Button Terapkan' not found
+
+2025-04-21 14:20:47 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is present
+
+2025-04-21 14:20:47 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan multi select pada kelurahan" time="138.686" classname="Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan multi select pada kelurahan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:20:47 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan multi select pada kelurahan: Test Cases/Persetujuan/Daftar Persetujuan/AOM/Filter persetujuan multi select pada kelurahan
+
+2025-04-21 14:20:48 - [TEST_STEP][PASSED] - id_district = "320438": null
+
+2025-04-21 14:20:48 - [TEST_STEP][PASSED] - id_subdistrict1 = "3204382001": null
+
+2025-04-21 14:20:48 - [TEST_STEP][PASSED] - id_subdistrict2 = "3204382002": null
+
+2025-04-21 14:20:48 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:20:48 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:20:49 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:20:49 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kecamatan")): Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:20:50 - [MESSAGE][WARNING] - Element 'Object Repository/Persetujuan/Filter Kecamatan' not found
+
+2025-04-21 14:22:05 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kecamatan' is present
+
+2025-04-21 14:22:06 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:22:06 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan"), general.convert_district(id_district)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:22:07 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan' is visible
+
+2025-04-21 14:22:09 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:22:09 - [TEST_STEP][PASSED] - modify_key.tap(TestObject().addProperty("content-desc", EQUALS, general.convert_district(id_district))): Tapped on element ''
+
+2025-04-21 14:22:10 - [MESSAGE][PASSED] - Element '' is visible
+
+2025-04-21 14:22:10 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:22:10 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:22:12 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kelurahan' is visible
+
+2025-04-21 14:22:12 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:22:12 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Cari Kelurahan"), general.convert_subdistrict(id_subdistrict1)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:22:14 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan' is visible
+
+2025-04-21 14:22:15 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:22:15 - [TEST_STEP][PASSED] - tap(TestObject().addProperty("xpath", EQUALS, "//*[@class = 'android.view.ViewGroup']/*[@class = 'android.view.ViewGroup']/following-sibling::*[@class = 'android.widget.TextView' and (@text = '" + general.convert_subdistrict(id_subdistrict1) + "' or . = '" + general.convert_subdistrict(id_subdistrict1) + "')]"), 0): Tapped on element ''
+
+2025-04-21 14:22:16 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:22:17 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:22:17 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Cari Kelurahan"), general.convert_subdistrict(id_subdistrict2)): Text 'CIBODAS' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:22:18 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan' is visible
+
+2025-04-21 14:22:20 - [MESSAGE][PASSED] - Text 'CIBODAS' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:22:20 - [TEST_STEP][PASSED] - tap(TestObject().addProperty("xpath", EQUALS, "//*[@class = 'android.view.ViewGroup']/*[@class = 'android.view.ViewGroup']/following-sibling::*[@class = 'android.widget.TextView' and (@text = '" + general.convert_subdistrict(id_subdistrict2) + "' or . = '" + general.convert_subdistrict(id_subdistrict2) + "')]"), 0): Tapped on element ''
+
+2025-04-21 14:22:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:22:21 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:22:21 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button X Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:22:22 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button X Filter Kelurahan' is visible
+
+2025-04-21 14:22:23 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:22:23 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:22:24 - [MESSAGE][WARNING] - Element 'Object Repository/Persetujuan/Button Terapkan' not found
+
+2025-04-21 14:22:55 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is present
+
+2025-04-21 14:22:56 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:22:56 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+2025-04-21 14:23:01 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:23:01 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal FROM Proposal where id_district = '" + id_district + "' and id_subdistrict IN ('" + id_subdistrict1 + "', '" + id_subdistrict2 + "') and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:23:01 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:23:01 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:02 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:23:02 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:23:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:02 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:23:02 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:23:02 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:23:02 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:23:02 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:23:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:03 - [MESSAGE][PASSED] - Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:23:03 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000155'
+
+2025-04-21 14:23:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:03 - [MESSAGE][PASSED] - Text of element '' is: '52503170000155'
+
+2025-04-21 14:23:03 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:23:03 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:23:03 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:23:03 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:23:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:04 - [MESSAGE][PASSED] - Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:23:04 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000154'
+
+2025-04-21 14:23:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:04 - [MESSAGE][PASSED] - Text of element '' is: '52503170000154'
+
+2025-04-21 14:23:04 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:23:04 - [TEST_STEP][PASSED] - logInfo("Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan"): Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:23:04 - [MESSAGE][INFO] - Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:23:04 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:23:05 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220184816.png]]
+
+2025-04-21 14:23:05 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Pipeline/Button Back")): Tapped on element 'Object Repository/Pipeline/Button Back'
+
+2025-04-21 14:23:06 - [MESSAGE][PASSED] - Element 'Object Repository/Pipeline/Button Back' is visible
+
+2025-04-21 14:23:06 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Pipeline/Button Back']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/Logout" time="2.94" classname="Test Cases/Auth/Logout" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:23:06 - [TEST_CASE][PASSED] - Test Cases/Auth/Logout: Test Cases/Auth/Logout
+
+2025-04-21 14:23:06 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Menu Profile")): Tapped on element 'Object Repository/Bottom Menu/Menu Profile'
+
+2025-04-21 14:23:07 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Menu Profile' is visible
+
+2025-04-21 14:23:08 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Menu Profile'
+
+2025-04-21 14:23:08 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Button Keluar")): Tapped on element 'Object Repository/Bottom Menu/Button Keluar'
+
+2025-04-21 14:23:09 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Button Keluar' is visible
+
+2025-04-21 14:23:09 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Button Keluar']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/2. Login sebagai KUU" time="18.714" classname="Test Cases/Auth/2. Login sebagai KUU" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:23:09 - [TEST_CASE][PASSED] - Test Cases/Auth/2. Login sebagai KUU: Test Cases/Auth/2. Login sebagai KUU
+
+2025-04-21 14:23:09 - [TEST_STEP][PASSED] - datalist = "Data Files/Auth/Akun": null
+
+2025-04-21 14:23:09 - [TEST_STEP][PASSED] - startExistingApplication(str_app_eksisting, OPTIONAL): Starting app with application ID: 'com.madani_tumbuh'
+
+2025-04-21 14:23:09 - [MESSAGE][INFO] - User set preference: ['appWaitActivity', '*']
+
+2025-04-21 14:23:09 - [MESSAGE][INFO] - User set preference: ['deviceId', '']
+
+2025-04-21 14:23:09 - [MESSAGE][INFO] - User set preference: ['adbExecTimeout', '60,000']
+
+2025-04-21 14:23:19 - [MESSAGE][PASSED] - Starting app with application ID: 'com.madani_tumbuh'
+
+2025-04-21 14:23:19 - [TEST_STEP][PASSED] - nama_pengguna = findTestData(datalist).getValue(3, 2): null
+
+2025-04-21 14:23:19 - [TEST_STEP][PASSED] - kata_sandi = findTestData(datalist).getValue(4, 2): null
+
+2025-04-21 14:23:19 - [TEST_STEP][PASSED] - general.login(nama_pengguna, kata_sandi): Tapped on element 'Object Repository/Halaman Login/Button Masuk'
+
+2025-04-21 14:23:20 - [MESSAGE][PASSED] - Element 'Object Repository/Halaman Login/EditText Nama Pengguna' is visible
+
+2025-04-21 14:23:21 - [MESSAGE][PASSED] - Text 'asanwar0128' has been set to element 'Object Repository/Halaman Login/EditText Nama Pengguna'
+
+2025-04-21 14:23:22 - [MESSAGE][PASSED] - Element 'Object Repository/Halaman Login/EditText Kata Sandi' is visible
+
+2025-04-21 14:23:23 - [MESSAGE][PASSED] - Text 'Ul4mmword@' has been set to element 'Object Repository/Halaman Login/EditText Kata Sandi'
+
+2025-04-21 14:23:24 - [MESSAGE][PASSED] - Element 'Object Repository/Halaman Login/Button Masuk' is visible
+
+2025-04-21 14:23:25 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Halaman Login/Button Masuk'
+
+2025-04-21 14:23:25 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Bottom Menu/Menu Home"), 10, STOP_ON_FAILURE): Element 'Object Repository/Bottom Menu/Menu Home' is present
+
+2025-04-21 14:23:28 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Menu Home' is present]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify data pada daftar persetujuan sesuai dengan wilayah KUU" time="13.848" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify data pada daftar persetujuan sesuai dengan wilayah KUU" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:23:28 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify data pada daftar persetujuan sesuai dengan wilayah KUU: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify data pada daftar persetujuan sesuai dengan wilayah KUU
+
+2025-04-21 14:23:28 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:23:28 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Menu Madani")): Tapped on element 'Object Repository/Bottom Menu/Menu Madani'
+
+2025-04-21 14:23:29 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Menu Madani' is visible
+
+2025-04-21 14:23:30 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Menu Madani'
+
+2025-04-21 14:23:30 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan")): Tapped on element 'Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan'
+
+2025-04-21 14:23:31 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan' is visible
+
+2025-04-21 14:23:32 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Sub Menu Inisiasi Pembiayaan - Persetujuan'
+
+2025-04-21 14:23:32 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:23:35 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:23:35 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:23:37 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal, ccr FROM Proposal where unit_code = '" + unit_code + "' and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:23:37 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:23:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:38 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:23:38 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:23:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:38 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:23:38 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:23:38 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:23:38 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:23:38 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:23:38 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:23:38 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:23:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:39 - [MESSAGE][PASSED] - Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:23:39 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000170'
+
+2025-04-21 14:23:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:40 - [MESSAGE][PASSED] - Text of element '' is: '52503200000170'
+
+2025-04-21 14:23:40 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:23:40 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:23:40 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:23:40 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:23:40 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:23:40 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:23:40 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:40 - [MESSAGE][PASSED] - Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:23:40 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000169'
+
+2025-04-21 14:23:40 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:23:41 - [MESSAGE][PASSED] - Text of element '' is: '52503200000169'
+
+2025-04-21 14:23:41 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:23:41 - [TEST_STEP][PASSED] - logInfo("tampil sesuai dengan wilayah KUU"): tampil sesuai dengan wilayah KUU
+
+2025-04-21 14:23:41 - [MESSAGE][INFO] - tampil sesuai dengan wilayah KUU
+
+2025-04-21 14:23:41 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:23:42 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220221435.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan" time="28.025" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:23:42 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 1 fullname, id_proposal, ccr FROM Proposal where unit_code = '" + unit_code + "' and is_active = '1' order by created_time asc"): null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:23:42 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), id_proposal): Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:23:42 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:23:44 - [MESSAGE][PASSED] - Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:23:44 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:23:47 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:23:47 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:23:48 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:23:48 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:23:48 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Nama")) == nama: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:23:51 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:23:51 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is present
+
+2025-04-21 14:23:51 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:23:51 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan")) == id_proposal: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:23:55 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:23:55 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is present
+
+2025-04-21 14:23:55 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:23:55 - [TEST_STEP][PASSED] - logInfo("Tampil data member pada ui table berdasarkan ID Persetujuan yang diinputkan pada search bar"): Tampil data member pada ui table berdasarkan ID Persetujuan yang diinputkan pada search bar
+
+2025-04-21 14:23:55 - [MESSAGE][INFO] - Tampil data member pada ui table berdasarkan ID Persetujuan yang diinputkan pada search bar
+
+2025-04-21 14:23:55 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:23:56 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220235755.png]]
+
+2025-04-21 14:23:56 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), nama): Text 'RAIHAN HIDAYAT' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:23:56 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:23:58 - [MESSAGE][PASSED] - Text 'RAIHAN HIDAYAT' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:23:58 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:24:01 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:01 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:24:01 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:24:01 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:24:01 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Nama")) == nama: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:24:04 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:05 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is present
+
+2025-04-21 14:24:05 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:24:05 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan")) == id_proposal: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:24:08 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:09 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is present
+
+2025-04-21 14:24:09 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:24:09 - [TEST_STEP][PASSED] - logInfo("Tampil data member pada ui table berdasarkan ID Persetujuan dan nama lengkap sesuai yang diinputkan pada search bar"): Tampil data member pada ui table berdasarkan ID Persetujuan dan nama lengkap sesuai yang diinputkan pada search bar
+
+2025-04-21 14:24:09 - [MESSAGE][INFO] - Tampil data member pada ui table berdasarkan ID Persetujuan dan nama lengkap sesuai yang diinputkan pada search bar
+
+2025-04-21 14:24:09 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:24:10 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220249521.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan pencarian tidak ditemukan" time="16.087" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan pencarian tidak ditemukan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:24:10 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan pencarian tidak ditemukan: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Search persetujuan pencarian tidak ditemukan
+
+2025-04-21 14:24:10 - [TEST_STEP][PASSED] - pencarian = "PROPOSAL KATALON TIDAK ADA": null
+
+2025-04-21 14:24:10 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), pencarian): Text 'PROPOSAL KATALON TIDAK ADA' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:24:10 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:24:12 - [MESSAGE][PASSED] - Text 'PROPOSAL KATALON TIDAK ADA' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:24:12 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:24:15 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:15 - [TEST_STEP][PASSED] - isProposalNotExist = verifyElementNotExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' not found
+
+2025-04-21 14:24:25 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' not found
+
+2025-04-21 14:24:25 - [TEST_STEP][PASSED] - assert isProposalNotExist : "Prposal tidak ditemukan.": null
+
+2025-04-21 14:24:25 - [TEST_STEP][PASSED] - logInfo("Tampil Daftar Persetujuan Tidak Tersedia pada ui table"): Tampil Daftar Persetujuan Tidak Tersedia pada ui table
+
+2025-04-21 14:24:25 - [MESSAGE][INFO] - Tampil Daftar Persetujuan Tidak Tersedia pada ui table
+
+2025-04-21 14:24:25 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:24:26 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220265617.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify detail expandable pada card persetujuan" time="39.187" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify detail expandable pada card persetujuan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:24:26 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify detail expandable pada card persetujuan: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Verify detail expandable pada card persetujuan
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 1 fullname, id_proposal, id_survey, loan_amount, loan_term, interest_rate, ccr FROM Proposal where unit_code = '" + unit_code + "' and is_active = '1' order by created_time asc"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - id_survey = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - plafon = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - tenor = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - bunga = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - id_survey = query.getString("id_survey"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - plafon = query.getString("loan_amount"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - tenor = query.getString("loan_term"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - bunga = query.getString("interest_rate"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - query = database.getData("SELECT Scoring FROM Survey_Credit_Recommendations where is_active = '1' and id_survey = '" + id_survey + "' order by created_time desc"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - scoring = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - scoring = query.getString("scoring"): null
+
+2025-04-21 14:24:26 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), id_proposal): Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:24:26 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' is visible
+
+2025-04-21 14:24:28 - [MESSAGE][PASSED] - Text '52502260000118' has been set to element 'Object Repository/Persetujuan/EditText - Cari Persetujuan'
+
+2025-04-21 14:24:28 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:24:31 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:31 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Card Persetujuan")): Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:24:32 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is visible
+
+2025-04-21 14:24:32 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:24:32 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Nama")) == nama: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:24:35 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:36 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is present
+
+2025-04-21 14:24:36 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Nama' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:24:36 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan")) == id_proposal: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:24:39 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:39 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is present
+
+2025-04-21 14:24:40 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Persetujuan' is: '52502260000118'
+
+2025-04-21 14:24:40 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - ID Survey")) == id_survey: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Survey' is: '42502260000067'
+
+2025-04-21 14:24:43 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:43 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - ID Survey' is present
+
+2025-04-21 14:24:44 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - ID Survey' is: '42502260000067'
+
+2025-04-21 14:24:44 - [TEST_STEP][PASSED] - assert getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Plafon")).replace(" ", " ") == convert_rupiah_real(plafon).replace(" ", " "): Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Plafon' is: 'Rp 25.000.000'
+
+2025-04-21 14:24:47 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:47 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Plafon' is present
+
+2025-04-21 14:24:47 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Plafon' is: 'Rp 25.000.000'
+
+2025-04-21 14:24:47 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Tenor")) == tenor + " Bulan": Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Tenor' is: '3 Bulan'
+
+2025-04-21 14:24:50 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:51 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Tenor' is present
+
+2025-04-21 14:24:51 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Tenor' is: '3 Bulan'
+
+2025-04-21 14:24:51 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga")) == general.convert_decimal(bunga) + "%": Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga' is: '3%'
+
+2025-04-21 14:24:54 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:54 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga' is present
+
+2025-04-21 14:24:55 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Suku Bunga' is: '3%'
+
+2025-04-21 14:24:55 - [TEST_STEP][PASSED] - assert getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - CCR")).replace(" ", " ") == general.convert_decimal(ccr) + "%": Text of element 'Object Repository/Persetujuan/Detail Persetujuan - CCR' is: '108%'
+
+2025-04-21 14:24:58 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:24:58 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - CCR' is present
+
+2025-04-21 14:24:59 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - CCR' is: '108%'
+
+2025-04-21 14:24:59 - [TEST_STEP][PASSED] - assert modify_key.getText(findTestObject("Object Repository/Persetujuan/Detail Persetujuan - Status Survey")) == scoring: Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Status Survey' is: 'LAYAK'
+
+2025-04-21 14:25:02 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:25:02 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Detail Persetujuan - Status Survey' is present
+
+2025-04-21 14:25:02 - [MESSAGE][PASSED] - Text of element 'Object Repository/Persetujuan/Detail Persetujuan - Status Survey' is: 'LAYAK'
+
+2025-04-21 14:25:02 - [TEST_STEP][PASSED] - logInfo("Tampil data detail persetujuan"): Tampil data detail persetujuan
+
+2025-04-21 14:25:02 - [MESSAGE][INFO] - Tampil data detail persetujuan
+
+2025-04-21 14:25:02 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:25:03 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220302787.png]]
+
+2025-04-21 14:25:03 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Card Persetujuan")): Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:25:03 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is visible
+
+2025-04-21 14:25:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Card Persetujuan'
+
+2025-04-21 14:25:04 - [TEST_STEP][PASSED] - clearText(findTestObject("Object Repository/Persetujuan/EditText - Cari Persetujuan"), 0): Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' text is cleared
+
+2025-04-21 14:25:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:05 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/EditText - Cari Persetujuan' text is cleared]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan" time="19.216" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:25:05 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan
+
+2025-04-21 14:25:05 - [TEST_STEP][PASSED] - id_district = "320438": null
+
+2025-04-21 14:25:05 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:25:06 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:25:07 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:25:07 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kecamatan")): Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:25:08 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kecamatan' is visible
+
+2025-04-21 14:25:09 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:25:09 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan"), general.convert_district(id_district)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:25:10 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan' is visible
+
+2025-04-21 14:25:12 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:25:12 - [TEST_STEP][PASSED] - modify_key.tap(TestObject().addProperty("content-desc", EQUALS, general.convert_district(id_district))): Tapped on element ''
+
+2025-04-21 14:25:13 - [MESSAGE][PASSED] - Element '' is visible
+
+2025-04-21 14:25:14 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:25:14 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:25:16 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is visible
+
+2025-04-21 14:25:16 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:25:16 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:25:19 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:25:19 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:25:20 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal FROM Proposal where id_district = '" + id_district + "' and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:25:20 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:25:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:21 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:25:21 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:25:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:21 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:25:21 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:25:21 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:25:21 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:25:21 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:25:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:22 - [MESSAGE][PASSED] - Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:25:22 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000155'
+
+2025-04-21 14:25:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:22 - [MESSAGE][PASSED] - Text of element '' is: '52503170000155'
+
+2025-04-21 14:25:22 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:25:22 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:25:22 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:25:22 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:25:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:23 - [MESSAGE][PASSED] - Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:25:23 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000154'
+
+2025-04-21 14:25:23 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:23 - [MESSAGE][PASSED] - Text of element '' is: '52503170000154'
+
+2025-04-21 14:25:23 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:25:23 - [TEST_STEP][PASSED] - logInfo("Menampilkan hasil filter persetujuan berdasarkan Kecamatan"): Menampilkan hasil filter persetujuan berdasarkan Kecamatan
+
+2025-04-21 14:25:23 - [MESSAGE][INFO] - Menampilkan hasil filter persetujuan berdasarkan Kecamatan
+
+2025-04-21 14:25:23 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:25:24 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220323965.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan dan Kelurahan" time="46.033" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan dan Kelurahan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:25:24 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan dan Kelurahan: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:25:25 - [TEST_STEP][PASSED] - id_district = "320438": null
+
+2025-04-21 14:25:25 - [TEST_STEP][PASSED] - id_subdistrict = "3204382001": null
+
+2025-04-21 14:25:25 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:25:25 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:25:26 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:25:26 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kecamatan")): Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:25:28 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kecamatan' is visible
+
+2025-04-21 14:25:28 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:25:28 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan"), general.convert_district(id_district)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:25:30 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan' is visible
+
+2025-04-21 14:25:31 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:25:32 - [TEST_STEP][PASSED] - modify_key.tap(TestObject().addProperty("content-desc", EQUALS, general.convert_district(id_district))): Tapped on element ''
+
+2025-04-21 14:25:33 - [MESSAGE][PASSED] - Element '' is visible
+
+2025-04-21 14:25:33 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:25:33 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-04-21 14:25:35 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-21 14:25:36 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:25:36 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kelurahan' is visible
+
+2025-04-21 14:25:37 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:25:37 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Cari Kelurahan"), general.convert_subdistrict(id_subdistrict)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:25:39 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan' is visible
+
+2025-04-21 14:25:41 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:25:41 - [TEST_STEP][PASSED] - tap(TestObject().addProperty("xpath", EQUALS, "//*[@class = 'android.view.ViewGroup']/*[@class = 'android.view.ViewGroup']/following-sibling::*[@class = 'android.widget.TextView' and (@text = '" + general.convert_subdistrict(id_subdistrict) + "' or . = '" + general.convert_subdistrict(id_subdistrict) + "')]"), 0): Tapped on element ''
+
+2025-04-21 14:25:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:25:42 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:25:42 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button X Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:25:44 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button X Filter Kelurahan' is visible
+
+2025-04-21 14:25:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:25:44 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:25:46 - [MESSAGE][WARNING] - Element 'Object Repository/Persetujuan/Button Terapkan' not found
+
+2025-04-21 14:26:03 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is present
+
+2025-04-21 14:26:03 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:26:03 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:26:06 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:26:06 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:07 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal FROM Proposal where id_district = '" + id_district + "' and id_subdistrict= '" + id_subdistrict + "' and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:26:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:07 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:26:07 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:26:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:08 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:26:08 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:26:08 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:26:08 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:26:08 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:26:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:08 - [MESSAGE][PASSED] - Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:26:08 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000155'
+
+2025-04-21 14:26:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:09 - [MESSAGE][PASSED] - Text of element '' is: '52503170000155'
+
+2025-04-21 14:26:09 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:26:09 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:26:09 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:26:09 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:26:09 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:09 - [MESSAGE][PASSED] - Text of element '' is: 'RAIHAN HIDAYAT'
+
+2025-04-21 14:26:09 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52502260000118'
+
+2025-04-21 14:26:09 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:10 - [MESSAGE][PASSED] - Text of element '' is: '52502260000118'
+
+2025-04-21 14:26:10 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:26:10 - [TEST_STEP][PASSED] - logInfo("Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan"): Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:26:10 - [MESSAGE][INFO] - Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:26:10 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:26:10 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220370055.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Reset filter" time="15.466" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Reset filter" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:26:10 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Reset filter: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Reset filter
+
+2025-04-21 14:26:10 - [TEST_STEP][PASSED] - unit_code = "LB": null
+
+2025-04-21 14:26:10 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:26:11 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:26:11 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:26:11 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Reset")): Tapped on element 'Object Repository/Persetujuan/Button Reset'
+
+2025-04-21 14:26:13 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Reset' is visible
+
+2025-04-21 14:26:13 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Reset'
+
+2025-04-21 14:26:13 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+2025-04-21 14:26:15 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+2025-04-21 14:26:15 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:26:16 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is visible
+
+2025-04-21 14:26:17 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:26:17 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:26:20 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal, ccr FROM Proposal where unit_code = '" + unit_code + "' and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - ccr = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:26:20 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:21 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:21 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:26:21 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:26:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:21 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:26:21 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:26:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:22 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:22 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:26:22 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:26:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:23 - [MESSAGE][PASSED] - Text of element '' is: 'FAZA ABDILLAH RAMADHANI'
+
+2025-04-21 14:26:23 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000170'
+
+2025-04-21 14:26:23 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:23 - [MESSAGE][PASSED] - Text of element '' is: '52503200000170'
+
+2025-04-21 14:26:23 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:26:23 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:26:23 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:26:23 - [TEST_STEP][PASSED] - ccr = query.getString("ccr"): null
+
+2025-04-21 14:26:23 - [TEST_STEP][PASSED] - nama = ((nama.length() > 25)) ? (nama.substring(0, 25) + ...) : nama: null
+
+2025-04-21 14:26:23 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:24 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:26:24 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:26:24 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:26:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:24 - [MESSAGE][PASSED] - Text of element '' is: 'ALLFELA AISYAH PUTRI KARI...'
+
+2025-04-21 14:26:24 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503200000169'
+
+2025-04-21 14:26:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:25 - [MESSAGE][PASSED] - Text of element '' is: '52503200000169'
+
+2025-04-21 14:26:25 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:26:25 - [TEST_STEP][PASSED] - logInfo("Daftar persetujuan menampilkan semua data yang ada"): Daftar persetujuan menampilkan semua data yang ada
+
+2025-04-21 14:26:25 - [MESSAGE][INFO] - Daftar persetujuan menampilkan semua data yang ada
+
+2025-04-21 14:26:25 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:26:26 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220385519.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kelurahan" time="16.254" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kelurahan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:26:26 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kelurahan: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan berdasarkan Kelurahan
+
+2025-04-21 14:26:26 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:26:26 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:26:27 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:26:27 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:26:29 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kelurahan' is visible
+
+2025-04-21 14:26:30 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:26:30 - [TEST_STEP][PASSED] - isDataNotFoundExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/TextView - No data found"), 10): Element 'Object Repository/Persetujuan/TextView - No data found' is exist
+
+2025-04-21 14:26:31 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/TextView - No data found' is exist
+
+2025-04-21 14:26:31 - [TEST_STEP][PASSED] - assert isDataNotFoundExist : "Tidak tampil kelurahan.": null
+
+2025-04-21 14:26:31 - [TEST_STEP][PASSED] - logInfo("Tampil Daftar Persetujuan Tidak Tersedia pada ui table"): Tampil Daftar Persetujuan Tidak Tersedia pada ui table
+
+2025-04-21 14:26:31 - [MESSAGE][INFO] - Tampil Daftar Persetujuan Tidak Tersedia pada ui table
+
+2025-04-21 14:26:31 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:26:32 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220391785.png]]
+
+2025-04-21 14:26:32 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:26:33 - [MESSAGE][WARNING] - Element 'Object Repository/Persetujuan/Button Terapkan' not found
+
+2025-04-21 14:26:42 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is present
+
+2025-04-21 14:26:42 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan multi select pada kelurahan" time="41.245" classname="Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan multi select pada kelurahan" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:26:42 - [TEST_CASE][PASSED] - Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan multi select pada kelurahan: Test Cases/Persetujuan/Daftar Persetujuan/KUU/Filter persetujuan multi select pada kelurahan
+
+2025-04-21 14:26:42 - [TEST_STEP][PASSED] - id_district = "320438": null
+
+2025-04-21 14:26:42 - [TEST_STEP][PASSED] - id_subdistrict1 = "3204382001": null
+
+2025-04-21 14:26:42 - [TEST_STEP][PASSED] - id_subdistrict2 = "3204382002": null
+
+2025-04-21 14:26:42 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Filter")): Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:26:44 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Filter' is visible
+
+2025-04-21 14:26:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Filter'
+
+2025-04-21 14:26:44 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kecamatan")): Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:26:46 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kecamatan' is visible
+
+2025-04-21 14:26:47 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kecamatan'
+
+2025-04-21 14:26:47 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan"), general.convert_district(id_district)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:26:48 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan' is visible
+
+2025-04-21 14:26:50 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Pilih Kecamatan'
+
+2025-04-21 14:26:50 - [TEST_STEP][PASSED] - modify_key.tap(TestObject().addProperty("content-desc", EQUALS, general.convert_district(id_district))): Tapped on element ''
+
+2025-04-21 14:26:51 - [MESSAGE][PASSED] - Element '' is visible
+
+2025-04-21 14:26:51 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:26:51 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:26:53 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter Kelurahan' is visible
+
+2025-04-21 14:26:54 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Filter Kelurahan'
+
+2025-04-21 14:26:54 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Cari Kelurahan"), general.convert_subdistrict(id_subdistrict1)): Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:26:55 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan' is visible
+
+2025-04-21 14:26:57 - [MESSAGE][PASSED] - Text 'PASIRJAMBU' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:26:57 - [TEST_STEP][PASSED] - tap(TestObject().addProperty("xpath", EQUALS, "//*[@class = 'android.view.ViewGroup']/*[@class = 'android.view.ViewGroup']/following-sibling::*[@class = 'android.widget.TextView' and (@text = '" + general.convert_subdistrict(id_subdistrict1) + "' or . = '" + general.convert_subdistrict(id_subdistrict1) + "')]"), 0): Tapped on element ''
+
+2025-04-21 14:26:57 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:26:58 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:26:58 - [TEST_STEP][PASSED] - modify_key.setText(findTestObject("Object Repository/Persetujuan/Filter EditText - Cari Kelurahan"), general.convert_subdistrict(id_subdistrict2)): Text 'CIBODAS' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:27:00 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan' is visible
+
+2025-04-21 14:27:02 - [MESSAGE][PASSED] - Text 'CIBODAS' has been set to element 'Object Repository/Persetujuan/Filter EditText - Cari Kelurahan'
+
+2025-04-21 14:27:02 - [TEST_STEP][PASSED] - tap(TestObject().addProperty("xpath", EQUALS, "//*[@class = 'android.view.ViewGroup']/*[@class = 'android.view.ViewGroup']/following-sibling::*[@class = 'android.widget.TextView' and (@text = '" + general.convert_subdistrict(id_subdistrict2) + "' or . = '" + general.convert_subdistrict(id_subdistrict2) + "')]"), 0): Tapped on element ''
+
+2025-04-21 14:27:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:27:03 - [MESSAGE][PASSED] - Tapped on element ''
+
+2025-04-21 14:27:03 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button X Filter Kelurahan")): Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:27:04 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button X Filter Kelurahan' is visible
+
+2025-04-21 14:27:05 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button X Filter Kelurahan'
+
+2025-04-21 14:27:05 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Persetujuan/Button Terapkan")): Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:27:06 - [MESSAGE][WARNING] - Element 'Object Repository/Persetujuan/Button Terapkan' is NOT visible
+
+2025-04-21 14:27:15 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Button Terapkan' is present
+
+2025-04-21 14:27:15 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Persetujuan/Button Terapkan'
+
+2025-04-21 14:27:15 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+2025-04-21 14:27:18 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+2025-04-21 14:27:18 - [TEST_STEP][PASSED] - isProposalExist = verifyElementExist(findTestObject("Object Repository/Persetujuan/Card Persetujuan"), 10): Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:27:19 - [MESSAGE][PASSED] - Element 'Object Repository/Persetujuan/Card Persetujuan' is exist
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - assert isProposalExist : "Proposal seharusnya ditemukan.": null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - testConnect = database.connectDB(urlDatabaseSurvei, userDatabaseSurvei, passDatabaseSurvei): null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - query = database.getData("SELECT TOP 3 fullname, id_proposal FROM Proposal where id_district = '" + id_district + "' and id_subdistrict IN ('" + id_subdistrict1 + "', '" + id_subdistrict2 + "') and is_active = '1' order by created_time desc"): null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - nama = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - id_proposal = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>: null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - i = 1: null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - while (query.next()): null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:27:19 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:27:19 - [MESSAGE][PASSED] - Text of element '' is: 'SARIYAH'
+
+2025-04-21 14:27:19 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52504210000211'
+
+2025-04-21 14:27:19 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:27:20 - [MESSAGE][PASSED] - Text of element '' is: '52504210000211'
+
+2025-04-21 14:27:20 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:27:20 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:27:20 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:27:20 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:27:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:27:20 - [MESSAGE][PASSED] - Text of element '' is: 'OTNIEL KEVIN ABIEL'
+
+2025-04-21 14:27:20 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000155'
+
+2025-04-21 14:27:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:27:21 - [MESSAGE][PASSED] - Text of element '' is: '52503170000155'
+
+2025-04-21 14:27:21 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:27:21 - [TEST_STEP][PASSED] - nama = query.getString("fullname"): null
+
+2025-04-21 14:27:21 - [TEST_STEP][PASSED] - id_proposal = query.getString("id_proposal"): null
+
+2025-04-21 14:27:21 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.view.ViewGroup' and @resource-id = 'card'])[" + i + "]/*[@class = 'android.widget.TextView' and (@text = '" + nama + "' or . = '" + nama + "')]"), 0) == nama: Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:27:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:27:21 - [MESSAGE][PASSED] - Text of element '' is: 'WAHYU KURNIA'
+
+2025-04-21 14:27:21 - [TEST_STEP][PASSED] - assert getText(TestObject().addProperty("xpath", EQUALS, "(//*[@class = 'android.widget.TextView' and (@text = 'ID Persetujuan' or . = 'ID Persetujuan')])[" + i + "]/following-sibling::*[@class = 'android.widget.TextView'][1]"), 0) == id_proposal: Text of element '' is: '52503170000154'
+
+2025-04-21 14:27:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+2025-04-21 14:27:22 - [MESSAGE][PASSED] - Text of element '' is: '52503170000154'
+
+2025-04-21 14:27:22 - [TEST_STEP][PASSED] - (i++): null
+
+2025-04-21 14:27:22 - [TEST_STEP][PASSED] - logInfo("Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan"): Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:27:22 - [MESSAGE][INFO] - Menampilkan hasil filter persetujuan berdasarkan Kecamatan dan Kelurahan
+
+2025-04-21 14:27:22 - [TEST_STEP][PASSED] - takeScreenshot(): Screenshot is taken
+
+2025-04-21 14:27:22 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/bayuanugrah/Kerjaan/madani_tumbuh/Reports/20250421_141541/Persetujuan/Daftar Persetujuan/20250421_141541/1745220442108.png]]
+
+2025-04-21 14:27:22 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Pipeline/Button Back")): Tapped on element 'Object Repository/Pipeline/Button Back'
+
+2025-04-21 14:27:23 - [MESSAGE][PASSED] - Element 'Object Repository/Pipeline/Button Back' is visible
+
+2025-04-21 14:27:23 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Pipeline/Button Back']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/Logout" time="2.837" classname="Test Cases/Auth/Logout" status="PASSED">
+         <system-out><![CDATA[2025-04-21 14:27:23 - [TEST_CASE][PASSED] - Test Cases/Auth/Logout: Test Cases/Auth/Logout
+
+2025-04-21 14:27:23 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Menu Profile")): Tapped on element 'Object Repository/Bottom Menu/Menu Profile'
+
+2025-04-21 14:27:24 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Menu Profile' is visible
+
+2025-04-21 14:27:25 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Menu Profile'
+
+2025-04-21 14:27:25 - [TEST_STEP][PASSED] - modify_key.tap(findTestObject("Object Repository/Bottom Menu/Button Keluar")): Tapped on element 'Object Repository/Bottom Menu/Button Keluar'
+
+2025-04-21 14:27:26 - [MESSAGE][PASSED] - Element 'Object Repository/Bottom Menu/Button Keluar' is visible
+
+2025-04-21 14:27:26 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Bottom Menu/Button Keluar']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[2025-04-21 14:15:43 - [TEST_SUITE][PASSED] - Daftar Persetujuan: Test Cases/Auth/Logout]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

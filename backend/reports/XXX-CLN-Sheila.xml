@@ -1,0 +1,1407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="StudentFormTestSuite" time="776.04" tests="9" failures="0" errors="0">
+   <testsuite name="StudentFormTestSuite" tests="9" failures="0" errors="0" time="776.04" skipped="0" timestamp="2025-10-26T15:58:42.552Z" hostname="ACER 14 - DESKTOP-315CMRQ" id="Test Suites/StudentFormTestSuite">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823"/>
+         <property name="logFiles" value="C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\console0.log, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\execution0.log"/>
+         <property name="attachments" value="C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494420001.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494518019.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494611104.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494702051.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494773182.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494881157.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494924403.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761495017310.png, C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761495093123.png"/>
+         <property name="hostName" value="ACER 14 - DESKTOP-315CMRQ"/>
+         <property name="os" value="Windows 10 64bit"/>
+         <property name="katalonVersion" value="10.3.2.0"/>
+         <property name="browser" value="Chrome 141.0.7390.123"/>
+         <property name="userFullName" value="KntSelatnK"/>
+         <property name="hostAddress" value="192.168.43.39"/>
+         <property name="sessionId" value="6f485befc04557f21eb027ce262a8e7d"/>
+         <property name="projectName" value="My First Web UI Project"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 10"/>
+      </properties>
+      <testcase name="Test Cases/TC001" time="99.746" classname="Test Cases/TC001" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T22:58:46 - [TEST_CASE][PASSED] - Test Cases/TC001: Test Cases/TC001
+
+26-10-2025T22:58:50 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T22:58:50 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T22:58:51 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T22:58:51 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T22:58:52 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T22:59:01 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T22:59:01 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T22:59:01 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T22:59:01 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T22:59:04 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T22:59:04 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T22:59:37 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T22:59:37 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T22:59:41 - [MESSAGE][PASSED] - Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T22:59:41 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T22:59:44 - [MESSAGE][PASSED] - Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T22:59:44 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T22:59:46 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T22:59:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T22:59:47 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T22:59:47 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T22:59:49 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T22:59:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T22:59:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T22:59:51 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T22:59:56 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T22:59:56 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T22:59:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T22:59:58 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T22:59:58 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T22:59:58 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput"), "A"): Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:00:01 - [MESSAGE][PASSED] - Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:00:01 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:00:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:00:02 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:00:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:00:04 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:00:06 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:00:06 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:00:08 - [MESSAGE][PASSED] - Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:00:08 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:00:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:00:09 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:00:11 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:00:11 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:00:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:00:13 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:00:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:00:15 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:00:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:00:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:00:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:00:18 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form"), 3): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is visible
+
+26-10-2025T23:00:19 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is visible
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - popupText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is: 'Thanks for submitting the form'
+
+26-10-2025T23:00:19 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is: 'Thanks for submitting the form'
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - verifyMatch(popupText, "Thanks for submitting the form", false): Actual text 'Thanks for submitting the form' and expected text 'Thanks for submitting the form' are matched 
+
+26-10-2025T23:00:19 - [MESSAGE][PASSED] - Actual text 'Thanks for submitting the form' and expected text 'Thanks for submitting the form' are matched 
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - if (popupText.equals("Thanks for submitting the form")): Taking screenshot successfully
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form berhasil terkirim dan tersimpan"): Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:00:19 - [MESSAGE][PASSED] - Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - log.logPassed("Success : Popup "Thanks for submitting the form" muncul"): Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:00:19 - [MESSAGE][PASSED] - Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - markPassed("Success : Data Form berhasil terkirim dan tersimpan"): Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:00:19 - [MESSAGE][PASSED] - Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - markPassed("Success : Popup "Thanks for submitting the form" muncul"): Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:00:19 - [MESSAGE][PASSED] - Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:00:19 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:00:20 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494420001.png]]
+
+26-10-2025T23:00:20 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.zoom='60%'", null): Execute JavaScript 'document.body.style.zoom='60%'' successfully
+
+26-10-2025T23:00:20 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.zoom='60%'' successfully
+
+26-10-2025T23:00:20 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal"), 3): Object 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is NOT clickable
+
+26-10-2025T23:00:21 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is NOT clickable
+
+26-10-2025T23:00:21 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is clicked on
+
+26-10-2025T23:00:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is clicked on
+
+26-10-2025T23:00:22 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.zoom='100%'", null): Execute JavaScript 'document.body.style.zoom='100%'' successfully
+
+26-10-2025T23:00:22 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.zoom='100%'' successfully
+
+26-10-2025T23:00:22 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:00:26 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC002" time="95.458" classname="Test Cases/TC002" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:00:26 - [TEST_CASE][PASSED] - Test Cases/TC002: Test Cases/TC002
+
+26-10-2025T23:00:27 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:00:27 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:00:27 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:00:28 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:00:28 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:00:28 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:00:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:00:31 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:00:31 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:00:31 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:01:18 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:01:18 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:01:19 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:01:19 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName' is NOT clickable
+
+26-10-2025T23:01:19 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName' is NOT clickable
+
+26-10-2025T23:01:19 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:01:21 - [MESSAGE][PASSED] - Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:01:21 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:01:23 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:01:23 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:01:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:01:25 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:01:27 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:01:27 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:01:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:01:28 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:01:33 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:01:33 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:01:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:01:35 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:01:35 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:01:35 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput"), "A"): Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:01:37 - [MESSAGE][PASSED] - Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:01:37 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:01:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:01:39 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:01:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:01:41 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:01:42 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:01:42 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:01:44 - [MESSAGE][PASSED] - Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:01:44 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:01:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:01:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:01:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:01:48 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:01:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:01:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:01:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:01:51 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:01:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:01:53 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:01:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:01:54 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:01:55 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:01:55 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:01:56 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:01:56 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:01:56 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:01:56 - [TEST_STEP][PASSED] - titleText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/h5")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:01:56 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:01:56 - [TEST_STEP][PASSED] - verifyMatch(titleText, "Student Registration Form", false): Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:01:56 - [MESSAGE][PASSED] - Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:01:56 - [TEST_STEP][PASSED] - if (titleText.equals("Student Registration Form")): Success : Muncul validasi mandatory pada kolom Last Name
+
+26-10-2025T23:01:56 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:01:57 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:01:57 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:01:57 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:01:57 - [TEST_STEP][PASSED] - log.logPassed("Success : Muncul validasi mandatory pada kolom Last Name"): Success : Muncul validasi mandatory pada kolom Last Name
+
+26-10-2025T23:01:57 - [MESSAGE][PASSED] - Success : Muncul validasi mandatory pada kolom Last Name
+
+26-10-2025T23:01:57 - [TEST_STEP][PASSED] - markPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:01:57 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:01:57 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:01:58 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494518019.png]]
+
+26-10-2025T23:01:58 - [TEST_STEP][PASSED] - markPassed("Success : Muncul validasi mandatory pada kolom Last Name"): Success : Muncul validasi mandatory pada kolom Last Name
+
+26-10-2025T23:01:58 - [MESSAGE][PASSED] - Success : Muncul validasi mandatory pada kolom Last Name
+
+26-10-2025T23:01:58 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:02:01 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC003" time="93.059" classname="Test Cases/TC003" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:02:01 - [TEST_CASE][PASSED] - Test Cases/TC003: Test Cases/TC003
+
+26-10-2025T23:02:02 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:02:02 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:02:02 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:02:03 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:02:03 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:02:03 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:02:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:02:05 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:02:05 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:02:05 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:02:51 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:02:51 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:02:52 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:02:52 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName' is NOT clickable
+
+26-10-2025T23:02:52 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName' is NOT clickable
+
+26-10-2025T23:02:52 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:02:54 - [MESSAGE][PASSED] - Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:02:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:02:56 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:02:56 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:02:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:02:58 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:03:00 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:03:00 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:03:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:03:02 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:03:06 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:03:06 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:03:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:03:08 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:03:09 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:03:09 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput"), "A"): Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:03:10 - [MESSAGE][PASSED] - Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:03:10 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:03:12 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:03:12 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:03:14 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:03:14 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:03:15 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:03:15 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:03:17 - [MESSAGE][PASSED] - Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:03:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:03:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:03:19 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:03:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:03:21 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:03:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:03:22 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:03:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:03:24 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:03:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:03:26 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:03:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:03:28 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:03:29 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:03:29 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:03:29 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:03:29 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:03:29 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:03:29 - [TEST_STEP][PASSED] - titleText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/h5")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:03:30 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:03:30 - [TEST_STEP][PASSED] - verifyMatch(titleText, "Student Registration Form", false): Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:03:30 - [MESSAGE][PASSED] - Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:03:30 - [TEST_STEP][PASSED] - if (titleText.equals("Student Registration Form")): Success : Muncul validasi mandatory pada kolom First Name
+
+26-10-2025T23:03:30 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:03:31 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:03:31 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:03:31 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:03:31 - [TEST_STEP][PASSED] - log.logPassed("Success : Muncul validasi mandatory pada kolom First Name"): Success : Muncul validasi mandatory pada kolom First Name
+
+26-10-2025T23:03:31 - [MESSAGE][PASSED] - Success : Muncul validasi mandatory pada kolom First Name
+
+26-10-2025T23:03:31 - [TEST_STEP][PASSED] - markPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:03:31 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:03:31 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:03:31 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494611104.png]]
+
+26-10-2025T23:03:31 - [TEST_STEP][PASSED] - markPassed("Success : Muncul validasi mandatory pada kolom First Name"): Success : Muncul validasi mandatory pada kolom First Name
+
+26-10-2025T23:03:31 - [MESSAGE][PASSED] - Success : Muncul validasi mandatory pada kolom First Name
+
+26-10-2025T23:03:31 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:03:34 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC004" time="90.816" classname="Test Cases/TC004" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"Hell Screen - Akutagawa","MobileNumber":"1234567890","FirstName":"Yoshihide","StudentEmail":"testemail@gmail","LastName":"Ryoshu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:03:34 - [TEST_CASE][PASSED] - Test Cases/TC004: Test Cases/TC004
+
+26-10-2025T23:03:35 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:03:35 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:03:35 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:03:36 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:03:36 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:03:36 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:03:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:03:38 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:03:38 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:03:38 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:04:21 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:04:21 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:04:22 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:04:22 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Yoshihide' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:04:24 - [MESSAGE][PASSED] - Text 'Yoshihide' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:04:24 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Ryoshu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:04:26 - [MESSAGE][PASSED] - Text 'Ryoshu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:04:26 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:04:28 - [MESSAGE][PASSED] - Text 'testemail@gmail' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:04:28 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:04:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:04:30 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:04:32 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:04:32 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:04:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:04:33 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:04:38 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:04:38 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:04:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:04:39 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:04:40 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:04:40 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput"), "A"): Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:04:42 - [MESSAGE][PASSED] - Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:04:42 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:04:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:04:43 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:04:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:04:45 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:04:47 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:04:47 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'Hell Screen - Akutagawa' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:04:49 - [MESSAGE][PASSED] - Text 'Hell Screen - Akutagawa' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:04:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:04:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:04:50 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:04:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:04:52 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:04:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:04:54 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:04:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:04:55 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:04:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:04:57 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:04:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:04:59 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:05:00 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:05:00 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:05:00 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:05:00 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:05:00 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:05:00 - [TEST_STEP][PASSED] - titleText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/h5")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:05:00 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:05:00 - [TEST_STEP][PASSED] - verifyMatch(titleText, "Student Registration Form", false): Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:05:00 - [MESSAGE][PASSED] - Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:05:00 - [TEST_STEP][PASSED] - if (titleText.equals("Student Registration Form")): Success : Muncul validasi mandatory pada kolom Email
+
+26-10-2025T23:05:00 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:05:02 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:05:02 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:05:02 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:05:02 - [TEST_STEP][PASSED] - log.logPassed("Success : Muncul validasi pada kolom Email"): Success : Muncul validasi pada kolom Email
+
+26-10-2025T23:05:02 - [MESSAGE][PASSED] - Success : Muncul validasi pada kolom Email
+
+26-10-2025T23:05:02 - [TEST_STEP][PASSED] - markPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:05:02 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:05:02 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:05:02 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494702051.png]]
+
+26-10-2025T23:05:02 - [TEST_STEP][PASSED] - markPassed("Success : Muncul validasi mandatory pada kolom Email"): Success : Muncul validasi mandatory pada kolom Email
+
+26-10-2025T23:05:02 - [MESSAGE][PASSED] - Success : Muncul validasi mandatory pada kolom Email
+
+26-10-2025T23:05:02 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:05:05 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC005" time="71.041" classname="Test Cases/TC005" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:05:05 - [TEST_CASE][PASSED] - Test Cases/TC005: Test Cases/TC005
+
+26-10-2025T23:05:06 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:05:06 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:05:06 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:05:07 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:05:07 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:05:07 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:05:10 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:05:10 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:05:10 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:05:10 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:05:12 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:05:12 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:05:34 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:05:34 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:05:36 - [MESSAGE][PASSED] - Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:05:36 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:05:38 - [MESSAGE][PASSED] - Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:05:38 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:05:41 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:05:41 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:05:43 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:05:43 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:05:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:05:44 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:05:49 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:05:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:05:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:05:50 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:05:51 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:05:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput"), "A"): Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:05:53 - [MESSAGE][PASSED] - Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:05:53 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:05:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:05:54 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:05:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:05:56 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:05:58 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:05:58 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:06:00 - [MESSAGE][PASSED] - Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:06:00 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:06:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:06:01 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:06:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:06:03 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:06:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:06:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:06:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:06:06 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:06:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:06:08 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:06:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:06:10 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:06:11 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:06:11 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:06:11 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:06:11 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:06:11 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Name_userEmail-label' successfully
+
+26-10-2025T23:06:11 - [TEST_STEP][PASSED] - titleText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/h5")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:06:12 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:06:12 - [TEST_STEP][PASSED] - verifyMatch(titleText, "Student Registration Form", false): Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:06:12 - [MESSAGE][PASSED] - Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:06:12 - [TEST_STEP][PASSED] - if (titleText.equals("Student Registration Form")): Success : Muncul validasi mandatory pada pilihan Gender
+
+26-10-2025T23:06:12 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:06:13 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:06:13 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:06:13 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:06:13 - [TEST_STEP][PASSED] - log.logPassed("Success : Muncul validasi pada pilihan Gender"): Success : Muncul validasi pada pilihan Gender
+
+26-10-2025T23:06:13 - [MESSAGE][PASSED] - Success : Muncul validasi pada pilihan Gender
+
+26-10-2025T23:06:13 - [TEST_STEP][PASSED] - markPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:06:13 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:06:13 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:06:13 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494773182.png]]
+
+26-10-2025T23:06:13 - [TEST_STEP][PASSED] - markPassed("Success : Muncul validasi mandatory pada pilihan Gender"): Success : Muncul validasi mandatory pada pilihan Gender
+
+26-10-2025T23:06:13 - [MESSAGE][PASSED] - Success : Muncul validasi mandatory pada pilihan Gender
+
+26-10-2025T23:06:13 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:06:16 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC006" time="107.881" classname="Test Cases/TC006" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:06:16 - [TEST_CASE][PASSED] - Test Cases/TC006: Test Cases/TC006
+
+26-10-2025T23:06:17 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:06:17 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:06:17 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:06:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:06:18 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:06:18 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:06:20 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:06:20 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:06:20 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:06:20 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:07:22 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:07:22 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:07:23 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:07:23 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:07:25 - [MESSAGE][PASSED] - Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:07:25 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:07:27 - [MESSAGE][PASSED] - Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:07:27 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:07:29 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:07:29 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:07:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:07:31 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:07:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:07:32 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:07:37 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:07:37 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:07:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:07:39 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:07:39 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:07:39 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput"), "A"): Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:07:41 - [MESSAGE][PASSED] - Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:07:41 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:07:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:07:43 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:07:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:07:44 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:07:46 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:07:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:07:48 - [MESSAGE][PASSED] - Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:07:48 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:07:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:07:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:07:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:07:51 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:07:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:07:53 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:07:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:07:55 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:07:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:07:56 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:07:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:07:58 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:07:59 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:07:59 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label"), 3): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:07:59 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Music_subjects-label' successfully
+
+26-10-2025T23:07:59 - [TEST_STEP][PASSED] - titleText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/h5")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:08:00 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/h5' is: 'Student Registration Form'
+
+26-10-2025T23:08:00 - [TEST_STEP][PASSED] - verifyMatch(titleText, "Student Registration Form", false): Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:08:00 - [MESSAGE][PASSED] - Actual text 'Student Registration Form' and expected text 'Student Registration Form' are matched 
+
+26-10-2025T23:08:00 - [TEST_STEP][PASSED] - if (titleText.equals("Student Registration Form")): Success : Muncul validasi mandatory pada kolom Mobile Number
+
+26-10-2025T23:08:00 - [TEST_STEP][PASSED] - delay(1): Delayed 1 second(s)
+
+26-10-2025T23:08:01 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+26-10-2025T23:08:01 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:08:01 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:08:01 - [TEST_STEP][PASSED] - log.logPassed("Success : Muncul validasi pada kolom Mobile Number"): Success : Muncul validasi pada kolom Mobile Number
+
+26-10-2025T23:08:01 - [MESSAGE][PASSED] - Success : Muncul validasi pada kolom Mobile Number
+
+26-10-2025T23:08:01 - [TEST_STEP][PASSED] - markPassed("Success : Data Form tidak terkirim"): Success : Data Form tidak terkirim
+
+26-10-2025T23:08:01 - [MESSAGE][PASSED] - Success : Data Form tidak terkirim
+
+26-10-2025T23:08:01 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:08:01 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494881157.png]]
+
+26-10-2025T23:08:01 - [TEST_STEP][PASSED] - markPassed("Success : Muncul validasi mandatory pada kolom Mobile Number"): Success : Muncul validasi mandatory pada kolom Mobile Number
+
+26-10-2025T23:08:01 - [MESSAGE][PASSED] - Success : Muncul validasi mandatory pada kolom Mobile Number
+
+26-10-2025T23:08:01 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:08:04 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC007" time="43.16" classname="Test Cases/TC007" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:08:04 - [TEST_CASE][PASSED] - Test Cases/TC007: Test Cases/TC007
+
+26-10-2025T23:08:05 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:08:05 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:08:05 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:08:06 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:08:06 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:08:06 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:08:08 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:08:08 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:08:08 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:08:08 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:08:32 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:08:32 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:08:34 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:08:34 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:08:36 - [MESSAGE][PASSED] - Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:08:36 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:08:38 - [MESSAGE][PASSED] - Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:08:38 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:08:40 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:08:40 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:08:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:08:42 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:08:44 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - maxLength = getAttribute(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), "maxlength"): Attribute 'maxlength' of object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber' is: '10'
+
+26-10-2025T23:08:44 - [MESSAGE][PASSED] - Attribute 'maxlength' of object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber' is: '10'
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - if (maxLength == "10"): Taking screenshot successfully
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - comment("tidak bisa mengisi lebih dari 10 Digits"): tidak bisa mengisi lebih dari 10 Digits
+
+26-10-2025T23:08:44 - [MESSAGE][INFO] - tidak bisa mengisi lebih dari 10 Digits
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - log.logPassed("Success : tidak bisa mengisi lebih dari 10 Digits"): Success : tidak bisa mengisi lebih dari 10 Digits
+
+26-10-2025T23:08:44 - [MESSAGE][PASSED] - Success : tidak bisa mengisi lebih dari 10 Digits
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - log.logPassed("Success : jumlah Maxlength = " + maxLength): Success : jumlah Maxlength = 10
+
+26-10-2025T23:08:44 - [MESSAGE][PASSED] - Success : jumlah Maxlength = 10
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - markPassed("Success : tidak bisa mengisi lebih dari 10 Digits"): Success : tidak bisa mengisi lebih dari 10 Digits
+
+26-10-2025T23:08:44 - [MESSAGE][PASSED] - Success : tidak bisa mengisi lebih dari 10 Digits
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - markPassed("Success : jumlah Maxlength = " + maxLength): Success : jumlah Maxlength = 10
+
+26-10-2025T23:08:44 - [MESSAGE][PASSED] - Success : jumlah Maxlength = 10
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:08:44 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761494924403.png]]
+
+26-10-2025T23:08:44 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:08:47 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC008" time="95.015" classname="Test Cases/TC008" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:08:47 - [TEST_CASE][PASSED] - Test Cases/TC008: Test Cases/TC008
+
+26-10-2025T23:08:48 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:08:48 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:08:48 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:08:49 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:08:49 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:08:49 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:08:51 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:08:51 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:08:51 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:08:51 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:08:53 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:08:53 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:09:44 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:09:44 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:09:46 - [MESSAGE][PASSED] - Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:09:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:09:48 - [MESSAGE][PASSED] - Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:09:48 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:09:50 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:09:50 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:09:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:09:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:09:53 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:09:53 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:09:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:09:55 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:09:59 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:09:59 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:10:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:10:01 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:10:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Reading_custom-control-label' is clicked on
+
+26-10-2025T23:10:03 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:10:04 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:10:04 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:10:06 - [MESSAGE][PASSED] - Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:10:06 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:10:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:10:07 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:10:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:10:09 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:10:11 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:10:11 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:10:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:10:13 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:10:14 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:10:14 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:10:16 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:10:16 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form"), 3): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is visible
+
+26-10-2025T23:10:16 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is visible
+
+26-10-2025T23:10:16 - [TEST_STEP][PASSED] - popupText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is: 'Thanks for submitting the form'
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is: 'Thanks for submitting the form'
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - verifyMatch(popupText, "Thanks for submitting the form", false): Actual text 'Thanks for submitting the form' and expected text 'Thanks for submitting the form' are matched 
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Actual text 'Thanks for submitting the form' and expected text 'Thanks for submitting the form' are matched 
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - if (popupText.equals("Thanks for submitting the form")): Taking screenshot successfully
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form berhasil terkirim dan tersimpan"): Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - log.logPassed("Success : Popup "Thanks for submitting the form" muncul"): Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - markPassed("Success : Data Form berhasil terkirim dan tersimpan"): Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - markPassed("Success : Popup "Thanks for submitting the form" muncul"): Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761495017310.png]]
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.zoom='60%'", null): Execute JavaScript 'document.body.style.zoom='60%'' successfully
+
+26-10-2025T23:10:17 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.zoom='60%'' successfully
+
+26-10-2025T23:10:17 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal"), 3): Object 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is NOT clickable
+
+26-10-2025T23:10:18 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is NOT clickable
+
+26-10-2025T23:10:18 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is clicked on
+
+26-10-2025T23:10:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is clicked on
+
+26-10-2025T23:10:19 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.zoom='100%'", null): Execute JavaScript 'document.body.style.zoom='100%'' successfully
+
+26-10-2025T23:10:19 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.zoom='100%'' successfully
+
+26-10-2025T23:10:19 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:10:22 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC009" time="75.708" classname="Test Cases/TC009" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CurrentAddress":"The Dream of The Red Chamber","MobileNumber":"1234567890","FirstName":"Hong","StudentEmail":"testemail@gmail.com","LastName":"Lu"}]]></property>
+         </properties>
+         <system-out><![CDATA[26-10-2025T23:10:22 - [TEST_CASE][PASSED] - Test Cases/TC009: Test Cases/TC009
+
+26-10-2025T23:10:23 - [TEST_STEP][PASSED] - log = new com.kms.katalon.core.logging.KeywordLogger(): null
+
+26-10-2025T23:10:23 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+26-10-2025T23:10:23 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+26-10-2025T23:10:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+26-10-2025T23:10:25 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+26-10-2025T23:10:25 - [MESSAGE][INFO] - Action delay is set to 1.000 milliseconds
+
+26-10-2025T23:10:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+26-10-2025T23:10:26 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+26-10-2025T23:10:27 - [MESSAGE][PASSED] - Current window maximized
+
+26-10-2025T23:10:27 - [TEST_STEP][PASSED] - navigateToUrl("https://demoqa.com/automation-practice-form"): Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:10:56 - [MESSAGE][PASSED] - Navigate to 'https://demoqa.com/automation-practice-form' successfully
+
+26-10-2025T23:10:56 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label"), 1): Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:10:57 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' successfully
+
+26-10-2025T23:10:57 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName"), FirstName): Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:10:59 - [MESSAGE][PASSED] - Text 'Hong' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_firstName'
+
+26-10-2025T23:10:59 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName"), LastName): Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:11:01 - [MESSAGE][PASSED] - Text 'Lu' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Name_lastName'
+
+26-10-2025T23:11:01 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail"), StudentEmail): Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:11:03 - [MESSAGE][PASSED] - Text 'testemail@gmail.com' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Email_userEmail'
+
+26-10-2025T23:11:03 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:11:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/label_Male_custom-control-label' is clicked on
+
+26-10-2025T23:11:05 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber"), MobileNumber): Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:11:07 - [MESSAGE][PASSED] - Text '1234567890' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_(10 Digits)_userNumber'
+
+26-10-2025T23:11:07 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:11:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Date of Birth_dateOfBirthInput' is clicked on
+
+26-10-2025T23:11:08 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select"), "2000", true): All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:11:12 - [MESSAGE][PASSED] - All options with value '2000' are selected in object 'Object Repository/Take Home Test/Page_DEMOQA/select_October 2025_react-datepicker__year-select'  using regular expression
+
+26-10-2025T23:11:12 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:11:14 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Sa_react-datepicker__day react-datepick_ad2046' is clicked on
+
+26-10-2025T23:11:14 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf"), 1): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:11:15 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_Subjects_subjects-auto-complete__value-_d244cf' is NOT clickable
+
+26-10-2025T23:11:15 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput"), "A"): Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:11:17 - [MESSAGE][PASSED] - Text 'A' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/input_Subjects_subjectsInput'
+
+26-10-2025T23:11:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:11:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Accounting_react-select-2-option-2' is clicked on
+
+26-10-2025T23:11:18 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture"), "C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png"): File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:11:20 - [MESSAGE][PASSED] - File 'C:\Users\ACER 14\OneDrive\Pictures\Chimeraland\Untitled.png' sent to object: 'Object Repository/Take Home Test/Page_DEMOQA/input_Select picture_uploadPicture'
+
+26-10-2025T23:11:20 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress"), CurrentAddress): Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:11:22 - [MESSAGE][PASSED] - Text 'The Dream of The Red Chamber' is set on object 'Object Repository/Take Home Test/Page_DEMOQA/textarea_Current Address_currentAddress'
+
+26-10-2025T23:11:22 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:11:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/svg_Select State_css-19bqh2r' is clicked on
+
+26-10-2025T23:11:24 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:11:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_NCR_react-select-3-option-1' is clicked on
+
+26-10-2025T23:11:25 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:11:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Select City_css-1gtu0rj-indicatorContainer' is clicked on
+
+26-10-2025T23:11:27 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:11:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/div_Agra_react-select-4-option-1' is clicked on
+
+26-10-2025T23:11:29 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:11:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Lucknow_submit' is clicked on
+
+26-10-2025T23:11:30 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/img")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:11:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/img' is clicked on
+
+26-10-2025T23:11:32 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form"), 3): Object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is visible
+
+26-10-2025T23:11:32 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is visible
+
+26-10-2025T23:11:32 - [TEST_STEP][PASSED] - popupText = getText(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form")): Text of object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is: 'Thanks for submitting the form'
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Text of object 'Object Repository/Take Home Test/Page_DEMOQA/div_title_success_submit_form' is: 'Thanks for submitting the form'
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - verifyMatch(popupText, "Thanks for submitting the form", false): Actual text 'Thanks for submitting the form' and expected text 'Thanks for submitting the form' are matched 
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Actual text 'Thanks for submitting the form' and expected text 'Thanks for submitting the form' are matched 
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - if (popupText.equals("Thanks for submitting the form")): Taking screenshot successfully
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - log.logPassed("Success : Data Form berhasil terkirim dan tersimpan"): Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - log.logPassed("Success : Popup "Thanks for submitting the form" muncul"): Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - markPassed("Success : Data Form berhasil terkirim dan tersimpan"): Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Success : Data Form berhasil terkirim dan tersimpan
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - markPassed("Success : Popup "Thanks for submitting the form" muncul"): Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Success : Popup "Thanks for submitting the form" muncul
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\ACER 14\\Katalon Studio\\My First Web UI Project\\Reports\\20251026_225823\\StudentFormTestSuite\\20251026_225823\\1761495093123.png]]
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.zoom='60%'", null): Execute JavaScript 'document.body.style.zoom='60%'' successfully
+
+26-10-2025T23:11:33 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.zoom='60%'' successfully
+
+26-10-2025T23:11:33 - [TEST_STEP][PASSED] - waitForElementClickable(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal"), 3): Object 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is NOT clickable
+
+26-10-2025T23:11:34 - [MESSAGE][PASSED] - Object 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is NOT clickable
+
+26-10-2025T23:11:34 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal")): Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is clicked on
+
+26-10-2025T23:11:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Take Home Test/Page_DEMOQA/button_Uttar Pradesh Lucknow_closeLargeModal' is clicked on
+
+26-10-2025T23:11:35 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.zoom='100%'", null): Execute JavaScript 'document.body.style.zoom='100%'' successfully
+
+26-10-2025T23:11:35 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.zoom='100%'' successfully
+
+26-10-2025T23:11:35 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+26-10-2025T23:11:38 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[26-10-2025T22:58:42 - [TEST_SUITE][PASSED] - StudentFormTestSuite: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>
